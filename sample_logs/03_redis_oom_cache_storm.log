@@ -1,0 +1,1316 @@
+2026-12-03 17:40:00 INFO  session-svc cache hit user_id=97519 in 1ms
+2026-12-03 17:40:00 INFO  auth-gateway cache hit user_id=44948 in 1ms
+2026-12-03 17:40:01 INFO  auth-gateway cache hit user_id=46113 in 2ms
+2026-12-03 17:40:02 INFO  session-svc cache hit user_id=32671 in 1ms
+2026-12-03 17:40:03 INFO  session-svc cache hit user_id=25429 in 3ms
+2026-12-03 17:40:04 INFO  auth-gateway cache hit user_id=84211 in 4ms
+2026-12-03 17:40:04 INFO  auth-gateway cache hit user_id=33920 in 1ms
+2026-12-03 17:40:05 INFO  session-svc Redis memory usage at 71.2% (maxmemory 2GB)
+2026-12-03 17:40:05 INFO  auth-gateway cache hit user_id=32195 in 1ms
+2026-12-03 17:40:05 INFO  session-svc cache hit user_id=70338 in 1ms
+2026-12-03 17:40:08 INFO  auth-gateway cache hit user_id=50341 in 2ms
+2026-12-03 17:40:10 INFO  auth-gateway cache hit user_id=50696 in 1ms
+2026-12-03 17:40:11 INFO  session-svc cache hit user_id=33331 in 3ms
+2026-12-03 17:40:11 INFO  session-svc cache hit user_id=64261 in 2ms
+2026-12-03 17:40:14 INFO  session-svc cache hit user_id=36112 in 2ms
+2026-12-03 17:40:19 INFO  session-svc cache hit user_id=67619 in 3ms
+2026-12-03 17:40:20 INFO  session-svc cache hit user_id=85850 in 3ms
+2026-12-03 17:40:20 INFO  session-svc cache hit user_id=92709 in 2ms
+2026-12-03 17:40:21 INFO  session-svc cache hit user_id=30408 in 2ms
+2026-12-03 17:40:28 INFO  session-svc cache hit user_id=55471 in 3ms
+2026-12-03 17:40:28 INFO  session-svc cache hit user_id=21895 in 2ms
+2026-12-03 17:40:29 INFO  session-svc cache hit user_id=44189 in 1ms
+2026-12-03 17:40:32 INFO  auth-gateway cache hit user_id=72286 in 2ms
+2026-12-03 17:40:33 INFO  session-svc cache hit user_id=58795 in 4ms
+2026-12-03 17:40:35 INFO  auth-gateway cache hit user_id=52253 in 1ms
+2026-12-03 17:40:36 INFO  auth-gateway cache hit user_id=30807 in 4ms
+2026-12-03 17:40:37 INFO  session-svc cache hit user_id=94919 in 1ms
+2026-12-03 17:40:37 INFO  session-svc cache hit user_id=50144 in 2ms
+2026-12-03 17:40:38 INFO  auth-gateway cache hit user_id=12850 in 4ms
+2026-12-03 17:40:41 INFO  session-svc cache hit user_id=87801 in 4ms
+2026-12-03 17:40:43 INFO  session-svc cache hit user_id=41927 in 3ms
+2026-12-03 17:40:44 INFO  session-svc cache hit user_id=73249 in 4ms
+2026-12-03 17:40:45 INFO  auth-gateway cache hit user_id=76448 in 1ms
+2026-12-03 17:40:46 INFO  session-svc cache hit user_id=85692 in 4ms
+2026-12-03 17:40:47 INFO  auth-gateway cache hit user_id=77135 in 2ms
+2026-12-03 17:40:50 INFO  auth-gateway cache hit user_id=84447 in 2ms
+2026-12-03 17:40:51 INFO  session-svc cache hit user_id=17051 in 1ms
+2026-12-03 17:40:51 INFO  auth-gateway cache hit user_id=55364 in 4ms
+2026-12-03 17:40:52 INFO  session-svc cache hit user_id=10110 in 2ms
+2026-12-03 17:40:53 INFO  auth-gateway cache hit user_id=49489 in 3ms
+2026-12-03 17:40:53 INFO  auth-gateway cache hit user_id=36649 in 4ms
+2026-12-03 17:40:54 INFO  auth-gateway cache hit user_id=30203 in 3ms
+2026-12-03 17:40:54 INFO  auth-gateway cache hit user_id=55182 in 1ms
+2026-12-03 17:40:55 INFO  session-svc cache hit user_id=37851 in 4ms
+2026-12-03 17:40:57 INFO  session-svc cache hit user_id=41816 in 1ms
+2026-12-03 17:40:57 INFO  session-svc cache hit user_id=27501 in 4ms
+2026-12-03 17:40:59 INFO  session-svc cache hit user_id=98440 in 4ms
+2026-12-03 17:41:01 INFO  auth-gateway cache hit user_id=55464 in 4ms
+2026-12-03 17:41:02 INFO  auth-gateway cache hit user_id=39057 in 2ms
+2026-12-03 17:41:04 INFO  session-svc cache hit user_id=57484 in 3ms
+2026-12-03 17:41:05 INFO  auth-gateway cache hit user_id=90028 in 4ms
+2026-12-03 17:41:09 INFO  auth-gateway cache hit user_id=28098 in 4ms
+2026-12-03 17:41:09 INFO  auth-gateway cache hit user_id=49575 in 4ms
+2026-12-03 17:41:10 INFO  session-svc cache hit user_id=95726 in 2ms
+2026-12-03 17:41:10 INFO  session-svc cache hit user_id=50775 in 4ms
+2026-12-03 17:41:12 INFO  session-svc cache hit user_id=14564 in 3ms
+2026-12-03 17:41:16 INFO  session-svc cache hit user_id=33529 in 2ms
+2026-12-03 17:41:17 INFO  auth-gateway cache hit user_id=70938 in 1ms
+2026-12-03 17:41:18 INFO  auth-gateway cache hit user_id=95966 in 4ms
+2026-12-03 17:41:20 INFO  auth-gateway cache hit user_id=31087 in 3ms
+2026-12-03 17:41:21 INFO  session-svc cache hit user_id=99954 in 4ms
+2026-12-03 17:41:21 INFO  session-svc cache hit user_id=65372 in 1ms
+2026-12-03 17:41:22 INFO  session-svc cache hit user_id=93115 in 1ms
+2026-12-03 17:41:23 INFO  session-svc cache hit user_id=75806 in 3ms
+2026-12-03 17:41:25 INFO  session-svc cache hit user_id=80126 in 3ms
+2026-12-03 17:41:25 INFO  auth-gateway cache hit user_id=65583 in 4ms
+2026-12-03 17:41:28 INFO  auth-gateway cache hit user_id=29711 in 1ms
+2026-12-03 17:41:29 INFO  session-svc cache hit user_id=35901 in 4ms
+2026-12-03 17:41:30 INFO  session-svc cache hit user_id=46924 in 1ms
+2026-12-03 17:41:30 INFO  session-svc cache hit user_id=70325 in 3ms
+2026-12-03 17:41:31 INFO  session-svc cache hit user_id=43072 in 4ms
+2026-12-03 17:41:31 INFO  session-svc cache hit user_id=13084 in 3ms
+2026-12-03 17:41:32 INFO  session-svc cache hit user_id=64664 in 1ms
+2026-12-03 17:41:33 INFO  session-svc cache hit user_id=93359 in 1ms
+2026-12-03 17:41:34 INFO  session-svc cache hit user_id=14798 in 4ms
+2026-12-03 17:41:34 INFO  auth-gateway cache hit user_id=80121 in 1ms
+2026-12-03 17:41:35 INFO  auth-gateway cache hit user_id=92958 in 4ms
+2026-12-03 17:41:36 INFO  session-svc cache hit user_id=55270 in 4ms
+2026-12-03 17:41:37 INFO  auth-gateway cache hit user_id=78623 in 4ms
+2026-12-03 17:41:38 INFO  session-svc cache hit user_id=58863 in 1ms
+2026-12-03 17:41:38 INFO  auth-gateway cache hit user_id=60058 in 1ms
+2026-12-03 17:41:39 INFO  session-svc cache hit user_id=65381 in 4ms
+2026-12-03 17:41:39 INFO  session-svc cache hit user_id=95576 in 1ms
+2026-12-03 17:41:42 INFO  session-svc cache hit user_id=25260 in 2ms
+2026-12-03 17:41:43 INFO  session-svc cache hit user_id=90685 in 2ms
+2026-12-03 17:41:45 INFO  auth-gateway cache hit user_id=59051 in 4ms
+2026-12-03 17:41:45 INFO  session-svc cache hit user_id=46016 in 2ms
+2026-12-03 17:41:46 INFO  auth-gateway cache hit user_id=89249 in 4ms
+2026-12-03 17:41:49 INFO  session-svc cache hit user_id=45740 in 1ms
+2026-12-03 17:41:50 INFO  auth-gateway cache hit user_id=64306 in 2ms
+2026-12-03 17:41:50 INFO  session-svc cache hit user_id=88522 in 3ms
+2026-12-03 17:41:51 INFO  auth-gateway cache hit user_id=12368 in 3ms
+2026-12-03 17:41:51 INFO  session-svc cache hit user_id=89864 in 4ms
+2026-12-03 17:41:53 INFO  session-svc cache hit user_id=80969 in 4ms
+2026-12-03 17:41:53 INFO  auth-gateway cache hit user_id=54951 in 3ms
+2026-12-03 17:41:54 INFO  session-svc cache hit user_id=29893 in 4ms
+2026-12-03 17:41:57 INFO  session-svc cache hit user_id=37608 in 2ms
+2026-12-03 17:41:58 INFO  session-svc cache hit user_id=62813 in 1ms
+2026-12-03 17:42:00 INFO  auth-gateway cache hit user_id=92756 in 4ms
+2026-12-03 17:42:01 INFO  session-svc cache hit user_id=20891 in 2ms
+2026-12-03 17:42:03 INFO  session-svc cache hit user_id=49850 in 3ms
+2026-12-03 17:42:05 INFO  session-svc cache hit user_id=98408 in 4ms
+2026-12-03 17:42:05 INFO  auth-gateway cache hit user_id=91823 in 3ms
+2026-12-03 17:42:06 INFO  session-svc cache hit user_id=13068 in 3ms
+2026-12-03 17:42:08 INFO  session-svc cache hit user_id=40765 in 4ms
+2026-12-03 17:42:11 INFO  auth-gateway cache hit user_id=59601 in 1ms
+2026-12-03 17:42:12 INFO  auth-gateway cache hit user_id=37696 in 1ms
+2026-12-03 17:42:13 INFO  auth-gateway cache hit user_id=30855 in 4ms
+2026-12-03 17:42:14 INFO  session-svc cache hit user_id=38541 in 4ms
+2026-12-03 17:42:17 INFO  session-svc cache hit user_id=51864 in 3ms
+2026-12-03 17:42:19 INFO  session-svc cache hit user_id=75838 in 4ms
+2026-12-03 17:42:19 INFO  session-svc cache hit user_id=74858 in 4ms
+2026-12-03 17:42:20 INFO  session-svc cache hit user_id=30574 in 2ms
+2026-12-03 17:42:20 INFO  auth-gateway cache hit user_id=79817 in 3ms
+2026-12-03 17:42:22 INFO  auth-gateway cache hit user_id=99568 in 1ms
+2026-12-03 17:42:23 INFO  session-svc cache hit user_id=64823 in 4ms
+2026-12-03 17:42:24 INFO  auth-gateway cache hit user_id=91117 in 2ms
+2026-12-03 17:42:24 INFO  auth-gateway cache hit user_id=88586 in 4ms
+2026-12-03 17:42:28 INFO  session-svc cache hit user_id=89929 in 2ms
+2026-12-03 17:42:29 INFO  session-svc cache hit user_id=99700 in 1ms
+2026-12-03 17:42:33 INFO  auth-gateway cache hit user_id=88819 in 4ms
+2026-12-03 17:42:34 INFO  auth-gateway cache hit user_id=31152 in 4ms
+2026-12-03 17:42:35 INFO  auth-gateway cache hit user_id=32965 in 4ms
+2026-12-03 17:42:38 INFO  auth-gateway cache hit user_id=52300 in 2ms
+2026-12-03 17:42:39 INFO  auth-gateway cache hit user_id=37132 in 4ms
+2026-12-03 17:42:40 INFO  session-svc cache hit user_id=41704 in 2ms
+2026-12-03 17:42:45 INFO  auth-gateway cache hit user_id=89168 in 3ms
+2026-12-03 17:42:48 INFO  auth-gateway cache hit user_id=42094 in 4ms
+2026-12-03 17:42:50 INFO  auth-gateway cache hit user_id=10902 in 1ms
+2026-12-03 17:42:51 INFO  session-svc cache hit user_id=78126 in 4ms
+2026-12-03 17:42:54 INFO  auth-gateway cache hit user_id=64668 in 3ms
+2026-12-03 17:42:57 INFO  auth-gateway cache hit user_id=89557 in 1ms
+2026-12-03 17:42:58 INFO  auth-gateway cache hit user_id=48399 in 4ms
+2026-12-03 17:43:00 INFO  auth-gateway cache hit user_id=57628 in 4ms
+2026-12-03 17:43:02 INFO  session-svc cache hit user_id=66175 in 1ms
+2026-12-03 17:43:02 INFO  session-svc cache hit user_id=85997 in 1ms
+2026-12-03 17:43:04 INFO  session-svc cache hit user_id=64118 in 3ms
+2026-12-03 17:43:05 INFO  auth-gateway cache hit user_id=73254 in 2ms
+2026-12-03 17:43:05 INFO  session-svc cache hit user_id=94152 in 1ms
+2026-12-03 17:43:06 INFO  session-svc cache hit user_id=42077 in 3ms
+2026-12-03 17:43:07 INFO  session-svc cache hit user_id=53340 in 4ms
+2026-12-03 17:43:08 INFO  session-svc cache hit user_id=87912 in 1ms
+2026-12-03 17:43:10 INFO  auth-gateway cache hit user_id=78390 in 3ms
+2026-12-03 17:43:11 INFO  session-svc cache hit user_id=83864 in 3ms
+2026-12-03 17:43:13 INFO  session-svc cache hit user_id=30749 in 3ms
+2026-12-03 17:43:14 INFO  session-svc cache hit user_id=98247 in 3ms
+2026-12-03 17:43:14 INFO  auth-gateway cache hit user_id=29205 in 3ms
+2026-12-03 17:43:17 INFO  session-svc cache hit user_id=93461 in 2ms
+2026-12-03 17:43:17 INFO  auth-gateway cache hit user_id=86445 in 3ms
+2026-12-03 17:43:18 INFO  auth-gateway cache hit user_id=44002 in 3ms
+2026-12-03 17:43:20 INFO  session-svc cache hit user_id=72517 in 2ms
+2026-12-03 17:43:25 INFO  auth-gateway cache hit user_id=86957 in 3ms
+2026-12-03 17:43:26 INFO  session-svc cache hit user_id=73602 in 2ms
+2026-12-03 17:43:29 INFO  session-svc cache hit user_id=32988 in 4ms
+2026-12-03 17:43:32 INFO  auth-gateway cache hit user_id=97653 in 1ms
+2026-12-03 17:43:32 INFO  session-svc cache hit user_id=37057 in 2ms
+2026-12-03 17:43:33 INFO  auth-gateway cache hit user_id=95196 in 2ms
+2026-12-03 17:43:33 INFO  session-svc cache hit user_id=84633 in 1ms
+2026-12-03 17:43:36 INFO  auth-gateway cache hit user_id=36546 in 3ms
+2026-12-03 17:43:38 INFO  session-svc cache hit user_id=92103 in 1ms
+2026-12-03 17:43:42 INFO  auth-gateway cache hit user_id=45582 in 1ms
+2026-12-03 17:43:47 INFO  auth-gateway cache hit user_id=68541 in 2ms
+2026-12-03 17:43:47 INFO  auth-gateway cache hit user_id=95302 in 2ms
+2026-12-03 17:43:48 INFO  session-svc cache hit user_id=33256 in 1ms
+2026-12-03 17:43:53 INFO  session-svc cache hit user_id=82348 in 3ms
+2026-12-03 17:43:54 INFO  auth-gateway cache hit user_id=18345 in 2ms
+2026-12-03 17:43:55 INFO  auth-gateway cache hit user_id=37227 in 2ms
+2026-12-03 17:43:55 INFO  session-svc cache hit user_id=70852 in 1ms
+2026-12-03 17:43:56 INFO  auth-gateway cache hit user_id=51793 in 1ms
+2026-12-03 17:43:57 INFO  auth-gateway cache hit user_id=67920 in 1ms
+2026-12-03 17:43:58 INFO  auth-gateway cache hit user_id=81089 in 2ms
+2026-12-03 17:43:59 INFO  session-svc cache hit user_id=84623 in 1ms
+2026-12-03 17:44:00 INFO  auth-gateway cache hit user_id=68017 in 2ms
+2026-12-03 17:44:01 INFO  session-svc cache hit user_id=10064 in 3ms
+2026-12-03 17:44:03 INFO  session-svc cache hit user_id=74566 in 2ms
+2026-12-03 17:44:04 INFO  session-svc cache hit user_id=77397 in 3ms
+2026-12-03 17:44:08 INFO  session-svc cache hit user_id=44629 in 2ms
+2026-12-03 17:44:09 INFO  session-svc cache hit user_id=92040 in 4ms
+2026-12-03 17:44:09 INFO  auth-gateway cache hit user_id=73908 in 1ms
+2026-12-03 17:44:10 INFO  session-svc cache hit user_id=74983 in 2ms
+2026-12-03 17:44:10 INFO  session-svc cache hit user_id=98208 in 3ms
+2026-12-03 17:44:11 INFO  session-svc cache hit user_id=54883 in 2ms
+2026-12-03 17:44:11 INFO  auth-gateway cache hit user_id=40382 in 2ms
+2026-12-03 17:44:12 INFO  session-svc cache hit user_id=51945 in 4ms
+2026-12-03 17:44:12 INFO  session-svc cache hit user_id=89891 in 2ms
+2026-12-03 17:44:13 INFO  auth-gateway cache hit user_id=52436 in 2ms
+2026-12-03 17:44:14 INFO  session-svc cache hit user_id=32515 in 2ms
+2026-12-03 17:44:15 INFO  auth-gateway cache hit user_id=52687 in 4ms
+2026-12-03 17:44:17 INFO  session-svc cache hit user_id=45308 in 2ms
+2026-12-03 17:44:21 INFO  session-svc cache hit user_id=49795 in 3ms
+2026-12-03 17:44:21 INFO  session-svc cache hit user_id=56390 in 3ms
+2026-12-03 17:44:22 INFO  session-svc cache hit user_id=83831 in 4ms
+2026-12-03 17:44:24 INFO  auth-gateway cache hit user_id=62963 in 1ms
+2026-12-03 17:44:29 INFO  session-svc cache hit user_id=94645 in 2ms
+2026-12-03 17:44:34 INFO  session-svc cache hit user_id=12553 in 2ms
+2026-12-03 17:44:34 INFO  session-svc cache hit user_id=48639 in 3ms
+2026-12-03 17:44:35 INFO  session-svc cache hit user_id=60122 in 3ms
+2026-12-03 17:44:36 INFO  auth-gateway cache hit user_id=38177 in 4ms
+2026-12-03 17:44:39 INFO  auth-gateway cache hit user_id=19755 in 2ms
+2026-12-03 17:44:39 INFO  session-svc cache hit user_id=87717 in 4ms
+2026-12-03 17:44:44 INFO  auth-gateway cache hit user_id=96431 in 4ms
+2026-12-03 17:44:45 INFO  session-svc cache hit user_id=42747 in 3ms
+2026-12-03 17:44:51 INFO  session-svc cache hit user_id=17774 in 1ms
+2026-12-03 17:44:52 INFO  session-svc cache hit user_id=46181 in 3ms
+2026-12-03 17:44:53 INFO  session-svc cache hit user_id=24553 in 4ms
+2026-12-03 17:44:53 INFO  auth-gateway cache hit user_id=52538 in 4ms
+2026-12-03 17:44:55 INFO  auth-gateway cache hit user_id=87307 in 3ms
+2026-12-03 17:44:57 INFO  auth-gateway cache hit user_id=67443 in 2ms
+2026-12-03 17:44:57 INFO  session-svc cache hit user_id=82964 in 3ms
+2026-12-03 17:44:59 INFO  auth-gateway cache hit user_id=18913 in 3ms
+2026-12-03 17:45:03 INFO  session-svc cache hit user_id=68437 in 2ms
+2026-12-03 17:45:04 INFO  session-svc cache hit user_id=39842 in 4ms
+2026-12-03 17:45:04 INFO  auth-gateway cache hit user_id=98823 in 3ms
+2026-12-03 17:45:05 INFO  auth-gateway cache hit user_id=28385 in 1ms
+2026-12-03 17:45:06 INFO  session-svc cache hit user_id=61944 in 4ms
+2026-12-03 17:45:09 INFO  auth-gateway cache hit user_id=77143 in 3ms
+2026-12-03 17:45:09 INFO  session-svc cache hit user_id=14205 in 3ms
+2026-12-03 17:45:11 INFO  session-svc cache hit user_id=47047 in 3ms
+2026-12-03 17:45:13 INFO  auth-gateway cache hit user_id=84095 in 1ms
+2026-12-03 17:45:18 INFO  auth-gateway cache hit user_id=79699 in 2ms
+2026-12-03 17:45:20 INFO  auth-gateway cache hit user_id=85225 in 4ms
+2026-12-03 17:45:21 INFO  auth-gateway cache hit user_id=19579 in 4ms
+2026-12-03 17:45:24 INFO  session-svc cache hit user_id=69151 in 2ms
+2026-12-03 17:45:25 INFO  auth-gateway cache hit user_id=33812 in 3ms
+2026-12-03 17:45:26 INFO  session-svc cache hit user_id=12815 in 4ms
+2026-12-03 17:45:27 INFO  auth-gateway cache hit user_id=91748 in 4ms
+2026-12-03 17:45:28 INFO  auth-gateway cache hit user_id=52255 in 4ms
+2026-12-03 17:45:28 INFO  auth-gateway cache hit user_id=86595 in 3ms
+2026-12-03 17:45:29 INFO  auth-gateway cache hit user_id=85292 in 3ms
+2026-12-03 17:45:32 INFO  auth-gateway cache hit user_id=34752 in 2ms
+2026-12-03 17:45:33 INFO  auth-gateway cache hit user_id=23224 in 1ms
+2026-12-03 17:45:34 INFO  auth-gateway cache hit user_id=26688 in 3ms
+2026-12-03 17:45:38 INFO  session-svc cache hit user_id=51331 in 2ms
+2026-12-03 17:45:40 INFO  auth-gateway cache hit user_id=49705 in 2ms
+2026-12-03 17:45:41 INFO  session-svc cache hit user_id=40537 in 2ms
+2026-12-03 17:45:43 INFO  auth-gateway cache hit user_id=27997 in 4ms
+2026-12-03 17:45:43 INFO  session-svc cache hit user_id=13332 in 4ms
+2026-12-03 17:45:46 INFO  auth-gateway cache hit user_id=59861 in 1ms
+2026-12-03 17:45:47 INFO  session-svc cache hit user_id=36035 in 2ms
+2026-12-03 17:45:49 INFO  auth-gateway cache hit user_id=22170 in 2ms
+2026-12-03 17:45:50 INFO  auth-gateway cache hit user_id=31349 in 2ms
+2026-12-03 17:45:50 INFO  session-svc cache hit user_id=89278 in 3ms
+2026-12-03 17:45:52 INFO  session-svc cache hit user_id=64411 in 2ms
+2026-12-03 17:45:53 INFO  auth-gateway cache hit user_id=76441 in 3ms
+2026-12-03 17:45:54 INFO  auth-gateway cache hit user_id=69893 in 1ms
+2026-12-03 17:45:54 INFO  session-svc cache hit user_id=62469 in 1ms
+2026-12-03 17:45:55 INFO  session-svc cache hit user_id=18559 in 4ms
+2026-12-03 17:45:59 INFO  session-svc cache hit user_id=40062 in 1ms
+2026-12-03 17:46:00 INFO  session-svc cache hit user_id=71782 in 1ms
+2026-12-03 17:46:05 INFO  session-svc cache hit user_id=94850 in 3ms
+2026-12-03 17:46:05 INFO  auth-gateway cache hit user_id=33246 in 1ms
+2026-12-03 17:46:06 INFO  auth-gateway cache hit user_id=28378 in 4ms
+2026-12-03 17:46:08 INFO  auth-gateway cache hit user_id=88145 in 2ms
+2026-12-03 17:46:10 INFO  session-svc cache hit user_id=58719 in 4ms
+2026-12-03 17:46:13 INFO  session-svc cache hit user_id=32599 in 2ms
+2026-12-03 17:46:17 INFO  auth-gateway cache hit user_id=97643 in 2ms
+2026-12-03 17:46:17 INFO  auth-gateway cache hit user_id=31282 in 1ms
+2026-12-03 17:46:18 INFO  session-svc cache hit user_id=62907 in 3ms
+2026-12-03 17:46:22 INFO  session-svc cache hit user_id=91515 in 3ms
+2026-12-03 17:46:22 INFO  auth-gateway cache hit user_id=53461 in 1ms
+2026-12-03 17:46:25 INFO  auth-gateway cache hit user_id=28919 in 4ms
+2026-12-03 17:46:26 INFO  session-svc cache hit user_id=88447 in 2ms
+2026-12-03 17:46:26 INFO  auth-gateway cache hit user_id=55700 in 2ms
+2026-12-03 17:46:27 INFO  auth-gateway cache hit user_id=24733 in 4ms
+2026-12-03 17:46:28 INFO  session-svc cache hit user_id=80349 in 4ms
+2026-12-03 17:46:28 INFO  auth-gateway cache hit user_id=50819 in 4ms
+2026-12-03 17:46:29 INFO  session-svc cache hit user_id=26803 in 3ms
+2026-12-03 17:46:31 INFO  session-svc cache hit user_id=90427 in 1ms
+2026-12-03 17:46:31 INFO  auth-gateway cache hit user_id=26493 in 2ms
+2026-12-03 17:46:32 INFO  auth-gateway cache hit user_id=39563 in 1ms
+2026-12-03 17:46:34 INFO  session-svc cache hit user_id=47001 in 1ms
+2026-12-03 17:46:35 INFO  session-svc cache hit user_id=34199 in 3ms
+2026-12-03 17:46:35 INFO  session-svc cache hit user_id=97602 in 3ms
+2026-12-03 17:46:37 INFO  auth-gateway cache hit user_id=52984 in 4ms
+2026-12-03 17:46:38 INFO  auth-gateway cache hit user_id=85938 in 1ms
+2026-12-03 17:46:40 INFO  session-svc cache hit user_id=92821 in 1ms
+2026-12-03 17:46:42 INFO  auth-gateway cache hit user_id=11877 in 2ms
+2026-12-03 17:46:44 INFO  auth-gateway cache hit user_id=31218 in 4ms
+2026-12-03 17:46:44 INFO  session-svc cache hit user_id=73418 in 3ms
+2026-12-03 17:46:45 INFO  session-svc cache hit user_id=69258 in 2ms
+2026-12-03 17:46:46 INFO  session-svc cache hit user_id=81549 in 4ms
+2026-12-03 17:46:46 INFO  session-svc cache hit user_id=95912 in 3ms
+2026-12-03 17:46:47 INFO  auth-gateway cache hit user_id=43460 in 3ms
+2026-12-03 17:46:49 INFO  session-svc cache hit user_id=81945 in 4ms
+2026-12-03 17:46:50 INFO  session-svc cache hit user_id=78035 in 3ms
+2026-12-03 17:46:51 INFO  session-svc cache hit user_id=65904 in 1ms
+2026-12-03 17:46:56 INFO  auth-gateway cache hit user_id=22397 in 2ms
+2026-12-03 17:47:01 INFO  auth-gateway cache hit user_id=25765 in 3ms
+2026-12-03 17:47:01 INFO  session-svc cache hit user_id=50243 in 4ms
+2026-12-03 17:47:02 INFO  auth-gateway cache hit user_id=76155 in 2ms
+2026-12-03 17:47:03 INFO  auth-gateway cache hit user_id=28574 in 2ms
+2026-12-03 17:47:05 INFO  session-svc Redis memory usage at 78.9% (maxmemory 2GB)
+2026-12-03 17:47:05 INFO  auth-gateway cache hit user_id=56391 in 2ms
+2026-12-03 17:47:06 INFO  auth-gateway cache hit user_id=79881 in 3ms
+2026-12-03 17:47:07 INFO  auth-gateway cache hit user_id=59082 in 2ms
+2026-12-03 17:47:08 INFO  auth-gateway cache hit user_id=93218 in 2ms
+2026-12-03 17:47:10 INFO  auth-gateway cache hit user_id=80886 in 4ms
+2026-12-03 17:47:13 INFO  session-svc cache hit user_id=16411 in 4ms
+2026-12-03 17:47:13 INFO  session-svc cache hit user_id=72461 in 4ms
+2026-12-03 17:47:14 INFO  session-svc cache hit user_id=10046 in 1ms
+2026-12-03 17:47:15 INFO  session-svc cache hit user_id=37361 in 1ms
+2026-12-03 17:47:15 INFO  session-svc cache hit user_id=28389 in 2ms
+2026-12-03 17:47:16 INFO  auth-gateway cache hit user_id=41780 in 4ms
+2026-12-03 17:47:18 INFO  session-svc cache hit user_id=61249 in 2ms
+2026-12-03 17:47:19 INFO  session-svc cache hit user_id=19244 in 2ms
+2026-12-03 17:47:23 INFO  session-svc cache hit user_id=28407 in 4ms
+2026-12-03 17:47:24 INFO  auth-gateway cache hit user_id=36978 in 4ms
+2026-12-03 17:47:24 INFO  session-svc cache hit user_id=52922 in 1ms
+2026-12-03 17:47:26 INFO  session-svc cache hit user_id=78713 in 1ms
+2026-12-03 17:47:28 INFO  session-svc cache hit user_id=40432 in 4ms
+2026-12-03 17:47:28 INFO  auth-gateway cache hit user_id=80943 in 4ms
+2026-12-03 17:47:29 INFO  session-svc cache hit user_id=45665 in 1ms
+2026-12-03 17:47:29 INFO  session-svc cache hit user_id=24789 in 4ms
+2026-12-03 17:47:30 INFO  auth-gateway cache hit user_id=73871 in 3ms
+2026-12-03 17:47:31 INFO  auth-gateway cache hit user_id=21609 in 3ms
+2026-12-03 17:47:31 INFO  session-svc cache hit user_id=66685 in 4ms
+2026-12-03 17:47:32 INFO  auth-gateway cache hit user_id=46726 in 3ms
+2026-12-03 17:47:35 INFO  session-svc cache hit user_id=65003 in 3ms
+2026-12-03 17:47:41 INFO  auth-gateway cache hit user_id=11694 in 1ms
+2026-12-03 17:47:42 INFO  session-svc cache hit user_id=41816 in 4ms
+2026-12-03 17:47:43 INFO  session-svc cache hit user_id=97245 in 3ms
+2026-12-03 17:47:43 INFO  session-svc cache hit user_id=83488 in 4ms
+2026-12-03 17:47:45 INFO  session-svc cache hit user_id=15518 in 1ms
+2026-12-03 17:47:46 INFO  auth-gateway cache hit user_id=85448 in 1ms
+2026-12-03 17:47:46 INFO  auth-gateway cache hit user_id=57277 in 4ms
+2026-12-03 17:47:49 INFO  auth-gateway cache hit user_id=55521 in 4ms
+2026-12-03 17:47:51 INFO  auth-gateway cache hit user_id=62257 in 4ms
+2026-12-03 17:47:53 INFO  auth-gateway cache hit user_id=38316 in 2ms
+2026-12-03 17:47:54 INFO  session-svc cache hit user_id=22950 in 3ms
+2026-12-03 17:47:57 INFO  auth-gateway cache hit user_id=69850 in 3ms
+2026-12-03 17:47:58 INFO  session-svc cache hit user_id=56186 in 2ms
+2026-12-03 17:47:58 INFO  auth-gateway cache hit user_id=52534 in 4ms
+2026-12-03 17:48:00 INFO  session-svc cache hit user_id=31049 in 2ms
+2026-12-03 17:48:01 INFO  session-svc cache hit user_id=62601 in 3ms
+2026-12-03 17:48:03 INFO  auth-gateway cache hit user_id=75514 in 1ms
+2026-12-03 17:48:04 INFO  auth-gateway cache hit user_id=51488 in 3ms
+2026-12-03 17:48:04 INFO  auth-gateway cache hit user_id=93814 in 4ms
+2026-12-03 17:48:05 INFO  session-svc cache hit user_id=93817 in 2ms
+2026-12-03 17:48:07 INFO  auth-gateway cache hit user_id=44692 in 4ms
+2026-12-03 17:48:07 INFO  session-svc cache hit user_id=57377 in 2ms
+2026-12-03 17:48:12 INFO  session-svc cache hit user_id=12087 in 1ms
+2026-12-03 17:48:12 INFO  session-svc cache hit user_id=76338 in 3ms
+2026-12-03 17:48:14 INFO  auth-gateway cache hit user_id=62162 in 1ms
+2026-12-03 17:48:15 INFO  auth-gateway cache hit user_id=88377 in 4ms
+2026-12-03 17:48:17 INFO  auth-gateway cache hit user_id=54585 in 3ms
+2026-12-03 17:48:18 INFO  session-svc cache hit user_id=23582 in 3ms
+2026-12-03 17:48:20 INFO  auth-gateway cache hit user_id=52445 in 2ms
+2026-12-03 17:48:20 INFO  auth-gateway cache hit user_id=42231 in 2ms
+2026-12-03 17:48:22 INFO  session-svc cache hit user_id=13454 in 4ms
+2026-12-03 17:48:22 INFO  auth-gateway cache hit user_id=42158 in 2ms
+2026-12-03 17:48:23 INFO  auth-gateway cache hit user_id=29054 in 1ms
+2026-12-03 17:48:24 INFO  auth-gateway cache hit user_id=90244 in 4ms
+2026-12-03 17:48:26 INFO  session-svc cache hit user_id=82918 in 2ms
+2026-12-03 17:48:27 INFO  session-svc cache hit user_id=92215 in 4ms
+2026-12-03 17:48:29 INFO  session-svc cache hit user_id=44544 in 4ms
+2026-12-03 17:48:30 INFO  auth-gateway cache hit user_id=51963 in 3ms
+2026-12-03 17:48:30 INFO  auth-gateway cache hit user_id=52160 in 2ms
+2026-12-03 17:48:32 INFO  auth-gateway cache hit user_id=22664 in 4ms
+2026-12-03 17:48:33 INFO  auth-gateway cache hit user_id=89179 in 2ms
+2026-12-03 17:48:35 INFO  auth-gateway cache hit user_id=70986 in 3ms
+2026-12-03 17:48:36 INFO  auth-gateway cache hit user_id=70324 in 4ms
+2026-12-03 17:48:37 INFO  session-svc cache hit user_id=18474 in 2ms
+2026-12-03 17:48:38 INFO  session-svc cache hit user_id=83268 in 1ms
+2026-12-03 17:48:41 INFO  session-svc cache hit user_id=29382 in 1ms
+2026-12-03 17:48:43 INFO  auth-gateway cache hit user_id=46187 in 3ms
+2026-12-03 17:48:47 INFO  auth-gateway cache hit user_id=88346 in 4ms
+2026-12-03 17:48:47 INFO  auth-gateway cache hit user_id=61936 in 2ms
+2026-12-03 17:48:49 INFO  session-svc cache hit user_id=80568 in 3ms
+2026-12-03 17:48:50 INFO  session-svc cache hit user_id=28904 in 3ms
+2026-12-03 17:48:52 INFO  auth-gateway cache hit user_id=56969 in 1ms
+2026-12-03 17:48:54 INFO  auth-gateway cache hit user_id=90458 in 1ms
+2026-12-03 17:48:55 INFO  auth-gateway cache hit user_id=35509 in 2ms
+2026-12-03 17:49:01 INFO  auth-gateway cache hit user_id=33755 in 1ms
+2026-12-03 17:49:02 INFO  session-svc cache hit user_id=25663 in 3ms
+2026-12-03 17:49:03 INFO  session-svc cache hit user_id=85235 in 4ms
+2026-12-03 17:49:05 INFO  session-svc cache hit user_id=72181 in 2ms
+2026-12-03 17:49:08 INFO  auth-gateway cache hit user_id=22564 in 3ms
+2026-12-03 17:49:08 INFO  session-svc cache hit user_id=43031 in 4ms
+2026-12-03 17:49:09 INFO  session-svc cache hit user_id=62615 in 2ms
+2026-12-03 17:49:09 INFO  auth-gateway cache hit user_id=54527 in 4ms
+2026-12-03 17:49:11 INFO  session-svc cache hit user_id=12673 in 1ms
+2026-12-03 17:49:17 INFO  auth-gateway cache hit user_id=99484 in 3ms
+2026-12-03 17:49:18 INFO  auth-gateway cache hit user_id=79352 in 1ms
+2026-12-03 17:49:18 INFO  session-svc cache hit user_id=50142 in 1ms
+2026-12-03 17:49:20 INFO  session-svc cache hit user_id=19094 in 2ms
+2026-12-03 17:49:21 INFO  session-svc cache hit user_id=33827 in 2ms
+2026-12-03 17:49:26 INFO  auth-gateway cache hit user_id=99545 in 2ms
+2026-12-03 17:49:27 INFO  auth-gateway cache hit user_id=67763 in 2ms
+2026-12-03 17:49:28 INFO  session-svc cache hit user_id=13976 in 1ms
+2026-12-03 17:49:32 INFO  auth-gateway cache hit user_id=50850 in 3ms
+2026-12-03 17:49:33 INFO  auth-gateway cache hit user_id=87346 in 2ms
+2026-12-03 17:49:36 INFO  session-svc cache hit user_id=35317 in 2ms
+2026-12-03 17:49:44 INFO  session-svc cache hit user_id=69594 in 4ms
+2026-12-03 17:49:46 INFO  auth-gateway cache hit user_id=97648 in 1ms
+2026-12-03 17:49:47 INFO  session-svc cache hit user_id=28531 in 2ms
+2026-12-03 17:49:51 INFO  session-svc cache hit user_id=34686 in 4ms
+2026-12-03 17:49:52 INFO  auth-gateway cache hit user_id=72970 in 1ms
+2026-12-03 17:49:54 INFO  auth-gateway cache hit user_id=96967 in 3ms
+2026-12-03 17:49:58 INFO  session-svc cache hit user_id=81615 in 2ms
+2026-12-03 17:49:58 INFO  auth-gateway cache hit user_id=68707 in 2ms
+2026-12-03 17:49:59 INFO  session-svc cache hit user_id=62984 in 4ms
+2026-12-03 17:50:00 INFO  session-svc cache hit user_id=13123 in 4ms
+2026-12-03 17:50:00 INFO  session-svc cache hit user_id=89909 in 4ms
+2026-12-03 17:50:01 INFO  session-svc cache hit user_id=99660 in 1ms
+2026-12-03 17:50:02 INFO  auth-gateway cache hit user_id=34651 in 1ms
+2026-12-03 17:50:02 INFO  auth-gateway cache hit user_id=94008 in 3ms
+2026-12-03 17:50:04 INFO  auth-gateway cache hit user_id=16187 in 3ms
+2026-12-03 17:50:05 INFO  session-svc cache hit user_id=80485 in 1ms
+2026-12-03 17:50:07 INFO  session-svc cache hit user_id=76633 in 2ms
+2026-12-03 17:50:08 INFO  auth-gateway cache hit user_id=38114 in 1ms
+2026-12-03 17:50:09 INFO  auth-gateway cache hit user_id=39041 in 3ms
+2026-12-03 17:50:09 INFO  auth-gateway cache hit user_id=74916 in 2ms
+2026-12-03 17:50:11 INFO  auth-gateway cache hit user_id=15928 in 4ms
+2026-12-03 17:50:11 INFO  auth-gateway cache hit user_id=48068 in 1ms
+2026-12-03 17:50:14 INFO  session-svc cache hit user_id=33207 in 4ms
+2026-12-03 17:50:17 INFO  session-svc cache hit user_id=62685 in 1ms
+2026-12-03 17:50:17 INFO  auth-gateway cache hit user_id=91495 in 3ms
+2026-12-03 17:50:20 INFO  session-svc cache hit user_id=99180 in 3ms
+2026-12-03 17:50:21 INFO  session-svc cache hit user_id=63635 in 1ms
+2026-12-03 17:50:22 INFO  session-svc cache hit user_id=59431 in 3ms
+2026-12-03 17:50:24 INFO  auth-gateway cache hit user_id=73991 in 3ms
+2026-12-03 17:50:26 INFO  session-svc cache hit user_id=15478 in 4ms
+2026-12-03 17:50:26 INFO  auth-gateway cache hit user_id=19243 in 1ms
+2026-12-03 17:50:27 INFO  session-svc cache hit user_id=18716 in 2ms
+2026-12-03 17:50:28 INFO  auth-gateway cache hit user_id=43619 in 4ms
+2026-12-03 17:50:28 INFO  session-svc cache hit user_id=47316 in 3ms
+2026-12-03 17:50:29 INFO  auth-gateway cache hit user_id=61761 in 2ms
+2026-12-03 17:50:33 INFO  session-svc cache hit user_id=36317 in 2ms
+2026-12-03 17:50:34 INFO  auth-gateway cache hit user_id=71467 in 4ms
+2026-12-03 17:50:34 INFO  auth-gateway cache hit user_id=14984 in 4ms
+2026-12-03 17:50:35 INFO  auth-gateway cache hit user_id=41686 in 4ms
+2026-12-03 17:50:36 INFO  session-svc cache hit user_id=28711 in 4ms
+2026-12-03 17:50:37 INFO  auth-gateway cache hit user_id=96884 in 2ms
+2026-12-03 17:50:39 INFO  session-svc cache hit user_id=15735 in 1ms
+2026-12-03 17:50:44 INFO  session-svc cache hit user_id=42873 in 2ms
+2026-12-03 17:50:44 INFO  auth-gateway cache hit user_id=94428 in 1ms
+2026-12-03 17:50:45 INFO  auth-gateway cache hit user_id=48247 in 1ms
+2026-12-03 17:50:45 INFO  auth-gateway cache hit user_id=54025 in 4ms
+2026-12-03 17:50:46 INFO  session-svc cache hit user_id=19094 in 2ms
+2026-12-03 17:50:47 INFO  session-svc cache hit user_id=82987 in 2ms
+2026-12-03 17:50:48 INFO  session-svc cache hit user_id=17433 in 1ms
+2026-12-03 17:50:49 INFO  session-svc cache hit user_id=77901 in 1ms
+2026-12-03 17:50:51 INFO  auth-gateway cache hit user_id=52160 in 3ms
+2026-12-03 17:50:51 INFO  auth-gateway cache hit user_id=99694 in 2ms
+2026-12-03 17:50:52 INFO  auth-gateway cache hit user_id=83755 in 1ms
+2026-12-03 17:50:54 INFO  auth-gateway cache hit user_id=39428 in 1ms
+2026-12-03 17:50:55 INFO  auth-gateway cache hit user_id=12594 in 4ms
+2026-12-03 17:50:59 INFO  session-svc cache hit user_id=47023 in 4ms
+2026-12-03 17:51:00 INFO  auth-gateway cache hit user_id=99506 in 4ms
+2026-12-03 17:51:01 INFO  session-svc cache hit user_id=93453 in 4ms
+2026-12-03 17:51:02 INFO  auth-gateway cache hit user_id=69535 in 3ms
+2026-12-03 17:51:03 INFO  session-svc cache hit user_id=93505 in 2ms
+2026-12-03 17:51:07 INFO  session-svc cache hit user_id=43713 in 2ms
+2026-12-03 17:51:08 INFO  auth-gateway cache hit user_id=66588 in 3ms
+2026-12-03 17:51:08 INFO  session-svc cache hit user_id=63788 in 2ms
+2026-12-03 17:51:15 INFO  auth-gateway cache hit user_id=92116 in 3ms
+2026-12-03 17:51:15 INFO  session-svc cache hit user_id=65199 in 4ms
+2026-12-03 17:51:16 INFO  session-svc cache hit user_id=68181 in 4ms
+2026-12-03 17:51:17 INFO  session-svc cache hit user_id=52730 in 4ms
+2026-12-03 17:51:17 INFO  auth-gateway cache hit user_id=42244 in 2ms
+2026-12-03 17:51:19 INFO  auth-gateway cache hit user_id=96419 in 3ms
+2026-12-03 17:51:22 INFO  session-svc cache hit user_id=59127 in 3ms
+2026-12-03 17:51:23 INFO  auth-gateway cache hit user_id=71634 in 1ms
+2026-12-03 17:51:24 INFO  session-svc cache hit user_id=49363 in 4ms
+2026-12-03 17:51:24 INFO  auth-gateway cache hit user_id=54260 in 2ms
+2026-12-03 17:51:26 INFO  session-svc cache hit user_id=33634 in 4ms
+2026-12-03 17:51:26 INFO  auth-gateway cache hit user_id=60589 in 2ms
+2026-12-03 17:51:27 INFO  auth-gateway cache hit user_id=94048 in 4ms
+2026-12-03 17:51:28 INFO  auth-gateway cache hit user_id=29750 in 4ms
+2026-12-03 17:51:29 INFO  auth-gateway cache hit user_id=27112 in 4ms
+2026-12-03 17:51:29 INFO  auth-gateway cache hit user_id=98629 in 1ms
+2026-12-03 17:51:31 INFO  auth-gateway cache hit user_id=12813 in 1ms
+2026-12-03 17:51:35 INFO  auth-gateway cache hit user_id=53451 in 1ms
+2026-12-03 17:51:35 INFO  session-svc cache hit user_id=36608 in 2ms
+2026-12-03 17:51:40 INFO  session-svc cache hit user_id=18653 in 3ms
+2026-12-03 17:51:41 INFO  session-svc cache hit user_id=86473 in 4ms
+2026-12-03 17:51:42 INFO  auth-gateway cache hit user_id=47976 in 3ms
+2026-12-03 17:51:43 INFO  auth-gateway cache hit user_id=29925 in 2ms
+2026-12-03 17:51:43 INFO  session-svc cache hit user_id=30746 in 4ms
+2026-12-03 17:51:45 INFO  session-svc cache hit user_id=42688 in 1ms
+2026-12-03 17:51:47 INFO  auth-gateway cache hit user_id=68314 in 1ms
+2026-12-03 17:51:48 INFO  auth-gateway cache hit user_id=59931 in 4ms
+2026-12-03 17:51:49 INFO  auth-gateway cache hit user_id=12615 in 3ms
+2026-12-03 17:51:53 INFO  auth-gateway cache hit user_id=68632 in 1ms
+2026-12-03 17:51:58 INFO  session-svc cache hit user_id=54535 in 1ms
+2026-12-03 17:52:01 INFO  auth-gateway cache hit user_id=33230 in 2ms
+2026-12-03 17:52:02 INFO  session-svc cache hit user_id=29593 in 1ms
+2026-12-03 17:52:09 INFO  auth-gateway cache hit user_id=93128 in 3ms
+2026-12-03 17:52:10 INFO  auth-gateway cache hit user_id=56492 in 4ms
+2026-12-03 17:52:10 INFO  session-svc cache hit user_id=32159 in 3ms
+2026-12-03 17:52:13 INFO  auth-gateway cache hit user_id=77295 in 3ms
+2026-12-03 17:52:18 INFO  auth-gateway cache hit user_id=74174 in 3ms
+2026-12-03 17:52:22 INFO  auth-gateway cache hit user_id=95118 in 2ms
+2026-12-03 17:52:23 INFO  session-svc cache hit user_id=68842 in 4ms
+2026-12-03 17:52:24 INFO  session-svc cache hit user_id=96074 in 4ms
+2026-12-03 17:52:26 INFO  session-svc cache hit user_id=82256 in 1ms
+2026-12-03 17:52:26 INFO  auth-gateway cache hit user_id=85189 in 1ms
+2026-12-03 17:52:27 INFO  auth-gateway cache hit user_id=71619 in 4ms
+2026-12-03 17:52:27 INFO  session-svc cache hit user_id=59170 in 3ms
+2026-12-03 17:52:28 INFO  session-svc cache hit user_id=63371 in 3ms
+2026-12-03 17:52:28 INFO  session-svc cache hit user_id=44286 in 2ms
+2026-12-03 17:52:29 INFO  session-svc cache hit user_id=20919 in 4ms
+2026-12-03 17:52:33 INFO  auth-gateway cache hit user_id=97323 in 3ms
+2026-12-03 17:52:36 INFO  auth-gateway cache hit user_id=13015 in 2ms
+2026-12-03 17:52:38 INFO  auth-gateway cache hit user_id=41845 in 1ms
+2026-12-03 17:52:38 INFO  auth-gateway cache hit user_id=30185 in 2ms
+2026-12-03 17:52:40 INFO  auth-gateway cache hit user_id=11264 in 1ms
+2026-12-03 17:52:42 INFO  session-svc cache hit user_id=90931 in 1ms
+2026-12-03 17:52:43 INFO  session-svc cache hit user_id=92706 in 3ms
+2026-12-03 17:52:45 INFO  auth-gateway cache hit user_id=90290 in 1ms
+2026-12-03 17:52:46 INFO  auth-gateway cache hit user_id=36151 in 1ms
+2026-12-03 17:52:46 INFO  auth-gateway cache hit user_id=10503 in 4ms
+2026-12-03 17:52:48 INFO  auth-gateway cache hit user_id=37553 in 1ms
+2026-12-03 17:52:50 INFO  session-svc cache hit user_id=51996 in 2ms
+2026-12-03 17:52:51 INFO  auth-gateway cache hit user_id=74920 in 2ms
+2026-12-03 17:52:52 INFO  auth-gateway cache hit user_id=68001 in 2ms
+2026-12-03 17:52:53 INFO  auth-gateway cache hit user_id=33049 in 2ms
+2026-12-03 17:52:53 INFO  auth-gateway cache hit user_id=26254 in 1ms
+2026-12-03 17:52:54 INFO  session-svc cache hit user_id=39847 in 2ms
+2026-12-03 17:52:54 INFO  session-svc cache hit user_id=88846 in 4ms
+2026-12-03 17:52:55 INFO  session-svc cache hit user_id=38607 in 4ms
+2026-12-03 17:52:56 INFO  session-svc cache hit user_id=41558 in 1ms
+2026-12-03 17:52:57 INFO  session-svc cache hit user_id=46890 in 2ms
+2026-12-03 17:52:58 INFO  auth-gateway cache hit user_id=74739 in 3ms
+2026-12-03 17:53:01 INFO  auth-gateway cache hit user_id=91244 in 4ms
+2026-12-03 17:53:02 INFO  session-svc cache hit user_id=11572 in 1ms
+2026-12-03 17:53:02 INFO  session-svc cache hit user_id=99270 in 1ms
+2026-12-03 17:53:03 INFO  session-svc cache hit user_id=69085 in 3ms
+2026-12-03 17:53:05 INFO  session-svc Redis memory usage at 86.0% (maxmemory 2GB)
+2026-12-03 17:53:05 INFO  session-svc cache hit user_id=58554 in 4ms
+2026-12-03 17:53:06 INFO  session-svc cache hit user_id=51087 in 2ms
+2026-12-03 17:53:06 INFO  auth-gateway cache hit user_id=15596 in 3ms
+2026-12-03 17:53:07 INFO  session-svc cache hit user_id=52515 in 4ms
+2026-12-03 17:53:08 INFO  session-svc cache hit user_id=69267 in 2ms
+2026-12-03 17:53:08 INFO  session-svc cache hit user_id=64997 in 1ms
+2026-12-03 17:53:11 INFO  session-svc cache hit user_id=59998 in 2ms
+2026-12-03 17:53:12 INFO  auth-gateway cache hit user_id=66935 in 2ms
+2026-12-03 17:53:13 INFO  auth-gateway cache hit user_id=38441 in 1ms
+2026-12-03 17:53:13 INFO  session-svc cache hit user_id=29647 in 3ms
+2026-12-03 17:53:14 INFO  auth-gateway cache hit user_id=75185 in 4ms
+2026-12-03 17:53:14 INFO  session-svc cache hit user_id=39850 in 2ms
+2026-12-03 17:53:15 INFO  session-svc cache hit user_id=66735 in 4ms
+2026-12-03 17:53:19 INFO  auth-gateway cache hit user_id=73876 in 1ms
+2026-12-03 17:53:20 INFO  auth-gateway cache hit user_id=18769 in 3ms
+2026-12-03 17:53:21 INFO  session-svc cache hit user_id=28543 in 2ms
+2026-12-03 17:53:23 INFO  session-svc cache hit user_id=38364 in 4ms
+2026-12-03 17:53:23 INFO  session-svc cache hit user_id=92773 in 2ms
+2026-12-03 17:53:24 INFO  session-svc cache hit user_id=99660 in 4ms
+2026-12-03 17:53:25 INFO  auth-gateway cache hit user_id=79420 in 3ms
+2026-12-03 17:53:26 INFO  session-svc cache hit user_id=26794 in 3ms
+2026-12-03 17:53:27 INFO  session-svc cache hit user_id=18273 in 1ms
+2026-12-03 17:53:28 INFO  session-svc cache hit user_id=42258 in 2ms
+2026-12-03 17:53:32 INFO  auth-gateway cache hit user_id=50964 in 4ms
+2026-12-03 17:53:34 INFO  session-svc cache hit user_id=85657 in 3ms
+2026-12-03 17:53:36 INFO  auth-gateway cache hit user_id=52183 in 2ms
+2026-12-03 17:53:38 INFO  auth-gateway cache hit user_id=42649 in 4ms
+2026-12-03 17:53:39 INFO  auth-gateway cache hit user_id=51085 in 1ms
+2026-12-03 17:53:39 INFO  auth-gateway cache hit user_id=91737 in 3ms
+2026-12-03 17:53:40 INFO  session-svc cache hit user_id=70645 in 3ms
+2026-12-03 17:53:40 INFO  session-svc cache hit user_id=35320 in 3ms
+2026-12-03 17:53:42 INFO  session-svc cache hit user_id=17736 in 4ms
+2026-12-03 17:53:43 INFO  auth-gateway cache hit user_id=52888 in 3ms
+2026-12-03 17:53:45 INFO  session-svc cache hit user_id=83646 in 2ms
+2026-12-03 17:53:47 INFO  session-svc cache hit user_id=73530 in 3ms
+2026-12-03 17:53:49 INFO  auth-gateway cache hit user_id=94651 in 2ms
+2026-12-03 17:53:53 INFO  auth-gateway cache hit user_id=48747 in 1ms
+2026-12-03 17:53:55 INFO  auth-gateway cache hit user_id=78616 in 3ms
+2026-12-03 17:53:55 INFO  session-svc cache hit user_id=65442 in 1ms
+2026-12-03 17:53:56 INFO  auth-gateway cache hit user_id=28882 in 3ms
+2026-12-03 17:53:56 INFO  session-svc cache hit user_id=20316 in 3ms
+2026-12-03 17:53:57 INFO  auth-gateway cache hit user_id=68547 in 4ms
+2026-12-03 17:53:58 INFO  session-svc cache hit user_id=51168 in 1ms
+2026-12-03 17:54:02 INFO  session-svc cache hit user_id=46169 in 2ms
+2026-12-03 17:54:04 INFO  session-svc cache hit user_id=47324 in 2ms
+2026-12-03 17:54:05 INFO  session-svc cache hit user_id=12222 in 1ms
+2026-12-03 17:54:06 INFO  session-svc cache hit user_id=82427 in 4ms
+2026-12-03 17:54:06 INFO  session-svc cache hit user_id=59155 in 1ms
+2026-12-03 17:54:08 INFO  session-svc cache hit user_id=61843 in 2ms
+2026-12-03 17:54:08 INFO  auth-gateway cache hit user_id=94360 in 3ms
+2026-12-03 17:54:09 INFO  auth-gateway cache hit user_id=77070 in 1ms
+2026-12-03 17:54:11 INFO  auth-gateway cache hit user_id=75100 in 1ms
+2026-12-03 17:54:14 INFO  auth-gateway cache hit user_id=29866 in 1ms
+2026-12-03 17:54:15 INFO  auth-gateway cache hit user_id=22040 in 3ms
+2026-12-03 17:54:20 INFO  session-svc cache hit user_id=20637 in 4ms
+2026-12-03 17:54:21 INFO  auth-gateway cache hit user_id=74547 in 4ms
+2026-12-03 17:54:22 INFO  session-svc cache hit user_id=94124 in 4ms
+2026-12-03 17:54:24 INFO  auth-gateway cache hit user_id=37165 in 4ms
+2026-12-03 17:54:24 INFO  session-svc cache hit user_id=39805 in 2ms
+2026-12-03 17:54:25 INFO  auth-gateway cache hit user_id=16879 in 2ms
+2026-12-03 17:54:26 INFO  auth-gateway cache hit user_id=38704 in 2ms
+2026-12-03 17:54:30 INFO  auth-gateway cache hit user_id=75612 in 3ms
+2026-12-03 17:54:30 INFO  session-svc cache hit user_id=12523 in 3ms
+2026-12-03 17:54:31 INFO  session-svc cache hit user_id=82093 in 1ms
+2026-12-03 17:54:32 INFO  auth-gateway cache hit user_id=37372 in 2ms
+2026-12-03 17:54:33 INFO  auth-gateway cache hit user_id=55794 in 1ms
+2026-12-03 17:54:34 INFO  session-svc cache hit user_id=76735 in 2ms
+2026-12-03 17:54:35 INFO  auth-gateway cache hit user_id=80284 in 1ms
+2026-12-03 17:54:38 INFO  session-svc cache hit user_id=44818 in 3ms
+2026-12-03 17:54:39 INFO  auth-gateway cache hit user_id=36422 in 3ms
+2026-12-03 17:54:40 INFO  session-svc cache hit user_id=44123 in 4ms
+2026-12-03 17:54:40 INFO  session-svc cache hit user_id=69198 in 1ms
+2026-12-03 17:54:41 INFO  session-svc cache hit user_id=36816 in 2ms
+2026-12-03 17:54:42 INFO  session-svc cache hit user_id=23989 in 2ms
+2026-12-03 17:54:42 INFO  session-svc cache hit user_id=98369 in 2ms
+2026-12-03 17:54:45 INFO  session-svc cache hit user_id=57308 in 4ms
+2026-12-03 17:54:46 INFO  auth-gateway cache hit user_id=84297 in 3ms
+2026-12-03 17:54:46 INFO  auth-gateway cache hit user_id=50619 in 1ms
+2026-12-03 17:54:47 INFO  auth-gateway cache hit user_id=53769 in 2ms
+2026-12-03 17:54:48 INFO  session-svc cache hit user_id=52907 in 4ms
+2026-12-03 17:54:54 INFO  auth-gateway cache hit user_id=74445 in 4ms
+2026-12-03 17:54:55 INFO  session-svc cache hit user_id=97428 in 2ms
+2026-12-03 17:54:55 INFO  auth-gateway cache hit user_id=10035 in 1ms
+2026-12-03 17:54:57 INFO  auth-gateway cache hit user_id=45944 in 1ms
+2026-12-03 17:54:57 INFO  session-svc cache hit user_id=84463 in 2ms
+2026-12-03 17:54:58 INFO  session-svc cache hit user_id=38220 in 2ms
+2026-12-03 17:55:03 INFO  session-svc cache hit user_id=19974 in 3ms
+2026-12-03 17:55:03 INFO  auth-gateway cache hit user_id=48989 in 1ms
+2026-12-03 17:55:07 INFO  session-svc cache hit user_id=28591 in 3ms
+2026-12-03 17:55:07 INFO  auth-gateway cache hit user_id=25771 in 1ms
+2026-12-03 17:55:10 INFO  session-svc cache hit user_id=32882 in 1ms
+2026-12-03 17:55:11 INFO  auth-gateway cache hit user_id=69669 in 3ms
+2026-12-03 17:55:11 INFO  session-svc cache hit user_id=18294 in 2ms
+2026-12-03 17:55:12 INFO  session-svc cache hit user_id=98869 in 4ms
+2026-12-03 17:55:12 INFO  session-svc cache hit user_id=66687 in 4ms
+2026-12-03 17:55:13 INFO  auth-gateway cache hit user_id=85597 in 1ms
+2026-12-03 17:55:15 INFO  session-svc cache hit user_id=46905 in 4ms
+2026-12-03 17:55:15 INFO  session-svc cache hit user_id=13199 in 3ms
+2026-12-03 17:55:20 INFO  auth-gateway cache hit user_id=40778 in 4ms
+2026-12-03 17:55:22 INFO  auth-gateway cache hit user_id=83821 in 4ms
+2026-12-03 17:55:23 INFO  session-svc cache hit user_id=40345 in 1ms
+2026-12-03 17:55:24 INFO  auth-gateway cache hit user_id=88387 in 3ms
+2026-12-03 17:55:25 INFO  session-svc cache hit user_id=81380 in 2ms
+2026-12-03 17:55:25 INFO  session-svc cache hit user_id=82223 in 2ms
+2026-12-03 17:55:26 INFO  session-svc cache hit user_id=63346 in 2ms
+2026-12-03 17:55:27 INFO  session-svc cache hit user_id=71274 in 3ms
+2026-12-03 17:55:29 INFO  auth-gateway cache hit user_id=98166 in 4ms
+2026-12-03 17:55:31 INFO  session-svc cache hit user_id=57229 in 4ms
+2026-12-03 17:55:31 INFO  session-svc cache hit user_id=28040 in 3ms
+2026-12-03 17:55:35 INFO  session-svc cache hit user_id=69083 in 2ms
+2026-12-03 17:55:38 INFO  session-svc cache hit user_id=76368 in 2ms
+2026-12-03 17:55:39 INFO  auth-gateway cache hit user_id=85195 in 2ms
+2026-12-03 17:55:44 INFO  auth-gateway cache hit user_id=61950 in 1ms
+2026-12-03 17:55:47 INFO  auth-gateway cache hit user_id=75717 in 1ms
+2026-12-03 17:55:48 INFO  auth-gateway cache hit user_id=43386 in 2ms
+2026-12-03 17:55:50 INFO  session-svc cache hit user_id=74117 in 1ms
+2026-12-03 17:55:50 INFO  session-svc cache hit user_id=81886 in 4ms
+2026-12-03 17:55:51 INFO  session-svc cache hit user_id=38714 in 3ms
+2026-12-03 17:55:53 INFO  auth-gateway cache hit user_id=39597 in 4ms
+2026-12-03 17:55:54 INFO  auth-gateway cache hit user_id=10078 in 1ms
+2026-12-03 17:55:55 INFO  auth-gateway cache hit user_id=50180 in 2ms
+2026-12-03 17:55:57 INFO  session-svc cache hit user_id=37426 in 1ms
+2026-12-03 17:56:01 INFO  auth-gateway cache hit user_id=13080 in 1ms
+2026-12-03 17:56:01 INFO  auth-gateway cache hit user_id=37143 in 2ms
+2026-12-03 17:56:04 INFO  auth-gateway cache hit user_id=18784 in 3ms
+2026-12-03 17:56:05 INFO  auth-gateway cache hit user_id=65301 in 3ms
+2026-12-03 17:56:06 INFO  auth-gateway cache hit user_id=88323 in 3ms
+2026-12-03 17:56:07 INFO  session-svc cache hit user_id=37321 in 3ms
+2026-12-03 17:56:08 INFO  session-svc cache hit user_id=93259 in 1ms
+2026-12-03 17:56:09 INFO  auth-gateway cache hit user_id=75535 in 3ms
+2026-12-03 17:56:10 INFO  session-svc cache hit user_id=72075 in 4ms
+2026-12-03 17:56:12 INFO  auth-gateway cache hit user_id=65404 in 3ms
+2026-12-03 17:56:16 INFO  session-svc cache hit user_id=13581 in 4ms
+2026-12-03 17:56:16 INFO  session-svc cache hit user_id=21380 in 4ms
+2026-12-03 17:56:17 INFO  auth-gateway cache hit user_id=20874 in 2ms
+2026-12-03 17:56:19 INFO  auth-gateway cache hit user_id=69596 in 4ms
+2026-12-03 17:56:21 INFO  auth-gateway cache hit user_id=89116 in 4ms
+2026-12-03 17:56:21 INFO  session-svc cache hit user_id=82433 in 4ms
+2026-12-03 17:56:22 INFO  session-svc cache hit user_id=22445 in 1ms
+2026-12-03 17:56:23 INFO  auth-gateway cache hit user_id=76361 in 4ms
+2026-12-03 17:56:24 INFO  auth-gateway cache hit user_id=70709 in 3ms
+2026-12-03 17:56:25 INFO  session-svc cache hit user_id=80210 in 1ms
+2026-12-03 17:56:26 INFO  auth-gateway cache hit user_id=77729 in 4ms
+2026-12-03 17:56:26 INFO  session-svc cache hit user_id=48455 in 2ms
+2026-12-03 17:56:27 INFO  session-svc cache hit user_id=65932 in 1ms
+2026-12-03 17:56:29 INFO  auth-gateway cache hit user_id=36099 in 4ms
+2026-12-03 17:56:29 INFO  auth-gateway cache hit user_id=60764 in 2ms
+2026-12-03 17:56:32 INFO  auth-gateway cache hit user_id=49620 in 2ms
+2026-12-03 17:56:32 INFO  session-svc cache hit user_id=39980 in 4ms
+2026-12-03 17:56:34 INFO  auth-gateway cache hit user_id=23308 in 2ms
+2026-12-03 17:56:35 INFO  auth-gateway cache hit user_id=67422 in 4ms
+2026-12-03 17:56:35 INFO  session-svc cache hit user_id=12691 in 3ms
+2026-12-03 17:56:37 INFO  auth-gateway cache hit user_id=64869 in 4ms
+2026-12-03 17:56:37 INFO  session-svc cache hit user_id=83044 in 4ms
+2026-12-03 17:56:38 INFO  auth-gateway cache hit user_id=44442 in 3ms
+2026-12-03 17:56:39 INFO  auth-gateway cache hit user_id=28025 in 1ms
+2026-12-03 17:56:39 INFO  auth-gateway cache hit user_id=84766 in 2ms
+2026-12-03 17:56:41 INFO  session-svc cache hit user_id=96489 in 3ms
+2026-12-03 17:56:42 INFO  session-svc cache hit user_id=18758 in 2ms
+2026-12-03 17:56:43 INFO  auth-gateway cache hit user_id=83356 in 1ms
+2026-12-03 17:56:44 INFO  auth-gateway cache hit user_id=49366 in 2ms
+2026-12-03 17:56:46 INFO  session-svc cache hit user_id=11467 in 3ms
+2026-12-03 17:56:46 INFO  auth-gateway cache hit user_id=24778 in 3ms
+2026-12-03 17:56:47 INFO  auth-gateway cache hit user_id=49759 in 2ms
+2026-12-03 17:56:48 INFO  auth-gateway cache hit user_id=72965 in 2ms
+2026-12-03 17:56:48 INFO  session-svc cache hit user_id=72688 in 4ms
+2026-12-03 17:56:49 INFO  auth-gateway cache hit user_id=60837 in 1ms
+2026-12-03 17:56:49 INFO  auth-gateway cache hit user_id=76829 in 2ms
+2026-12-03 17:56:52 INFO  auth-gateway cache hit user_id=72611 in 1ms
+2026-12-03 17:56:53 INFO  auth-gateway cache hit user_id=92174 in 4ms
+2026-12-03 17:56:56 INFO  session-svc cache hit user_id=39536 in 3ms
+2026-12-03 17:56:57 INFO  session-svc cache hit user_id=15624 in 3ms
+2026-12-03 17:56:59 INFO  auth-gateway cache hit user_id=35245 in 3ms
+2026-12-03 17:56:59 INFO  auth-gateway cache hit user_id=26688 in 4ms
+2026-12-03 17:57:01 INFO  session-svc cache hit user_id=94677 in 2ms
+2026-12-03 17:57:01 INFO  session-svc cache hit user_id=75160 in 1ms
+2026-12-03 17:57:02 INFO  auth-gateway cache hit user_id=64698 in 1ms
+2026-12-03 17:57:03 INFO  auth-gateway cache hit user_id=94069 in 1ms
+2026-12-03 17:57:04 INFO  session-svc cache hit user_id=46809 in 4ms
+2026-12-03 17:57:05 INFO  session-svc cache hit user_id=49779 in 3ms
+2026-12-03 17:57:09 INFO  session-svc cache hit user_id=77035 in 4ms
+2026-12-03 17:57:10 INFO  auth-gateway cache hit user_id=71515 in 3ms
+2026-12-03 17:57:10 INFO  session-svc cache hit user_id=54880 in 1ms
+2026-12-03 17:57:11 INFO  session-svc cache hit user_id=45553 in 3ms
+2026-12-03 17:57:12 INFO  auth-gateway cache hit user_id=51032 in 3ms
+2026-12-03 17:57:15 INFO  auth-gateway cache hit user_id=55680 in 3ms
+2026-12-03 17:57:16 INFO  session-svc cache hit user_id=77852 in 4ms
+2026-12-03 17:57:16 INFO  session-svc cache hit user_id=97776 in 2ms
+2026-12-03 17:57:18 INFO  auth-gateway cache hit user_id=48668 in 2ms
+2026-12-03 17:57:20 INFO  session-svc cache hit user_id=81142 in 3ms
+2026-12-03 17:57:20 INFO  session-svc cache hit user_id=86251 in 2ms
+2026-12-03 17:57:21 INFO  session-svc cache hit user_id=93701 in 2ms
+2026-12-03 17:57:21 INFO  session-svc cache hit user_id=33996 in 4ms
+2026-12-03 17:57:22 INFO  session-svc cache hit user_id=73483 in 3ms
+2026-12-03 17:57:26 INFO  session-svc cache hit user_id=80439 in 3ms
+2026-12-03 17:57:26 INFO  auth-gateway cache hit user_id=43100 in 1ms
+2026-12-03 17:57:31 INFO  session-svc cache hit user_id=10428 in 1ms
+2026-12-03 17:57:31 INFO  session-svc cache hit user_id=74887 in 4ms
+2026-12-03 17:57:35 INFO  session-svc cache hit user_id=76993 in 4ms
+2026-12-03 17:57:36 INFO  auth-gateway cache hit user_id=66060 in 4ms
+2026-12-03 17:57:37 INFO  session-svc cache hit user_id=67301 in 4ms
+2026-12-03 17:57:38 INFO  auth-gateway cache hit user_id=33737 in 1ms
+2026-12-03 17:57:38 INFO  auth-gateway cache hit user_id=15378 in 1ms
+2026-12-03 17:57:39 INFO  session-svc cache hit user_id=26701 in 1ms
+2026-12-03 17:57:42 INFO  session-svc cache hit user_id=36855 in 1ms
+2026-12-03 17:57:45 INFO  auth-gateway cache hit user_id=11291 in 1ms
+2026-12-03 17:57:46 INFO  session-svc cache hit user_id=47249 in 4ms
+2026-12-03 17:57:47 INFO  auth-gateway cache hit user_id=91043 in 3ms
+2026-12-03 17:57:50 INFO  session-svc cache hit user_id=40980 in 2ms
+2026-12-03 17:57:51 INFO  session-svc cache hit user_id=38819 in 2ms
+2026-12-03 17:57:53 INFO  session-svc cache hit user_id=36626 in 1ms
+2026-12-03 17:57:57 INFO  auth-gateway cache hit user_id=84873 in 3ms
+2026-12-03 17:58:00 INFO  auth-gateway cache hit user_id=22541 in 2ms
+2026-12-03 17:58:02 INFO  auth-gateway cache hit user_id=41722 in 4ms
+2026-12-03 17:58:04 INFO  auth-gateway cache hit user_id=38880 in 3ms
+2026-12-03 17:58:04 INFO  auth-gateway cache hit user_id=97970 in 3ms
+2026-12-03 17:58:05 WARN  session-svc Redis memory usage at 93.5% (maxmemory 2GB)
+2026-12-03 17:58:05 INFO  session-svc cache hit user_id=68479 in 2ms
+2026-12-03 17:58:05 INFO  auth-gateway cache hit user_id=63547 in 4ms
+2026-12-03 17:58:06 INFO  session-svc cache hit user_id=90616 in 4ms
+2026-12-03 17:58:07 INFO  session-svc cache hit user_id=36886 in 4ms
+2026-12-03 17:58:08 INFO  session-svc cache hit user_id=52215 in 1ms
+2026-12-03 17:58:09 INFO  session-svc cache hit user_id=67958 in 2ms
+2026-12-03 17:58:09 INFO  auth-gateway cache hit user_id=88768 in 4ms
+2026-12-03 17:58:10 INFO  session-svc cache hit user_id=37149 in 2ms
+2026-12-03 17:58:10 INFO  session-svc cache hit user_id=45932 in 2ms
+2026-12-03 17:58:12 INFO  auth-gateway cache hit user_id=59734 in 4ms
+2026-12-03 17:58:16 INFO  auth-gateway cache hit user_id=94603 in 1ms
+2026-12-03 17:58:17 INFO  auth-gateway cache hit user_id=60969 in 3ms
+2026-12-03 17:58:18 INFO  auth-gateway cache hit user_id=74350 in 4ms
+2026-12-03 17:58:20 INFO  session-svc cache hit user_id=21725 in 4ms
+2026-12-03 17:58:20 INFO  auth-gateway cache hit user_id=45274 in 3ms
+2026-12-03 17:58:24 INFO  session-svc cache hit user_id=72721 in 2ms
+2026-12-03 17:58:24 INFO  auth-gateway cache hit user_id=14757 in 4ms
+2026-12-03 17:58:25 INFO  auth-gateway cache hit user_id=21792 in 2ms
+2026-12-03 17:58:25 INFO  auth-gateway cache hit user_id=42819 in 1ms
+2026-12-03 17:58:26 INFO  session-svc cache hit user_id=69388 in 2ms
+2026-12-03 17:58:27 INFO  session-svc cache hit user_id=46505 in 2ms
+2026-12-03 17:58:27 INFO  session-svc cache hit user_id=31840 in 1ms
+2026-12-03 17:58:28 INFO  auth-gateway cache hit user_id=91388 in 1ms
+2026-12-03 17:58:29 INFO  auth-gateway cache hit user_id=47780 in 4ms
+2026-12-03 17:58:33 INFO  auth-gateway cache hit user_id=40965 in 1ms
+2026-12-03 17:58:35 INFO  auth-gateway cache hit user_id=88988 in 1ms
+2026-12-03 17:58:36 INFO  auth-gateway cache hit user_id=45264 in 2ms
+2026-12-03 17:58:37 INFO  session-svc cache hit user_id=82540 in 3ms
+2026-12-03 17:58:39 INFO  auth-gateway cache hit user_id=79947 in 2ms
+2026-12-03 17:58:39 INFO  auth-gateway cache hit user_id=52661 in 2ms
+2026-12-03 17:58:41 INFO  auth-gateway cache hit user_id=75655 in 1ms
+2026-12-03 17:58:42 INFO  auth-gateway cache hit user_id=16336 in 4ms
+2026-12-03 17:58:42 INFO  auth-gateway cache hit user_id=41709 in 3ms
+2026-12-03 17:58:44 INFO  session-svc cache hit user_id=70608 in 2ms
+2026-12-03 17:58:44 INFO  auth-gateway cache hit user_id=42534 in 2ms
+2026-12-03 17:58:46 INFO  auth-gateway cache hit user_id=18791 in 4ms
+2026-12-03 17:58:46 INFO  session-svc cache hit user_id=70394 in 4ms
+2026-12-03 17:58:48 INFO  session-svc cache hit user_id=82130 in 4ms
+2026-12-03 17:58:51 INFO  session-svc cache hit user_id=94849 in 3ms
+2026-12-03 17:58:53 INFO  session-svc cache hit user_id=42955 in 4ms
+2026-12-03 17:58:54 INFO  session-svc cache hit user_id=26546 in 1ms
+2026-12-03 17:58:54 INFO  session-svc cache hit user_id=49117 in 1ms
+2026-12-03 17:58:55 INFO  session-svc cache hit user_id=60144 in 4ms
+2026-12-03 17:58:56 INFO  auth-gateway cache hit user_id=51228 in 4ms
+2026-12-03 17:58:56 INFO  auth-gateway cache hit user_id=38255 in 4ms
+2026-12-03 17:58:59 INFO  auth-gateway cache hit user_id=68974 in 2ms
+2026-12-03 17:59:00 INFO  session-svc cache hit user_id=61951 in 2ms
+2026-12-03 17:59:01 INFO  auth-gateway cache hit user_id=67544 in 3ms
+2026-12-03 17:59:01 INFO  session-svc cache hit user_id=70975 in 3ms
+2026-12-03 17:59:04 INFO  session-svc cache hit user_id=27093 in 4ms
+2026-12-03 17:59:09 INFO  auth-gateway cache hit user_id=29075 in 1ms
+2026-12-03 17:59:09 INFO  auth-gateway cache hit user_id=55947 in 4ms
+2026-12-03 17:59:13 INFO  session-svc cache hit user_id=20239 in 3ms
+2026-12-03 17:59:13 INFO  session-svc cache hit user_id=15311 in 4ms
+2026-12-03 17:59:14 INFO  session-svc cache hit user_id=35359 in 3ms
+2026-12-03 17:59:18 INFO  auth-gateway cache hit user_id=11449 in 1ms
+2026-12-03 17:59:18 INFO  session-svc cache hit user_id=17849 in 1ms
+2026-12-03 17:59:19 INFO  session-svc cache hit user_id=13164 in 4ms
+2026-12-03 17:59:20 INFO  session-svc cache hit user_id=55472 in 3ms
+2026-12-03 17:59:20 INFO  auth-gateway cache hit user_id=77763 in 1ms
+2026-12-03 17:59:23 INFO  session-svc cache hit user_id=66807 in 1ms
+2026-12-03 17:59:25 INFO  auth-gateway cache hit user_id=30097 in 4ms
+2026-12-03 17:59:25 INFO  session-svc cache hit user_id=93257 in 3ms
+2026-12-03 17:59:26 INFO  auth-gateway cache hit user_id=22214 in 4ms
+2026-12-03 17:59:26 INFO  auth-gateway cache hit user_id=15490 in 1ms
+2026-12-03 17:59:27 INFO  auth-gateway cache hit user_id=35492 in 4ms
+2026-12-03 17:59:28 INFO  session-svc cache hit user_id=29876 in 4ms
+2026-12-03 17:59:29 INFO  session-svc cache hit user_id=37605 in 1ms
+2026-12-03 17:59:36 INFO  auth-gateway cache hit user_id=14910 in 3ms
+2026-12-03 17:59:38 INFO  auth-gateway cache hit user_id=38717 in 4ms
+2026-12-03 17:59:41 INFO  auth-gateway cache hit user_id=98160 in 4ms
+2026-12-03 17:59:42 INFO  session-svc cache hit user_id=54923 in 3ms
+2026-12-03 17:59:44 INFO  session-svc cache hit user_id=85634 in 3ms
+2026-12-03 17:59:46 INFO  session-svc cache hit user_id=79036 in 2ms
+2026-12-03 17:59:47 INFO  session-svc cache hit user_id=87837 in 2ms
+2026-12-03 17:59:48 INFO  auth-gateway cache hit user_id=66868 in 4ms
+2026-12-03 17:59:48 INFO  session-svc cache hit user_id=75388 in 4ms
+2026-12-03 17:59:49 INFO  session-svc cache hit user_id=43769 in 1ms
+2026-12-03 17:59:51 INFO  auth-gateway cache hit user_id=38698 in 2ms
+2026-12-03 17:59:52 INFO  auth-gateway cache hit user_id=22923 in 3ms
+2026-12-03 17:59:53 INFO  session-svc cache hit user_id=64957 in 3ms
+2026-12-03 17:59:53 INFO  auth-gateway cache hit user_id=31292 in 4ms
+2026-12-03 17:59:57 INFO  auth-gateway cache hit user_id=51150 in 1ms
+2026-12-03 17:59:58 INFO  session-svc cache hit user_id=30191 in 4ms
+2026-12-03 17:59:59 INFO  auth-gateway cache hit user_id=53749 in 3ms
+2026-12-03 18:00:00 INFO  auth-gateway cache hit user_id=73769 in 4ms
+2026-12-03 18:00:03 INFO  session-svc cache hit user_id=87125 in 2ms
+2026-12-03 18:00:04 INFO  auth-gateway cache hit user_id=47547 in 2ms
+2026-12-03 18:00:05 INFO  auth-gateway cache hit user_id=54054 in 2ms
+2026-12-03 18:00:07 INFO  session-svc cache hit user_id=20863 in 1ms
+2026-12-03 18:00:07 INFO  auth-gateway cache hit user_id=29666 in 4ms
+2026-12-03 18:00:08 INFO  auth-gateway cache hit user_id=94930 in 2ms
+2026-12-03 18:00:15 INFO  auth-gateway cache hit user_id=71762 in 2ms
+2026-12-03 18:00:15 INFO  session-svc cache hit user_id=58072 in 3ms
+2026-12-03 18:00:17 INFO  auth-gateway cache hit user_id=15299 in 2ms
+2026-12-03 18:00:20 INFO  session-svc cache hit user_id=23103 in 1ms
+2026-12-03 18:00:28 INFO  auth-gateway cache hit user_id=15179 in 1ms
+2026-12-03 18:00:30 INFO  auth-gateway cache hit user_id=32273 in 4ms
+2026-12-03 18:00:33 INFO  session-svc cache hit user_id=24095 in 3ms
+2026-12-03 18:00:34 INFO  auth-gateway cache hit user_id=90312 in 3ms
+2026-12-03 18:00:34 INFO  session-svc cache hit user_id=89451 in 3ms
+2026-12-03 18:00:35 INFO  auth-gateway cache hit user_id=75066 in 2ms
+2026-12-03 18:00:36 INFO  auth-gateway cache hit user_id=61562 in 3ms
+2026-12-03 18:00:38 INFO  session-svc cache hit user_id=69311 in 3ms
+2026-12-03 18:00:42 INFO  session-svc cache hit user_id=48489 in 4ms
+2026-12-03 18:00:43 INFO  auth-gateway cache hit user_id=50543 in 3ms
+2026-12-03 18:00:43 INFO  session-svc cache hit user_id=29493 in 2ms
+2026-12-03 18:00:44 INFO  auth-gateway cache hit user_id=87028 in 1ms
+2026-12-03 18:00:44 INFO  session-svc cache hit user_id=26529 in 2ms
+2026-12-03 18:00:46 INFO  session-svc cache hit user_id=53611 in 3ms
+2026-12-03 18:00:47 INFO  session-svc cache hit user_id=67060 in 4ms
+2026-12-03 18:00:48 INFO  session-svc cache hit user_id=37495 in 4ms
+2026-12-03 18:00:49 INFO  session-svc cache hit user_id=30516 in 4ms
+2026-12-03 18:00:50 INFO  auth-gateway cache hit user_id=16411 in 1ms
+2026-12-03 18:00:53 INFO  session-svc cache hit user_id=61060 in 2ms
+2026-12-03 18:00:55 INFO  session-svc cache hit user_id=96288 in 4ms
+2026-12-03 18:00:57 INFO  session-svc cache hit user_id=68931 in 2ms
+2026-12-03 18:00:59 INFO  session-svc cache hit user_id=96298 in 3ms
+2026-12-03 18:01:04 INFO  auth-gateway cache hit user_id=10975 in 2ms
+2026-12-03 18:01:05 WARN  session-svc Redis memory usage at 97.1% (maxmemory 2GB)
+2026-12-03 18:01:08 INFO  session-svc cache hit user_id=22218 in 4ms
+2026-12-03 18:01:11 INFO  session-svc cache hit user_id=29420 in 1ms
+2026-12-03 18:01:14 INFO  auth-gateway cache hit user_id=77211 in 4ms
+2026-12-03 18:01:19 INFO  auth-gateway cache hit user_id=33660 in 4ms
+2026-12-03 18:01:19 INFO  auth-gateway cache hit user_id=92776 in 3ms
+2026-12-03 18:01:21 INFO  session-svc cache hit user_id=54194 in 1ms
+2026-12-03 18:01:21 INFO  auth-gateway cache hit user_id=37664 in 2ms
+2026-12-03 18:01:22 INFO  session-svc cache hit user_id=79582 in 4ms
+2026-12-03 18:01:25 INFO  auth-gateway cache hit user_id=67008 in 1ms
+2026-12-03 18:01:26 INFO  session-svc cache hit user_id=80620 in 4ms
+2026-12-03 18:01:26 INFO  session-svc cache hit user_id=12348 in 4ms
+2026-12-03 18:01:28 INFO  auth-gateway cache hit user_id=72195 in 4ms
+2026-12-03 18:01:31 INFO  auth-gateway cache hit user_id=51311 in 2ms
+2026-12-03 18:01:32 INFO  session-svc cache hit user_id=95466 in 1ms
+2026-12-03 18:01:34 INFO  session-svc cache hit user_id=61748 in 3ms
+2026-12-03 18:01:35 INFO  auth-gateway cache hit user_id=15314 in 2ms
+2026-12-03 18:01:39 INFO  session-svc cache hit user_id=41323 in 4ms
+2026-12-03 18:01:40 INFO  auth-gateway cache hit user_id=19975 in 3ms
+2026-12-03 18:01:41 INFO  session-svc cache hit user_id=12142 in 3ms
+2026-12-03 18:01:43 INFO  auth-gateway cache hit user_id=75095 in 2ms
+2026-12-03 18:01:44 INFO  session-svc cache hit user_id=25187 in 2ms
+2026-12-03 18:01:48 INFO  session-svc cache hit user_id=83499 in 3ms
+2026-12-03 18:01:48 INFO  auth-gateway cache hit user_id=11862 in 4ms
+2026-12-03 18:01:49 INFO  auth-gateway cache hit user_id=72896 in 1ms
+2026-12-03 18:01:49 INFO  session-svc cache hit user_id=32154 in 3ms
+2026-12-03 18:01:51 INFO  session-svc cache hit user_id=31215 in 4ms
+2026-12-03 18:01:51 INFO  auth-gateway cache hit user_id=57373 in 1ms
+2026-12-03 18:01:53 INFO  session-svc cache hit user_id=50565 in 1ms
+2026-12-03 18:01:54 INFO  auth-gateway cache hit user_id=25917 in 1ms
+2026-12-03 18:01:58 INFO  auth-gateway cache hit user_id=45396 in 2ms
+2026-12-03 18:01:58 INFO  session-svc cache hit user_id=54240 in 1ms
+2026-12-03 18:01:59 INFO  session-svc cache hit user_id=76948 in 1ms
+2026-12-03 18:02:00 INFO  session-svc cache hit user_id=20914 in 3ms
+2026-12-03 18:02:02 INFO  session-svc cache hit user_id=33120 in 4ms
+2026-12-03 18:02:05 INFO  session-svc cache hit user_id=12389 in 1ms
+2026-12-03 18:02:10 WARN  session-svc Redis memory usage at 98.4% (maxmemory 2GB reached)
+2026-12-03 18:02:12 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:12 ERROR session-svc Failed to write session
+Traceback (most recent call last):
+  File "/srv/session/store.py", line 52, in save
+    self.redis.setex(key, ttl, payload)
+redis.exceptions.ResponseError: OOM command not allowed when used memory > 'maxmemory'.
+2026-12-03 18:02:12 INFO  auth-gateway cache hit user_id=29111 in 3ms
+2026-12-03 18:02:12 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:12 INFO  auth-gateway cache hit user_id=72742 in 3ms
+2026-12-03 18:02:13 INFO  session-svc cache hit user_id=66675 in 1ms
+2026-12-03 18:02:13 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:15 INFO  session-svc cache hit user_id=37834 in 2ms
+2026-12-03 18:02:15 INFO  session-svc cache hit user_id=86854 in 1ms
+2026-12-03 18:02:16 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=15769
+2026-12-03 18:02:16 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=36909
+2026-12-03 18:02:17 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=38902
+2026-12-03 18:02:17 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:17 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=21715
+2026-12-03 18:02:18 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=91899
+2026-12-03 18:02:18 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:18 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=65328
+2026-12-03 18:02:19 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=81660
+2026-12-03 18:02:19 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:19 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=52184
+2026-12-03 18:02:19 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:20 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=99304
+2026-12-03 18:02:20 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=54260
+2026-12-03 18:02:21 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=11511
+2026-12-03 18:02:21 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:21 INFO  auth-gateway cache hit user_id=96117 in 4ms
+2026-12-03 18:02:21 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=97147
+2026-12-03 18:02:21 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:22 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:22 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=13977
+2026-12-03 18:02:22 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:22 INFO  session-svc cache hit user_id=60760 in 3ms
+2026-12-03 18:02:22 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=31616
+2026-12-03 18:02:22 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:23 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:23 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=93498
+2026-12-03 18:02:23 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=20830
+2026-12-03 18:02:23 INFO  auth-gateway cache hit user_id=15500 in 1ms
+2026-12-03 18:02:23 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:24 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=73016
+2026-12-03 18:02:24 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:24 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:24 INFO  auth-gateway cache hit user_id=84834 in 3ms
+2026-12-03 18:02:24 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:24 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:24 INFO  session-svc cache hit user_id=95028 in 3ms
+2026-12-03 18:02:25 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=22879
+2026-12-03 18:02:25 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:25 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:25 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=80651
+2026-12-03 18:02:25 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:25 INFO  auth-gateway cache hit user_id=51309 in 4ms
+2026-12-03 18:02:26 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:26 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=17503
+2026-12-03 18:02:26 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:26 INFO  auth-gateway cache hit user_id=87941 in 1ms
+2026-12-03 18:02:26 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:26 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=89281
+2026-12-03 18:02:27 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:27 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=29631
+2026-12-03 18:02:27 INFO  session-svc cache hit user_id=74794 in 3ms
+2026-12-03 18:02:27 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:28 INFO  auth-gateway cache hit user_id=93634 in 3ms
+2026-12-03 18:02:28 INFO  session-svc cache hit user_id=48463 in 1ms
+2026-12-03 18:02:28 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=51005
+2026-12-03 18:02:28 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:29 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=25093
+2026-12-03 18:02:29 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:29 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=76062
+2026-12-03 18:02:29 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:30 WARN  postgres-exporter primary cpu at 93% active_connections=184
+2026-12-03 18:02:30 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=48291
+2026-12-03 18:02:30 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:30 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=21146
+2026-12-03 18:02:30 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:31 INFO  auth-gateway cache hit user_id=49348 in 2ms
+2026-12-03 18:02:31 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=29391
+2026-12-03 18:02:31 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:31 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=85547
+2026-12-03 18:02:32 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=47641
+2026-12-03 18:02:32 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=20040
+2026-12-03 18:02:32 INFO  session-svc cache hit user_id=30058 in 3ms
+2026-12-03 18:02:32 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:32 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:33 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=47876
+2026-12-03 18:02:33 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:33 INFO  session-svc cache hit user_id=19751 in 3ms
+2026-12-03 18:02:33 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=15565
+2026-12-03 18:02:33 INFO  session-svc cache hit user_id=49298 in 4ms
+2026-12-03 18:02:34 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=71456
+2026-12-03 18:02:34 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:34 INFO  session-svc cache hit user_id=52959 in 2ms
+2026-12-03 18:02:34 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:34 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=66975
+2026-12-03 18:02:34 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:35 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:35 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=15786
+2026-12-03 18:02:35 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=10366
+2026-12-03 18:02:36 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:36 INFO  auth-gateway cache hit user_id=78806 in 1ms
+2026-12-03 18:02:36 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=42192
+2026-12-03 18:02:36 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:36 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=93449
+2026-12-03 18:02:36 INFO  auth-gateway cache hit user_id=44629 in 3ms
+2026-12-03 18:02:37 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=57378
+2026-12-03 18:02:37 INFO  auth-gateway cache hit user_id=33936 in 2ms
+2026-12-03 18:02:37 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:37 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=46055
+2026-12-03 18:02:38 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:38 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=63108
+2026-12-03 18:02:38 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:38 INFO  auth-gateway cache hit user_id=40345 in 1ms
+2026-12-03 18:02:38 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:38 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=26114
+2026-12-03 18:02:39 INFO  auth-gateway cache hit user_id=81950 in 3ms
+2026-12-03 18:02:39 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:39 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=29565
+2026-12-03 18:02:39 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:39 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:39 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=77067
+2026-12-03 18:02:40 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:40 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=52158
+2026-12-03 18:02:40 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=16422
+2026-12-03 18:02:41 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:41 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=32313
+2026-12-03 18:02:41 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:41 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=59194
+2026-12-03 18:02:41 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:42 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:42 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=82422
+2026-12-03 18:02:42 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:42 INFO  session-svc cache hit user_id=23164 in 4ms
+2026-12-03 18:02:42 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=91922
+2026-12-03 18:02:42 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:42 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:43 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=63311
+2026-12-03 18:02:43 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:43 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:43 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=63763
+2026-12-03 18:02:43 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:44 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=90505
+2026-12-03 18:02:44 INFO  auth-gateway cache hit user_id=50880 in 4ms
+2026-12-03 18:02:44 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:44 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=91014
+2026-12-03 18:02:44 INFO  session-svc cache hit user_id=45264 in 1ms
+2026-12-03 18:02:44 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:45 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:45 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=12227
+2026-12-03 18:02:45 INFO  auth-gateway cache hit user_id=87110 in 1ms
+2026-12-03 18:02:45 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:45 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=93393
+2026-12-03 18:02:45 INFO  session-svc cache hit user_id=15573 in 4ms
+2026-12-03 18:02:45 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:46 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:46 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=78920
+2026-12-03 18:02:47 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:47 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=18456
+2026-12-03 18:02:47 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:47 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:47 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=16158
+2026-12-03 18:02:48 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:48 INFO  session-svc cache hit user_id=81036 in 1ms
+2026-12-03 18:02:48 INFO  auth-gateway cache hit user_id=20749 in 3ms
+2026-12-03 18:02:48 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:48 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=61337
+2026-12-03 18:02:49 INFO  auth-gateway cache hit user_id=92685 in 1ms
+2026-12-03 18:02:49 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=79281
+2026-12-03 18:02:49 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:49 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=82848
+2026-12-03 18:02:50 INFO  auth-gateway cache hit user_id=32199 in 2ms
+2026-12-03 18:02:50 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:50 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:50 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:50 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=10651
+2026-12-03 18:02:51 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:51 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=43903
+2026-12-03 18:02:51 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:52 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=94381
+2026-12-03 18:02:52 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=72081
+2026-12-03 18:02:53 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=42638
+2026-12-03 18:02:53 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:53 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=59556
+2026-12-03 18:02:54 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:54 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=34600
+2026-12-03 18:02:54 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=18410
+2026-12-03 18:02:55 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=41749
+2026-12-03 18:02:55 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=18589
+2026-12-03 18:02:56 WARN  postgres-exporter primary cpu at 89% active_connections=189
+2026-12-03 18:02:56 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:56 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=62439
+2026-12-03 18:02:56 INFO  auth-gateway cache hit user_id=99313 in 3ms
+2026-12-03 18:02:56 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=48686
+2026-12-03 18:02:57 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:57 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:57 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=78383
+2026-12-03 18:02:57 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:57 INFO  auth-gateway cache hit user_id=74572 in 2ms
+2026-12-03 18:02:57 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=97752
+2026-12-03 18:02:57 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:58 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:02:58 INFO  auth-gateway cache hit user_id=90380 in 4ms
+2026-12-03 18:02:58 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=50304
+2026-12-03 18:02:58 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:58 INFO  session-svc cache hit user_id=55123 in 2ms
+2026-12-03 18:02:58 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=30787
+2026-12-03 18:02:59 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:02:59 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=65023
+2026-12-03 18:02:59 INFO  session-svc cache hit user_id=85803 in 3ms
+2026-12-03 18:02:59 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=27106
+2026-12-03 18:02:59 INFO  auth-gateway cache hit user_id=65079 in 3ms
+2026-12-03 18:03:00 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=79248
+2026-12-03 18:03:00 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:03:00 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:00 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=23643
+2026-12-03 18:03:01 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:03:01 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=43010
+2026-12-03 18:03:01 INFO  session-svc cache hit user_id=10190 in 1ms
+2026-12-03 18:03:01 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:01 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=15344
+2026-12-03 18:03:02 INFO  auth-gateway cache hit user_id=43152 in 2ms
+2026-12-03 18:03:02 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:02 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=48223
+2026-12-03 18:03:02 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:03 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:03:03 INFO  auth-gateway cache hit user_id=97952 in 2ms
+2026-12-03 18:03:03 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:03 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=92789
+2026-12-03 18:03:03 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:03:03 INFO  auth-gateway cache hit user_id=40258 in 2ms
+2026-12-03 18:03:03 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:03 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=56488
+2026-12-03 18:03:04 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:03:04 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:03:05 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=58977
+2026-12-03 18:03:05 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:03:05 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=15546
+2026-12-03 18:03:05 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:05 INFO  auth-gateway cache hit user_id=99662 in 4ms
+2026-12-03 18:03:06 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=40025
+2026-12-03 18:03:06 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:06 INFO  auth-gateway cache hit user_id=46247 in 1ms
+2026-12-03 18:03:06 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=58371
+2026-12-03 18:03:06 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:06 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:03:07 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=99546
+2026-12-03 18:03:07 WARN  postgres-exporter primary cpu at 89% active_connections=196
+2026-12-03 18:03:07 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:07 INFO  auth-gateway cache hit user_id=24519 in 1ms
+2026-12-03 18:03:07 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:03:07 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=35122
+2026-12-03 18:03:07 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:03:08 INFO  session-svc cache hit user_id=37044 in 4ms
+2026-12-03 18:03:08 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:03:08 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=13049
+2026-12-03 18:03:08 INFO  auth-gateway cache hit user_id=58333 in 3ms
+2026-12-03 18:03:09 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=71581
+2026-12-03 18:03:09 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=63895
+2026-12-03 18:03:09 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:10 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=48089
+2026-12-03 18:03:10 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=79514
+2026-12-03 18:03:10 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:03:11 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=12948
+2026-12-03 18:03:11 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:11 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:03:11 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=24282
+2026-12-03 18:03:12 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=82887
+2026-12-03 18:03:12 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=77993
+2026-12-03 18:03:12 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:13 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=46101
+2026-12-03 18:03:13 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:03:13 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:13 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=27596
+2026-12-03 18:03:13 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:13 INFO  session-svc cache hit user_id=96444 in 3ms
+2026-12-03 18:03:14 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:03:14 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=18064
+2026-12-03 18:03:14 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:03:14 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=54555
+2026-12-03 18:03:14 INFO  auth-gateway cache hit user_id=93237 in 2ms
+2026-12-03 18:03:15 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:15 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=93765
+2026-12-03 18:03:15 INFO  session-svc cache hit user_id=34641 in 2ms
+2026-12-03 18:03:15 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:03:15 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=48191
+2026-12-03 18:03:15 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:16 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=38329
+2026-12-03 18:03:16 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:16 INFO  session-svc cache hit user_id=67337 in 1ms
+2026-12-03 18:03:16 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:03:16 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=56538
+2026-12-03 18:03:16 INFO  session-svc cache hit user_id=70762 in 2ms
+2026-12-03 18:03:17 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:17 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=78971
+2026-12-03 18:03:17 INFO  auth-gateway cache hit user_id=70128 in 3ms
+2026-12-03 18:03:17 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=51297
+2026-12-03 18:03:17 INFO  auth-gateway cache hit user_id=47645 in 2ms
+2026-12-03 18:03:18 INFO  auth-gateway cache hit user_id=65856 in 1ms
+2026-12-03 18:03:18 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:03:18 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:18 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=26014
+2026-12-03 18:03:18 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:03:18 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:18 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=39082
+2026-12-03 18:03:19 INFO  auth-gateway cache hit user_id=86871 in 4ms
+2026-12-03 18:03:19 WARN  postgres-exporter primary cpu at 97% active_connections=189
+2026-12-03 18:03:19 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:19 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=23392
+2026-12-03 18:03:19 INFO  auth-gateway cache hit user_id=68896 in 2ms
+2026-12-03 18:03:19 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:03:20 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=88624
+2026-12-03 18:03:20 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=71138
+2026-12-03 18:03:20 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:20 WARN  postgres-exporter primary cpu at 92% active_connections=187
+2026-12-03 18:03:21 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=26223
+2026-12-03 18:03:21 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:21 INFO  session-svc cache hit user_id=72499 in 4ms
+2026-12-03 18:03:21 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=89489
+2026-12-03 18:03:21 INFO  session-svc cache hit user_id=38909 in 4ms
+2026-12-03 18:03:22 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:03:22 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=41600
+2026-12-03 18:03:23 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:23 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=92689
+2026-12-03 18:03:23 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:03:23 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=74563
+2026-12-03 18:03:23 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:23 WARN  postgres-exporter primary cpu at 96% active_connections=195
+2026-12-03 18:03:24 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=63083
+2026-12-03 18:03:24 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:24 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=39585
+2026-12-03 18:03:25 INFO  auth-gateway cache hit user_id=40726 in 4ms
+2026-12-03 18:03:25 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:25 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=63300
+2026-12-03 18:03:25 INFO  auth-gateway cache hit user_id=24394 in 3ms
+2026-12-03 18:03:26 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=20071
+2026-12-03 18:03:26 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:27 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=90199
+2026-12-03 18:03:27 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=75099
+2026-12-03 18:03:27 INFO  session-svc cache hit user_id=22954 in 3ms
+2026-12-03 18:03:27 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:28 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:03:28 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=52918
+2026-12-03 18:03:28 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:28 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:28 WARN  postgres-exporter primary cpu at 88% active_connections=198
+2026-12-03 18:03:29 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=22492
+2026-12-03 18:03:29 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:03:30 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=75625
+2026-12-03 18:03:30 INFO  session-svc cache hit user_id=62915 in 1ms
+2026-12-03 18:03:30 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:03:30 WARN  postgres-exporter primary cpu at 94% active_connections=186
+2026-12-03 18:03:30 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:30 INFO  auth-gateway cache hit user_id=41617 in 3ms
+2026-12-03 18:03:30 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=82423
+2026-12-03 18:03:31 INFO  auth-gateway cache hit user_id=97614 in 2ms
+2026-12-03 18:03:31 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=78743
+2026-12-03 18:03:32 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=11398
+2026-12-03 18:03:32 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:32 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:32 INFO  auth-gateway cache hit user_id=29542 in 1ms
+2026-12-03 18:03:33 WARN  postgres-exporter primary cpu at 99% active_connections=185
+2026-12-03 18:03:33 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=37355
+2026-12-03 18:03:33 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:33 INFO  session-svc cache hit user_id=84442 in 3ms
+2026-12-03 18:03:33 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=13853
+2026-12-03 18:03:33 INFO  auth-gateway cache hit user_id=34559 in 1ms
+2026-12-03 18:03:34 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:03:34 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=53855
+2026-12-03 18:03:34 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:03:34 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=24681
+2026-12-03 18:03:35 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:35 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:03:35 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=88275
+2026-12-03 18:03:35 INFO  session-svc cache hit user_id=42921 in 3ms
+2026-12-03 18:03:35 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=11719
+2026-12-03 18:03:35 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:36 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:03:36 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=59452
+2026-12-03 18:03:36 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:36 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=93471
+2026-12-03 18:03:36 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:36 INFO  session-svc cache hit user_id=97796 in 3ms
+2026-12-03 18:03:37 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=44588
+2026-12-03 18:03:37 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:37 INFO  session-svc cache hit user_id=91870 in 2ms
+2026-12-03 18:03:37 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=88128
+2026-12-03 18:03:37 ERROR auth-gateway HTTP 503 Service Unavailable: auth threadpool queue full (200/200)
+2026-12-03 18:03:38 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:38 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=64461
+2026-12-03 18:03:38 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:39 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=91403
+2026-12-03 18:03:39 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:39 WARN  auth-gateway Cache miss fallback to primary Postgres DB for user_id=61348
+2026-12-03 18:03:39 ERROR session-svc RedisCommandError: OOM command not allowed when used memory > 'maxmemory'
+2026-12-03 18:03:40 INFO  session-svc cache hit user_id=16003 in 3ms
+2026-12-03 18:03:41 INFO  auth-gateway cache hit user_id=79794 in 3ms
+2026-12-03 18:03:42 INFO  session-svc cache hit user_id=83719 in 1ms
+2026-12-03 18:03:43 INFO  auth-gateway cache hit user_id=84076 in 2ms
+2026-12-03 18:03:44 INFO  auth-gateway cache hit user_id=36864 in 4ms
+2026-12-03 18:03:44 INFO  auth-gateway cache hit user_id=23449 in 4ms
+2026-12-03 18:03:46 INFO  auth-gateway cache hit user_id=38119 in 2ms
+2026-12-03 18:03:47 INFO  auth-gateway cache hit user_id=43614 in 1ms
+2026-12-03 18:03:50 INFO  session-svc cache hit user_id=25765 in 3ms
+2026-12-03 18:03:52 INFO  session-svc cache hit user_id=37405 in 1ms
+2026-12-03 18:03:52 INFO  auth-gateway cache hit user_id=90186 in 1ms
+2026-12-03 18:03:53 INFO  session-svc cache hit user_id=88423 in 2ms
+2026-12-03 18:03:53 INFO  session-svc cache hit user_id=80919 in 2ms
+2026-12-03 18:03:55 INFO  auth-gateway cache hit user_id=74166 in 2ms
+2026-12-03 18:03:57 INFO  session-svc cache hit user_id=23119 in 1ms
+2026-12-03 18:03:58 INFO  auth-gateway cache hit user_id=85454 in 3ms
+2026-12-03 18:03:59 INFO  session-svc cache hit user_id=56779 in 4ms

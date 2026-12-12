@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Incident Log Analyzer</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="shell">
+  <header class="top">
+    <div>
+      <h1>Incident Log Analyzer</h1>
+      <p class="sub">Paste logs, get a timeline, ranked root causes and next steps.</p>
+    </div>
+    <span id="llm-badge" class="badge" hidden></span>
+  </header>
+
+  <!-- INPUT VIEW -->
+  <main id="input-view">
+    <p class="note">Logs are deduplicated and grouped before the model sees them, so only the top patterns are sent.</p>
+    <div class="input-grid">
+      <section class="panel">
+        <label for="logs">Logs</label>
+        <textarea id="logs" spellcheck="false" placeholder="2026-12-02 10:14:03 ERROR payments-api db timeout after 30s&#10;2026-12-02 10:14:05 ERROR payments-api db timeout after 30s&#10;..."></textarea>
+        <p id="size-hint" class="hint"></p>
+      </section>
+
+      <aside class="panel options">
+        <h2>Options</h2>
+        <input type="file" id="file" accept=".log,.txt,text/plain" hidden>
+        <button class="btn secondary" id="upload-btn" type="button">Upload log file</button>
+
+        <label for="sample">Load a sample incident</label>
+        <select id="sample"><option value="">Choose a sample...</option></select>
+
+        <label for="service">Service</label>
+        <input type="text" id="service" placeholder="e.g. payments-api (blank = all)" maxlength="100" autocomplete="off">
+
+        <label for="window">Window</label>
+        <select id="window">
+          <option value="">Entire log</option>
+          <option value="15">Last 15 minutes</option>
+          <option value="30">Last 30 minutes</option>
+          <option value="60">Last 1 hour</option>
+          <option value="360">Last 6 hours</option>
+          <option value="1440">Last 24 hours</option>
+        </select>
+        <p class="hint">Windows count back from the newest timestamp in the log, not from today.</p>
+
+        <label for="topn">Patterns sent to the model</label>
+        <select id="topn">
+          <option value="10">Top 10</option>
+          <option value="15" selected>Top 15</option>
+          <option value="25">Top 25</option>
+        </select>
+
+        <button class="btn primary" id="analyze-btn" type="button">Analyze incident</button>
+        <p id="error" class="error" role="alert" hidden></p>
+      </aside>
+    </div>
+  </main>
+
+  <!-- RESULT VIEW -->
+  <main id="result-view" hidden>
+    <div class="result-head">
+      <h2>Incident analysis</h2>
+      <button class="btn secondary inline" id="back-btn" type="button">New analysis</button>
+    </div>
+    <p id="warning" class="warning" hidden></p>
+    <p id="summary" class="summary"></p>
+    <div id="metrics" class="metrics"></div>
+
+    <div class="output-grid">
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Incident timeline</h2>
+          <div class="btn-row">
+            <button class="link" id="expand-all" type="button">Expand all</button>
+            <button class="link" id="collapse-all" type="button">Collapse all</button>
+          </div>
+        </div>
+        <div class="legend" aria-label="Severity colour code">
+          <span class="chip sev-CRITICAL">Critical</span><span class="chip sev-ERROR">Error</span>
+          <span class="chip sev-WARN">Warning</span><span class="chip sev-INFO">Info</span>
+        </div>
+        <ol id="timeline" class="timeline"></ol>
+      </section>
+
+      <div class="stack">
+        <section class="panel">
+          <h2>Likely root causes</h2>
+          <ol id="causes" class="causes"></ol>
+        </section>
+        <section class="panel">
+          <div class="panel-head">
+            <h2>Suggested next steps</h2>
+            <span id="progress" class="hint"></span>
+          </div>
+          <ul id="steps" class="steps"></ul>
+        </section>
+      </div>
+    </div>
+
+    <details class="panel condensed">
+      <summary>Condensed input sent to the model</summary>
+      <pre id="condensed"></pre>
+    </details>
+  </main>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1540 @@
+2026-12-03 09:00:00 INFO  orders-api GET /v1/orders/97616 200 in 34ms
+2026-12-03 09:00:00 INFO  orders-api GET /v1/orders/55481 200 in 24ms
+2026-12-03 09:00:01 INFO  orders-api GET /v1/orders/33801 200 in 32ms
+2026-12-03 09:00:02 INFO  orders-api GET /v1/orders/71601 200 in 70ms
+2026-12-03 09:00:03 INFO  orders-api GET /v1/orders/78746 200 in 40ms
+2026-12-03 09:00:06 INFO  orders-api GET /v1/orders/3863 200 in 21ms
+2026-12-03 09:00:07 INFO  orders-api GET /v1/orders/74234 200 in 57ms
+2026-12-03 09:00:12 INFO  orders-api GET /v1/orders/1391 200 in 9ms
+2026-12-03 09:00:12 INFO  orders-api GET /v1/orders/29821 200 in 39ms
+2026-12-03 09:00:14 INFO  orders-api GET /v1/orders/84977 200 in 22ms
+2026-12-03 09:00:15 INFO  orders-api GET /v1/orders/30755 200 in 52ms
+2026-12-03 09:00:18 INFO  orders-api GET /v1/orders/46156 200 in 44ms
+2026-12-03 09:00:23 INFO  orders-api GET /v1/orders/98887 200 in 68ms
+2026-12-03 09:00:24 INFO  orders-api GET /v1/orders/93660 200 in 68ms
+2026-12-03 09:00:25 INFO  orders-api GET /v1/orders/87680 200 in 49ms
+2026-12-03 09:00:26 INFO  orders-api GET /v1/orders/8556 200 in 32ms
+2026-12-03 09:00:26 INFO  orders-api GET /v1/orders/30236 200 in 25ms
+2026-12-03 09:00:27 INFO  orders-api GET /v1/orders/35632 200 in 11ms
+2026-12-03 09:00:27 INFO  orders-api GET /v1/orders/90861 200 in 17ms
+2026-12-03 09:00:29 INFO  orders-api GET /v1/orders/11742 200 in 42ms
+2026-12-03 09:00:30 INFO  orders-api GET /v1/orders/17814 200 in 40ms
+2026-12-03 09:00:30 INFO  orders-api GET /v1/orders/63890 200 in 15ms
+2026-12-03 09:00:31 INFO  orders-api GET /v1/orders/3676 200 in 13ms
+2026-12-03 09:00:32 INFO  orders-api GET /v1/orders/59503 200 in 52ms
+2026-12-03 09:00:34 INFO  orders-api GET /v1/orders/53491 200 in 49ms
+2026-12-03 09:00:34 INFO  orders-api GET /v1/orders/63974 200 in 29ms
+2026-12-03 09:00:36 INFO  orders-api GET /v1/orders/69920 200 in 47ms
+2026-12-03 09:00:38 INFO  orders-api GET /v1/orders/96312 200 in 41ms
+2026-12-03 09:00:39 INFO  orders-api GET /v1/orders/76569 200 in 38ms
+2026-12-03 09:00:43 INFO  orders-api GET /v1/orders/77236 200 in 47ms
+2026-12-03 09:00:44 INFO  orders-api GET /v1/orders/79678 200 in 11ms
+2026-12-03 09:00:44 INFO  orders-api GET /v1/orders/18671 200 in 14ms
+2026-12-03 09:00:45 INFO  orders-api GET /v1/orders/15467 200 in 25ms
+2026-12-03 09:00:46 INFO  orders-api GET /v1/orders/54637 200 in 58ms
+2026-12-03 09:00:47 INFO  orders-api GET /v1/orders/55723 200 in 30ms
+2026-12-03 09:00:48 INFO  orders-api GET /v1/orders/13441 200 in 43ms
+2026-12-03 09:00:50 INFO  orders-api GET /v1/orders/87888 200 in 14ms
+2026-12-03 09:00:57 INFO  orders-api GET /v1/orders/2233 200 in 35ms
+2026-12-03 09:00:58 INFO  orders-api GET /v1/orders/28690 200 in 48ms
+2026-12-03 09:01:00 INFO  orders-api GET /v1/orders/93611 200 in 28ms
+2026-12-03 09:01:01 INFO  orders-api GET /v1/orders/32883 200 in 14ms
+2026-12-03 09:01:09 INFO  orders-api GET /v1/orders/27229 200 in 61ms
+2026-12-03 09:01:09 INFO  orders-api GET /v1/orders/79168 200 in 37ms
+2026-12-03 09:01:15 INFO  orders-api GET /v1/orders/49040 200 in 61ms
+2026-12-03 09:01:16 INFO  orders-api GET /v1/orders/24331 200 in 55ms
+2026-12-03 09:01:19 INFO  orders-api GET /v1/orders/55318 200 in 14ms
+2026-12-03 09:01:20 INFO  orders-api GET /v1/orders/40988 200 in 46ms
+2026-12-03 09:01:20 INFO  orders-api GET /v1/orders/64963 200 in 66ms
+2026-12-03 09:01:22 INFO  orders-api GET /v1/orders/10310 200 in 13ms
+2026-12-03 09:01:23 INFO  orders-api GET /v1/orders/28690 200 in 41ms
+2026-12-03 09:01:26 INFO  orders-api GET /v1/orders/94130 200 in 45ms
+2026-12-03 09:01:27 INFO  orders-api GET /v1/orders/77709 200 in 11ms
+2026-12-03 09:01:28 INFO  orders-api GET /v1/orders/22848 200 in 52ms
+2026-12-03 09:01:29 INFO  orders-api GET /v1/orders/28155 200 in 49ms
+2026-12-03 09:01:31 INFO  orders-api GET /v1/orders/66482 200 in 12ms
+2026-12-03 09:01:32 INFO  orders-api GET /v1/orders/65717 200 in 30ms
+2026-12-03 09:01:33 INFO  orders-api GET /v1/orders/90557 200 in 52ms
+2026-12-03 09:01:33 INFO  orders-api GET /v1/orders/51989 200 in 22ms
+2026-12-03 09:01:35 INFO  orders-api GET /v1/orders/91577 200 in 20ms
+2026-12-03 09:01:36 INFO  orders-api GET /v1/orders/16798 200 in 59ms
+2026-12-03 09:01:39 INFO  orders-api GET /v1/orders/11077 200 in 38ms
+2026-12-03 09:01:40 INFO  orders-api GET /v1/orders/70059 200 in 29ms
+2026-12-03 09:01:41 INFO  orders-api GET /v1/orders/5801 200 in 56ms
+2026-12-03 09:01:44 INFO  orders-api GET /v1/orders/41694 200 in 52ms
+2026-12-03 09:01:45 INFO  orders-api GET /v1/orders/8377 200 in 23ms
+2026-12-03 09:01:46 INFO  orders-api GET /v1/orders/22409 200 in 46ms
+2026-12-03 09:01:47 INFO  orders-api GET /v1/orders/39778 200 in 31ms
+2026-12-03 09:01:48 INFO  orders-api GET /v1/orders/44634 200 in 40ms
+2026-12-03 09:01:48 INFO  orders-api GET /v1/orders/92074 200 in 34ms
+2026-12-03 09:01:52 INFO  orders-api GET /v1/orders/31725 200 in 51ms
+2026-12-03 09:01:53 INFO  orders-api GET /v1/orders/77807 200 in 43ms
+2026-12-03 09:01:55 INFO  orders-api GET /v1/orders/17208 200 in 17ms
+2026-12-03 09:01:56 INFO  orders-api GET /v1/orders/37497 200 in 54ms
+2026-12-03 09:01:57 INFO  orders-api GET /v1/orders/83852 200 in 17ms
+2026-12-03 09:01:57 INFO  orders-api GET /v1/orders/43225 200 in 57ms
+2026-12-03 09:02:02 INFO  orders-api GET /v1/orders/45829 200 in 14ms
+2026-12-03 09:02:03 INFO  orders-api GET /v1/orders/36694 200 in 12ms
+2026-12-03 09:02:06 INFO  orders-api GET /v1/orders/92824 200 in 55ms
+2026-12-03 09:02:06 INFO  orders-api GET /v1/orders/74092 200 in 64ms
+2026-12-03 09:02:09 INFO  orders-api GET /v1/orders/83490 200 in 55ms
+2026-12-03 09:02:12 INFO  orders-api GET /v1/orders/34300 200 in 61ms
+2026-12-03 09:02:13 INFO  orders-api GET /v1/orders/56177 200 in 65ms
+2026-12-03 09:02:14 INFO  orders-api GET /v1/orders/14932 200 in 60ms
+2026-12-03 09:02:16 INFO  orders-api GET /v1/orders/24880 200 in 53ms
+2026-12-03 09:02:16 INFO  orders-api GET /v1/orders/5891 200 in 15ms
+2026-12-03 09:02:18 INFO  orders-api GET /v1/orders/52795 200 in 22ms
+2026-12-03 09:02:19 INFO  orders-api GET /v1/orders/35225 200 in 30ms
+2026-12-03 09:02:20 INFO  orders-api GET /v1/orders/28251 200 in 54ms
+2026-12-03 09:02:22 INFO  orders-api GET /v1/orders/33989 200 in 28ms
+2026-12-03 09:02:22 INFO  orders-api GET /v1/orders/42150 200 in 32ms
+2026-12-03 09:02:23 INFO  orders-api GET /v1/orders/7910 200 in 46ms
+2026-12-03 09:02:23 INFO  orders-api GET /v1/orders/62642 200 in 46ms
+2026-12-03 09:02:24 INFO  orders-api GET /v1/orders/87701 200 in 55ms
+2026-12-03 09:02:25 INFO  orders-api GET /v1/orders/82495 200 in 10ms
+2026-12-03 09:02:26 INFO  orders-api GET /v1/orders/57183 200 in 52ms
+2026-12-03 09:02:28 INFO  orders-api GET /v1/orders/48495 200 in 64ms
+2026-12-03 09:02:30 INFO  orders-api GET /v1/orders/71566 200 in 37ms
+2026-12-03 09:02:31 INFO  orders-api GET /v1/orders/37381 200 in 66ms
+2026-12-03 09:02:33 INFO  orders-api GET /v1/orders/74715 200 in 55ms
+2026-12-03 09:02:34 INFO  orders-api GET /v1/orders/24047 200 in 52ms
+2026-12-03 09:02:35 INFO  orders-api GET /v1/orders/64367 200 in 48ms
+2026-12-03 09:02:37 INFO  orders-api GET /v1/orders/25665 200 in 29ms
+2026-12-03 09:02:38 INFO  orders-api GET /v1/orders/13182 200 in 34ms
+2026-12-03 09:02:39 INFO  orders-api GET /v1/orders/9437 200 in 12ms
+2026-12-03 09:02:42 INFO  orders-api GET /v1/orders/29284 200 in 69ms
+2026-12-03 09:02:44 INFO  orders-api GET /v1/orders/26180 200 in 67ms
+2026-12-03 09:02:45 INFO  orders-api GET /v1/orders/4772 200 in 38ms
+2026-12-03 09:02:46 INFO  orders-api GET /v1/orders/16862 200 in 38ms
+2026-12-03 09:02:48 INFO  orders-api GET /v1/orders/93617 200 in 26ms
+2026-12-03 09:02:54 INFO  orders-api GET /v1/orders/93582 200 in 66ms
+2026-12-03 09:02:54 INFO  orders-api GET /v1/orders/18380 200 in 49ms
+2026-12-03 09:02:55 INFO  orders-api GET /v1/orders/23378 200 in 55ms
+2026-12-03 09:02:57 INFO  orders-api GET /v1/orders/36438 200 in 14ms
+2026-12-03 09:02:59 INFO  orders-api GET /v1/orders/69840 200 in 64ms
+2026-12-03 09:03:02 INFO  orders-api GET /v1/orders/95613 200 in 22ms
+2026-12-03 09:03:04 INFO  orders-api GET /v1/orders/9038 200 in 34ms
+2026-12-03 09:03:06 INFO  orders-api GET /v1/orders/33195 200 in 19ms
+2026-12-03 09:03:08 INFO  orders-api GET /v1/orders/57869 200 in 28ms
+2026-12-03 09:03:08 INFO  orders-api GET /v1/orders/2889 200 in 14ms
+2026-12-03 09:03:12 INFO  orders-api GET /v1/orders/14091 200 in 49ms
+2026-12-03 09:03:14 INFO  orders-api GET /v1/orders/39035 200 in 25ms
+2026-12-03 09:03:14 INFO  orders-api GET /v1/orders/73449 200 in 63ms
+2026-12-03 09:03:17 INFO  orders-api GET /v1/orders/21355 200 in 50ms
+2026-12-03 09:03:24 INFO  orders-api GET /v1/orders/5039 200 in 18ms
+2026-12-03 09:03:25 INFO  orders-api GET /v1/orders/33066 200 in 59ms
+2026-12-03 09:03:28 INFO  orders-api GET /v1/orders/49215 200 in 8ms
+2026-12-03 09:03:30 INFO  orders-api GET /v1/orders/41324 200 in 36ms
+2026-12-03 09:03:31 INFO  orders-api GET /v1/orders/92953 200 in 65ms
+2026-12-03 09:03:35 INFO  orders-api GET /v1/orders/16468 200 in 50ms
+2026-12-03 09:03:37 INFO  orders-api GET /v1/orders/56810 200 in 50ms
+2026-12-03 09:03:37 INFO  orders-api GET /v1/orders/45087 200 in 34ms
+2026-12-03 09:03:44 INFO  orders-api GET /v1/orders/2057 200 in 47ms
+2026-12-03 09:03:47 INFO  orders-api GET /v1/orders/38356 200 in 14ms
+2026-12-03 09:03:47 INFO  orders-api GET /v1/orders/47078 200 in 20ms
+2026-12-03 09:03:49 INFO  orders-api GET /v1/orders/82270 200 in 53ms
+2026-12-03 09:03:49 INFO  orders-api GET /v1/orders/26234 200 in 37ms
+2026-12-03 09:03:50 INFO  orders-api GET /v1/orders/41769 200 in 61ms
+2026-12-03 09:03:51 INFO  orders-api GET /v1/orders/40332 200 in 61ms
+2026-12-03 09:03:52 INFO  orders-api GET /v1/orders/13234 200 in 51ms
+2026-12-03 09:03:53 INFO  orders-api GET /v1/orders/8314 200 in 40ms
+2026-12-03 09:03:57 INFO  orders-api GET /v1/orders/24472 200 in 32ms
+2026-12-03 09:04:00 INFO  orders-api GET /v1/orders/88477 200 in 65ms
+2026-12-03 09:04:02 INFO  orders-api GET /v1/orders/10253 200 in 9ms
+2026-12-03 09:04:04 INFO  orders-api GET /v1/orders/42721 200 in 32ms
+2026-12-03 09:04:05 INFO  orders-api GET /v1/orders/36018 200 in 19ms
+2026-12-03 09:04:07 INFO  orders-api GET /v1/orders/78808 200 in 19ms
+2026-12-03 09:04:07 INFO  orders-api GET /v1/orders/23872 200 in 23ms
+2026-12-03 09:04:08 INFO  orders-api GET /v1/orders/94208 200 in 32ms
+2026-12-03 09:04:09 INFO  orders-api GET /v1/orders/88027 200 in 67ms
+2026-12-03 09:04:19 INFO  orders-api GET /v1/orders/79636 200 in 19ms
+2026-12-03 09:04:22 INFO  orders-api GET /v1/orders/75691 200 in 30ms
+2026-12-03 09:04:22 INFO  orders-api GET /v1/orders/71419 200 in 32ms
+2026-12-03 09:04:23 INFO  orders-api GET /v1/orders/33774 200 in 13ms
+2026-12-03 09:04:25 INFO  orders-api GET /v1/orders/82934 200 in 60ms
+2026-12-03 09:04:26 INFO  orders-api GET /v1/orders/99893 200 in 20ms
+2026-12-03 09:04:28 INFO  orders-api GET /v1/orders/3128 200 in 61ms
+2026-12-03 09:04:29 INFO  orders-api GET /v1/orders/31211 200 in 58ms
+2026-12-03 09:04:32 INFO  orders-api GET /v1/orders/17622 200 in 25ms
+2026-12-03 09:04:33 INFO  orders-api GET /v1/orders/20503 200 in 26ms
+2026-12-03 09:04:34 INFO  orders-api GET /v1/orders/56658 200 in 51ms
+2026-12-03 09:04:34 INFO  orders-api GET /v1/orders/98606 200 in 20ms
+2026-12-03 09:04:35 INFO  orders-api GET /v1/orders/26076 200 in 20ms
+2026-12-03 09:04:37 INFO  orders-api GET /v1/orders/89414 200 in 41ms
+2026-12-03 09:04:38 INFO  orders-api GET /v1/orders/31156 200 in 68ms
+2026-12-03 09:04:39 INFO  orders-api GET /v1/orders/28353 200 in 38ms
+2026-12-03 09:04:40 INFO  orders-api GET /v1/orders/97675 200 in 41ms
+2026-12-03 09:04:40 INFO  orders-api GET /v1/orders/81254 200 in 24ms
+2026-12-03 09:04:42 INFO  orders-api GET /v1/orders/67549 200 in 35ms
+2026-12-03 09:04:44 INFO  orders-api GET /v1/orders/48444 200 in 59ms
+2026-12-03 09:04:45 INFO  orders-api GET /v1/orders/38260 200 in 23ms
+2026-12-03 09:04:47 INFO  orders-api GET /v1/orders/24146 200 in 32ms
+2026-12-03 09:04:51 INFO  orders-api GET /v1/orders/18504 200 in 43ms
+2026-12-03 09:04:52 INFO  orders-api GET /v1/orders/3729 200 in 36ms
+2026-12-03 09:04:52 INFO  orders-api GET /v1/orders/45567 200 in 60ms
+2026-12-03 09:04:55 INFO  orders-api GET /v1/orders/76709 200 in 63ms
+2026-12-03 09:04:56 INFO  orders-api GET /v1/orders/74327 200 in 48ms
+2026-12-03 09:04:59 INFO  orders-api GET /v1/orders/69558 200 in 59ms
+2026-12-03 09:05:01 INFO  orders-api GET /v1/orders/49918 200 in 46ms
+2026-12-03 09:05:01 INFO  orders-api GET /v1/orders/63862 200 in 61ms
+2026-12-03 09:05:03 INFO  orders-api GET /v1/orders/2082 200 in 23ms
+2026-12-03 09:05:04 INFO  orders-api GET /v1/orders/80305 200 in 63ms
+2026-12-03 09:05:09 INFO  orders-api GET /v1/orders/38143 200 in 28ms
+2026-12-03 09:05:09 INFO  orders-api GET /v1/orders/79766 200 in 14ms
+2026-12-03 09:05:12 INFO  orders-api GET /v1/orders/62646 200 in 33ms
+2026-12-03 09:05:13 INFO  orders-api GET /v1/orders/34897 200 in 37ms
+2026-12-03 09:05:13 INFO  orders-api GET /v1/orders/73017 200 in 41ms
+2026-12-03 09:05:14 INFO  orders-api GET /v1/orders/5932 200 in 56ms
+2026-12-03 09:05:15 INFO  orders-api GET /v1/orders/78162 200 in 29ms
+2026-12-03 09:05:15 INFO  orders-api GET /v1/orders/73152 200 in 40ms
+2026-12-03 09:05:20 INFO  orders-api GET /v1/orders/28822 200 in 67ms
+2026-12-03 09:05:20 INFO  orders-api GET /v1/orders/38329 200 in 55ms
+2026-12-03 09:05:22 INFO  orders-api GET /v1/orders/85548 200 in 33ms
+2026-12-03 09:05:24 INFO  orders-api GET /v1/orders/68678 200 in 69ms
+2026-12-03 09:05:25 INFO  orders-api GET /v1/orders/59978 200 in 45ms
+2026-12-03 09:05:26 INFO  orders-api GET /v1/orders/76941 200 in 24ms
+2026-12-03 09:05:27 INFO  orders-api GET /v1/orders/54553 200 in 52ms
+2026-12-03 09:05:27 INFO  orders-api GET /v1/orders/92787 200 in 62ms
+2026-12-03 09:05:30 INFO  orders-api GET /v1/orders/3916 200 in 63ms
+2026-12-03 09:05:33 INFO  orders-api GET /v1/orders/57784 200 in 45ms
+2026-12-03 09:05:34 INFO  orders-api GET /v1/orders/35191 200 in 47ms
+2026-12-03 09:05:35 INFO  orders-api GET /v1/orders/11752 200 in 13ms
+2026-12-03 09:05:35 INFO  orders-api GET /v1/orders/29166 200 in 59ms
+2026-12-03 09:05:36 INFO  orders-api GET /v1/orders/94824 200 in 67ms
+2026-12-03 09:05:41 INFO  orders-api GET /v1/orders/14451 200 in 29ms
+2026-12-03 09:05:41 INFO  orders-api GET /v1/orders/47988 200 in 34ms
+2026-12-03 09:05:42 INFO  orders-api GET /v1/orders/43702 200 in 8ms
+2026-12-03 09:05:44 INFO  orders-api GET /v1/orders/11036 200 in 42ms
+2026-12-03 09:05:46 INFO  orders-api GET /v1/orders/56361 200 in 68ms
+2026-12-03 09:05:46 INFO  orders-api GET /v1/orders/13572 200 in 32ms
+2026-12-03 09:05:47 INFO  orders-api GET /v1/orders/39342 200 in 24ms
+2026-12-03 09:05:49 INFO  orders-api GET /v1/orders/95791 200 in 51ms
+2026-12-03 09:05:49 INFO  orders-api GET /v1/orders/38235 200 in 52ms
+2026-12-03 09:05:50 INFO  orders-api GET /v1/orders/49226 200 in 47ms
+2026-12-03 09:05:53 INFO  orders-api GET /v1/orders/58008 200 in 44ms
+2026-12-03 09:05:54 INFO  orders-api GET /v1/orders/3444 200 in 64ms
+2026-12-03 09:06:00 INFO  orders-api GET /v1/orders/37469 200 in 28ms
+2026-12-03 09:06:02 INFO  orders-api GET /v1/orders/3180 200 in 49ms
+2026-12-03 09:06:02 INFO  orders-api GET /v1/orders/54603 200 in 34ms
+2026-12-03 09:06:05 INFO  orders-api GET /v1/orders/76577 200 in 58ms
+2026-12-03 09:06:10 INFO  orders-api GET /v1/orders/64500 200 in 29ms
+2026-12-03 09:06:10 INFO  orders-api GET /v1/orders/18788 200 in 60ms
+2026-12-03 09:06:12 INFO  orders-api GET /v1/orders/35641 200 in 65ms
+2026-12-03 09:06:13 INFO  orders-api GET /v1/orders/74530 200 in 35ms
+2026-12-03 09:06:13 INFO  orders-api GET /v1/orders/93144 200 in 42ms
+2026-12-03 09:06:14 INFO  orders-api GET /v1/orders/44402 200 in 59ms
+2026-12-03 09:06:15 INFO  orders-api GET /v1/orders/40408 200 in 69ms
+2026-12-03 09:06:16 INFO  orders-api GET /v1/orders/18046 200 in 29ms
+2026-12-03 09:06:16 INFO  orders-api GET /v1/orders/90455 200 in 62ms
+2026-12-03 09:06:17 INFO  orders-api GET /v1/orders/43431 200 in 63ms
+2026-12-03 09:06:19 INFO  orders-api GET /v1/orders/65291 200 in 35ms
+2026-12-03 09:06:21 INFO  orders-api GET /v1/orders/50334 200 in 63ms
+2026-12-03 09:06:23 INFO  orders-api GET /v1/orders/68392 200 in 58ms
+2026-12-03 09:06:24 INFO  orders-api GET /v1/orders/54906 200 in 56ms
+2026-12-03 09:06:26 INFO  orders-api GET /v1/orders/68803 200 in 49ms
+2026-12-03 09:06:26 INFO  orders-api GET /v1/orders/33046 200 in 56ms
+2026-12-03 09:06:29 INFO  orders-api GET /v1/orders/74306 200 in 63ms
+2026-12-03 09:06:29 INFO  orders-api GET /v1/orders/51510 200 in 20ms
+2026-12-03 09:06:30 INFO  orders-api GET /v1/orders/46979 200 in 22ms
+2026-12-03 09:06:30 INFO  orders-api GET /v1/orders/12086 200 in 9ms
+2026-12-03 09:06:32 INFO  orders-api GET /v1/orders/19520 200 in 36ms
+2026-12-03 09:06:34 INFO  orders-api GET /v1/orders/50462 200 in 46ms
+2026-12-03 09:06:34 INFO  orders-api GET /v1/orders/81005 200 in 49ms
+2026-12-03 09:06:35 INFO  orders-api GET /v1/orders/39528 200 in 49ms
+2026-12-03 09:06:38 INFO  orders-api GET /v1/orders/49348 200 in 17ms
+2026-12-03 09:06:42 INFO  orders-api GET /v1/orders/93813 200 in 39ms
+2026-12-03 09:06:43 INFO  orders-api GET /v1/orders/69705 200 in 32ms
+2026-12-03 09:06:45 INFO  orders-api GET /v1/orders/7392 200 in 65ms
+2026-12-03 09:06:46 INFO  orders-api GET /v1/orders/43932 200 in 34ms
+2026-12-03 09:06:46 INFO  orders-api GET /v1/orders/26467 200 in 55ms
+2026-12-03 09:06:47 INFO  orders-api GET /v1/orders/34256 200 in 27ms
+2026-12-03 09:06:49 INFO  orders-api GET /v1/orders/28693 200 in 48ms
+2026-12-03 09:06:50 INFO  orders-api GET /v1/orders/53817 200 in 40ms
+2026-12-03 09:06:52 INFO  orders-api GET /v1/orders/50482 200 in 55ms
+2026-12-03 09:06:54 INFO  orders-api GET /v1/orders/33060 200 in 22ms
+2026-12-03 09:06:55 INFO  orders-api GET /v1/orders/10429 200 in 51ms
+2026-12-03 09:07:00 INFO  orders-api GET /v1/orders/26713 200 in 22ms
+2026-12-03 09:07:00 INFO  orders-api GET /v1/orders/90080 200 in 34ms
+2026-12-03 09:07:01 INFO  orders-api GET /v1/orders/94593 200 in 61ms
+2026-12-03 09:07:03 INFO  orders-api GET /v1/orders/7267 200 in 36ms
+2026-12-03 09:07:06 INFO  orders-api GET /v1/orders/17257 200 in 64ms
+2026-12-03 09:07:07 INFO  orders-api GET /v1/orders/37692 200 in 63ms
+2026-12-03 09:07:08 INFO  orders-api GET /v1/orders/61496 200 in 64ms
+2026-12-03 09:07:09 INFO  orders-api GET /v1/orders/89500 200 in 34ms
+2026-12-03 09:07:12 INFO  orders-api GET /v1/orders/51872 200 in 23ms
+2026-12-03 09:07:16 INFO  orders-api GET /v1/orders/59261 200 in 42ms
+2026-12-03 09:07:17 INFO  orders-api GET /v1/orders/6392 200 in 40ms
+2026-12-03 09:07:18 INFO  orders-api GET /v1/orders/73649 200 in 66ms
+2026-12-03 09:07:21 INFO  orders-api GET /v1/orders/65013 200 in 60ms
+2026-12-03 09:07:22 INFO  orders-api GET /v1/orders/65984 200 in 69ms
+2026-12-03 09:07:25 INFO  orders-api GET /v1/orders/50064 200 in 47ms
+2026-12-03 09:07:25 INFO  orders-api GET /v1/orders/38598 200 in 49ms
+2026-12-03 09:07:26 INFO  orders-api GET /v1/orders/38389 200 in 61ms
+2026-12-03 09:07:27 INFO  orders-api GET /v1/orders/44815 200 in 16ms
+2026-12-03 09:07:28 INFO  orders-api GET /v1/orders/25937 200 in 36ms
+2026-12-03 09:07:30 INFO  orders-api GET /v1/orders/34259 200 in 64ms
+2026-12-03 09:07:33 INFO  orders-api GET /v1/orders/4604 200 in 69ms
+2026-12-03 09:07:35 INFO  orders-api GET /v1/orders/32460 200 in 38ms
+2026-12-03 09:07:36 INFO  orders-api GET /v1/orders/56036 200 in 43ms
+2026-12-03 09:07:37 INFO  orders-api GET /v1/orders/4279 200 in 24ms
+2026-12-03 09:07:40 INFO  orders-api GET /v1/orders/3952 200 in 69ms
+2026-12-03 09:07:43 INFO  orders-api GET /v1/orders/56214 200 in 37ms
+2026-12-03 09:07:43 INFO  orders-api GET /v1/orders/41386 200 in 46ms
+2026-12-03 09:07:44 INFO  orders-api GET /v1/orders/27177 200 in 27ms
+2026-12-03 09:07:45 INFO  orders-api GET /v1/orders/42561 200 in 56ms
+2026-12-03 09:07:46 INFO  orders-api GET /v1/orders/28223 200 in 49ms
+2026-12-03 09:07:48 INFO  orders-api GET /v1/orders/8785 200 in 47ms
+2026-12-03 09:07:49 INFO  orders-api GET /v1/orders/5236 200 in 49ms
+2026-12-03 09:07:51 INFO  orders-api GET /v1/orders/75838 200 in 62ms
+2026-12-03 09:07:52 INFO  orders-api GET /v1/orders/5390 200 in 58ms
+2026-12-03 09:07:52 INFO  orders-api GET /v1/orders/53222 200 in 30ms
+2026-12-03 09:07:54 INFO  orders-api GET /v1/orders/20662 200 in 23ms
+2026-12-03 09:07:56 INFO  orders-api GET /v1/orders/95680 200 in 24ms
+2026-12-03 09:07:57 INFO  orders-api GET /v1/orders/69856 200 in 70ms
+2026-12-03 09:08:02 INFO  orders-api GET /v1/orders/44716 200 in 49ms
+2026-12-03 09:08:03 INFO  orders-api GET /v1/orders/48901 200 in 23ms
+2026-12-03 09:08:04 INFO  orders-api GET /v1/orders/24631 200 in 66ms
+2026-12-03 09:08:05 INFO  orders-api GET /v1/orders/89713 200 in 16ms
+2026-12-03 09:08:09 INFO  orders-api GET /v1/orders/57339 200 in 70ms
+2026-12-03 09:08:09 INFO  orders-api GET /v1/orders/90592 200 in 66ms
+2026-12-03 09:08:13 INFO  orders-api GET /v1/orders/2766 200 in 63ms
+2026-12-03 09:08:18 INFO  orders-api GET /v1/orders/35108 200 in 37ms
+2026-12-03 09:08:18 INFO  orders-api GET /v1/orders/75792 200 in 55ms
+2026-12-03 09:08:19 INFO  orders-api GET /v1/orders/8855 200 in 55ms
+2026-12-03 09:08:19 INFO  orders-api GET /v1/orders/41326 200 in 45ms
+2026-12-03 09:08:26 INFO  orders-api GET /v1/orders/88251 200 in 31ms
+2026-12-03 09:08:29 INFO  orders-api GET /v1/orders/11196 200 in 13ms
+2026-12-03 09:08:30 INFO  orders-api GET /v1/orders/79361 200 in 40ms
+2026-12-03 09:08:31 INFO  orders-api GET /v1/orders/97416 200 in 33ms
+2026-12-03 09:08:34 INFO  orders-api GET /v1/orders/11531 200 in 13ms
+2026-12-03 09:08:35 INFO  orders-api GET /v1/orders/90502 200 in 64ms
+2026-12-03 09:08:36 INFO  orders-api GET /v1/orders/29185 200 in 55ms
+2026-12-03 09:08:41 INFO  orders-api GET /v1/orders/37265 200 in 33ms
+2026-12-03 09:08:42 INFO  orders-api GET /v1/orders/41889 200 in 54ms
+2026-12-03 09:08:42 INFO  orders-api GET /v1/orders/59809 200 in 35ms
+2026-12-03 09:08:46 INFO  orders-api GET /v1/orders/67941 200 in 49ms
+2026-12-03 09:08:48 INFO  orders-api GET /v1/orders/54524 200 in 40ms
+2026-12-03 09:08:49 INFO  orders-api GET /v1/orders/1007 200 in 25ms
+2026-12-03 09:08:51 INFO  orders-api GET /v1/orders/97085 200 in 45ms
+2026-12-03 09:08:52 INFO  orders-api GET /v1/orders/88977 200 in 49ms
+2026-12-03 09:08:55 INFO  orders-api GET /v1/orders/51252 200 in 43ms
+2026-12-03 09:08:58 INFO  orders-api GET /v1/orders/93821 200 in 47ms
+2026-12-03 09:08:58 INFO  orders-api GET /v1/orders/49872 200 in 53ms
+2026-12-03 09:08:59 INFO  orders-api GET /v1/orders/53968 200 in 29ms
+2026-12-03 09:09:05 INFO  orders-api GET /v1/orders/77830 200 in 31ms
+2026-12-03 09:09:05 INFO  orders-api GET /v1/orders/85135 200 in 47ms
+2026-12-03 09:09:06 INFO  orders-api GET /v1/orders/95152 200 in 18ms
+2026-12-03 09:09:07 INFO  orders-api GET /v1/orders/91656 200 in 22ms
+2026-12-03 09:09:08 INFO  orders-api GET /v1/orders/24655 200 in 44ms
+2026-12-03 09:09:10 INFO  orders-api GET /v1/orders/66061 200 in 35ms
+2026-12-03 09:09:13 INFO  orders-api GET /v1/orders/3273 200 in 28ms
+2026-12-03 09:09:14 INFO  orders-api GET /v1/orders/64069 200 in 51ms
+2026-12-03 09:09:14 INFO  orders-api GET /v1/orders/71127 200 in 35ms
+2026-12-03 09:09:15 INFO  orders-api GET /v1/orders/21390 200 in 12ms
+2026-12-03 09:09:15 INFO  orders-api GET /v1/orders/47472 200 in 12ms
+2026-12-03 09:09:16 INFO  orders-api GET /v1/orders/12565 200 in 42ms
+2026-12-03 09:09:17 INFO  orders-api GET /v1/orders/5224 200 in 27ms
+2026-12-03 09:09:18 INFO  orders-api GET /v1/orders/60122 200 in 63ms
+2026-12-03 09:09:18 INFO  orders-api GET /v1/orders/73320 200 in 45ms
+2026-12-03 09:09:21 INFO  orders-api GET /v1/orders/34204 200 in 37ms
+2026-12-03 09:09:23 INFO  orders-api GET /v1/orders/66580 200 in 29ms
+2026-12-03 09:09:23 INFO  orders-api GET /v1/orders/60664 200 in 27ms
+2026-12-03 09:09:26 INFO  orders-api GET /v1/orders/17803 200 in 8ms
+2026-12-03 09:09:27 INFO  orders-api GET /v1/orders/80391 200 in 24ms
+2026-12-03 09:09:27 INFO  orders-api GET /v1/orders/3187 200 in 67ms
+2026-12-03 09:09:31 INFO  orders-api GET /v1/orders/89106 200 in 18ms
+2026-12-03 09:09:34 INFO  orders-api GET /v1/orders/30613 200 in 58ms
+2026-12-03 09:09:36 INFO  orders-api GET /v1/orders/85559 200 in 22ms
+2026-12-03 09:09:38 INFO  orders-api GET /v1/orders/11759 200 in 42ms
+2026-12-03 09:09:42 INFO  orders-api GET /v1/orders/90385 200 in 52ms
+2026-12-03 09:09:44 INFO  orders-api GET /v1/orders/54252 200 in 34ms
+2026-12-03 09:09:45 INFO  orders-api GET /v1/orders/66129 200 in 38ms
+2026-12-03 09:09:45 INFO  orders-api GET /v1/orders/27710 200 in 13ms
+2026-12-03 09:09:50 INFO  orders-api GET /v1/orders/49033 200 in 12ms
+2026-12-03 09:09:51 INFO  orders-api GET /v1/orders/25628 200 in 8ms
+2026-12-03 09:09:52 INFO  orders-api GET /v1/orders/68386 200 in 31ms
+2026-12-03 09:09:52 INFO  orders-api GET /v1/orders/55841 200 in 57ms
+2026-12-03 09:09:53 INFO  orders-api GET /v1/orders/11293 200 in 30ms
+2026-12-03 09:09:54 INFO  orders-api GET /v1/orders/82526 200 in 67ms
+2026-12-03 09:09:55 INFO  orders-api GET /v1/orders/71512 200 in 31ms
+2026-12-03 09:09:56 INFO  orders-api GET /v1/orders/91933 200 in 15ms
+2026-12-03 09:09:57 INFO  orders-api GET /v1/orders/79946 200 in 28ms
+2026-12-03 09:09:58 INFO  orders-api GET /v1/orders/82607 200 in 59ms
+2026-12-03 09:09:59 INFO  orders-api GET /v1/orders/76672 200 in 41ms
+2026-12-03 09:10:00 INFO  orders-api GET /v1/orders/89790 200 in 58ms
+2026-12-03 09:10:05 INFO  orders-api GET /v1/orders/23388 200 in 70ms
+2026-12-03 09:10:15 INFO  orders-api GET /v1/orders/50166 200 in 29ms
+2026-12-03 09:10:15 INFO  orders-api GET /v1/orders/69003 200 in 61ms
+2026-12-03 09:10:19 INFO  orders-api GET /v1/orders/15496 200 in 32ms
+2026-12-03 09:10:19 INFO  orders-api GET /v1/orders/82373 200 in 19ms
+2026-12-03 09:10:20 INFO  orders-api GET /v1/orders/27939 200 in 68ms
+2026-12-03 09:10:23 INFO  orders-api GET /v1/orders/78017 200 in 22ms
+2026-12-03 09:10:23 INFO  orders-api GET /v1/orders/75965 200 in 13ms
+2026-12-03 09:10:25 INFO  orders-api GET /v1/orders/94910 200 in 56ms
+2026-12-03 09:10:25 INFO  orders-api GET /v1/orders/8272 200 in 20ms
+2026-12-03 09:10:30 INFO  orders-api GET /v1/orders/9523 200 in 60ms
+2026-12-03 09:10:30 INFO  orders-api GET /v1/orders/51486 200 in 20ms
+2026-12-03 09:10:31 INFO  orders-api GET /v1/orders/93219 200 in 46ms
+2026-12-03 09:10:37 INFO  orders-api GET /v1/orders/23681 200 in 27ms
+2026-12-03 09:10:41 INFO  orders-api GET /v1/orders/14473 200 in 52ms
+2026-12-03 09:10:42 INFO  orders-api GET /v1/orders/49493 200 in 44ms
+2026-12-03 09:10:43 INFO  orders-api GET /v1/orders/32740 200 in 70ms
+2026-12-03 09:10:45 INFO  orders-api GET /v1/orders/7818 200 in 61ms
+2026-12-03 09:10:46 INFO  orders-api GET /v1/orders/14317 200 in 19ms
+2026-12-03 09:10:47 INFO  orders-api GET /v1/orders/42208 200 in 17ms
+2026-12-03 09:10:48 INFO  orders-api GET /v1/orders/26322 200 in 26ms
+2026-12-03 09:10:48 INFO  orders-api GET /v1/orders/12423 200 in 26ms
+2026-12-03 09:10:50 INFO  orders-api GET /v1/orders/12550 200 in 20ms
+2026-12-03 09:10:51 INFO  orders-api GET /v1/orders/44560 200 in 64ms
+2026-12-03 09:10:52 INFO  orders-api GET /v1/orders/48506 200 in 20ms
+2026-12-03 09:10:55 INFO  orders-api GET /v1/orders/9227 200 in 28ms
+2026-12-03 09:10:56 INFO  orders-api GET /v1/orders/25878 200 in 11ms
+2026-12-03 09:10:58 INFO  orders-api GET /v1/orders/39906 200 in 8ms
+2026-12-03 09:10:59 INFO  orders-api GET /v1/orders/70838 200 in 13ms
+2026-12-03 09:11:01 INFO  orders-api GET /v1/orders/14082 200 in 65ms
+2026-12-03 09:11:01 INFO  orders-api GET /v1/orders/98045 200 in 34ms
+2026-12-03 09:11:02 INFO  orders-api GET /v1/orders/72962 200 in 27ms
+2026-12-03 09:11:04 INFO  orders-api GET /v1/orders/42007 200 in 28ms
+2026-12-03 09:11:04 INFO  orders-api GET /v1/orders/98179 200 in 61ms
+2026-12-03 09:11:06 INFO  orders-api GET /v1/orders/32113 200 in 55ms
+2026-12-03 09:11:09 INFO  orders-api GET /v1/orders/43668 200 in 64ms
+2026-12-03 09:11:09 INFO  orders-api GET /v1/orders/74185 200 in 55ms
+2026-12-03 09:11:15 INFO  orders-api GET /v1/orders/79333 200 in 45ms
+2026-12-03 09:11:15 INFO  orders-api GET /v1/orders/54295 200 in 68ms
+2026-12-03 09:11:17 INFO  orders-api GET /v1/orders/79374 200 in 25ms
+2026-12-03 09:11:17 INFO  orders-api GET /v1/orders/8218 200 in 34ms
+2026-12-03 09:11:18 INFO  orders-api GET /v1/orders/11752 200 in 67ms
+2026-12-03 09:11:19 INFO  orders-api GET /v1/orders/97173 200 in 59ms
+2026-12-03 09:11:20 INFO  orders-api GET /v1/orders/55965 200 in 70ms
+2026-12-03 09:11:20 INFO  orders-api GET /v1/orders/92065 200 in 55ms
+2026-12-03 09:11:21 INFO  orders-api GET /v1/orders/84979 200 in 32ms
+2026-12-03 09:11:23 INFO  orders-api GET /v1/orders/13226 200 in 9ms
+2026-12-03 09:11:23 INFO  orders-api GET /v1/orders/99796 200 in 64ms
+2026-12-03 09:11:26 INFO  orders-api GET /v1/orders/93054 200 in 54ms
+2026-12-03 09:11:27 INFO  orders-api GET /v1/orders/18355 200 in 18ms
+2026-12-03 09:11:29 INFO  orders-api GET /v1/orders/18563 200 in 59ms
+2026-12-03 09:11:31 INFO  orders-api GET /v1/orders/54018 200 in 42ms
+2026-12-03 09:11:31 INFO  orders-api GET /v1/orders/66989 200 in 67ms
+2026-12-03 09:11:32 INFO  orders-api GET /v1/orders/91048 200 in 13ms
+2026-12-03 09:11:33 INFO  orders-api GET /v1/orders/66433 200 in 30ms
+2026-12-03 09:11:37 INFO  orders-api GET /v1/orders/53705 200 in 18ms
+2026-12-03 09:11:39 INFO  orders-api GET /v1/orders/50942 200 in 61ms
+2026-12-03 09:11:40 INFO  orders-api GET /v1/orders/50998 200 in 69ms
+2026-12-03 09:11:41 INFO  orders-api GET /v1/orders/70347 200 in 20ms
+2026-12-03 09:11:42 INFO  orders-api GET /v1/orders/66086 200 in 44ms
+2026-12-03 09:11:45 INFO  orders-api GET /v1/orders/93853 200 in 13ms
+2026-12-03 09:11:47 INFO  orders-api GET /v1/orders/2457 200 in 30ms
+2026-12-03 09:11:48 INFO  orders-api GET /v1/orders/19238 200 in 50ms
+2026-12-03 09:11:50 INFO  orders-api GET /v1/orders/84014 200 in 67ms
+2026-12-03 09:11:55 INFO  orders-api GET /v1/orders/84040 200 in 30ms
+2026-12-03 09:11:56 INFO  orders-api GET /v1/orders/18389 200 in 43ms
+2026-12-03 09:11:57 INFO  orders-api GET /v1/orders/7443 200 in 53ms
+2026-12-03 09:11:58 INFO  orders-api GET /v1/orders/20106 200 in 9ms
+2026-12-03 09:11:58 INFO  orders-api GET /v1/orders/85592 200 in 50ms
+2026-12-03 09:11:59 INFO  orders-api GET /v1/orders/36039 200 in 43ms
+2026-12-03 09:12:00 INFO  orders-api GET /v1/orders/65663 200 in 55ms
+2026-12-03 09:12:00 INFO  orders-api GET /v1/orders/26083 200 in 43ms
+2026-12-03 09:12:01 INFO  orders-api GET /v1/orders/17003 200 in 17ms
+2026-12-03 09:12:02 INFO  orders-api GET /v1/orders/12583 200 in 26ms
+2026-12-03 09:12:03 INFO  orders-api GET /v1/orders/95007 200 in 59ms
+2026-12-03 09:12:04 INFO  orders-api GET /v1/orders/89721 200 in 40ms
+2026-12-03 09:12:07 INFO  orders-api GET /v1/orders/85216 200 in 9ms
+2026-12-03 09:12:09 INFO  orders-api GET /v1/orders/20322 200 in 66ms
+2026-12-03 09:12:10 INFO  orders-api GET /v1/orders/68634 200 in 33ms
+2026-12-03 09:12:11 INFO  orders-api GET /v1/orders/50820 200 in 10ms
+2026-12-03 09:12:11 INFO  orders-api GET /v1/orders/4759 200 in 19ms
+2026-12-03 09:12:14 INFO  orders-api GET /v1/orders/24845 200 in 24ms
+2026-12-03 09:12:14 INFO  orders-api GET /v1/orders/48004 200 in 62ms
+2026-12-03 09:12:15 INFO  orders-api GET /v1/orders/63535 200 in 24ms
+2026-12-03 09:12:15 INFO  orders-api GET /v1/orders/53315 200 in 52ms
+2026-12-03 09:12:21 INFO  orders-api GET /v1/orders/45704 200 in 10ms
+2026-12-03 09:12:23 INFO  orders-api GET /v1/orders/4053 200 in 24ms
+2026-12-03 09:12:26 INFO  orders-api GET /v1/orders/84173 200 in 40ms
+2026-12-03 09:12:32 INFO  orders-api GET /v1/orders/77601 200 in 40ms
+2026-12-03 09:12:32 INFO  orders-api GET /v1/orders/52398 200 in 69ms
+2026-12-03 09:12:34 INFO  orders-api GET /v1/orders/27769 200 in 10ms
+2026-12-03 09:12:34 INFO  orders-api GET /v1/orders/51977 200 in 29ms
+2026-12-03 09:12:36 INFO  orders-api GET /v1/orders/47454 200 in 35ms
+2026-12-03 09:12:38 INFO  orders-api GET /v1/orders/29908 200 in 40ms
+2026-12-03 09:12:40 INFO  orders-api GET /v1/orders/70578 200 in 40ms
+2026-12-03 09:12:44 INFO  orders-api GET /v1/orders/59038 200 in 54ms
+2026-12-03 09:12:47 INFO  orders-api GET /v1/orders/46559 200 in 35ms
+2026-12-03 09:12:49 INFO  orders-api GET /v1/orders/81392 200 in 47ms
+2026-12-03 09:12:51 INFO  orders-api GET /v1/orders/10708 200 in 21ms
+2026-12-03 09:12:52 INFO  orders-api GET /v1/orders/7876 200 in 34ms
+2026-12-03 09:12:53 INFO  orders-api GET /v1/orders/19094 200 in 61ms
+2026-12-03 09:12:55 INFO  orders-api GET /v1/orders/12558 200 in 14ms
+2026-12-03 09:12:57 INFO  orders-api GET /v1/orders/26366 200 in 43ms
+2026-12-03 09:12:58 INFO  orders-api GET /v1/orders/37627 200 in 38ms
+2026-12-03 09:13:01 INFO  orders-api GET /v1/orders/37319 200 in 50ms
+2026-12-03 09:13:03 INFO  orders-api GET /v1/orders/11438 200 in 56ms
+2026-12-03 09:13:04 INFO  orders-api GET /v1/orders/3021 200 in 21ms
+2026-12-03 09:13:05 INFO  orders-api GET /v1/orders/28173 200 in 29ms
+2026-12-03 09:13:06 INFO  orders-api GET /v1/orders/95506 200 in 54ms
+2026-12-03 09:13:06 INFO  orders-api GET /v1/orders/69295 200 in 45ms
+2026-12-03 09:13:08 INFO  orders-api GET /v1/orders/43290 200 in 54ms
+2026-12-03 09:13:09 INFO  orders-api GET /v1/orders/23084 200 in 68ms
+2026-12-03 09:13:11 INFO  orders-api GET /v1/orders/38990 200 in 27ms
+2026-12-03 09:13:11 INFO  orders-api GET /v1/orders/94231 200 in 56ms
+2026-12-03 09:13:12 INFO  orders-api GET /v1/orders/61240 200 in 59ms
+2026-12-03 09:13:13 INFO  orders-api GET /v1/orders/7262 200 in 69ms
+2026-12-03 09:13:14 INFO  orders-api GET /v1/orders/41321 200 in 36ms
+2026-12-03 09:13:14 INFO  orders-api GET /v1/orders/32374 200 in 45ms
+2026-12-03 09:13:15 INFO  orders-api GET /v1/orders/13186 200 in 69ms
+2026-12-03 09:13:17 INFO  orders-api GET /v1/orders/63158 200 in 21ms
+2026-12-03 09:13:18 INFO  orders-api GET /v1/orders/74976 200 in 29ms
+2026-12-03 09:13:20 INFO  orders-api GET /v1/orders/17527 200 in 50ms
+2026-12-03 09:13:22 INFO  orders-api GET /v1/orders/65674 200 in 8ms
+2026-12-03 09:13:25 INFO  orders-api GET /v1/orders/34534 200 in 63ms
+2026-12-03 09:13:26 INFO  orders-api GET /v1/orders/68773 200 in 33ms
+2026-12-03 09:13:28 INFO  orders-api GET /v1/orders/70300 200 in 55ms
+2026-12-03 09:13:31 INFO  orders-api GET /v1/orders/44480 200 in 32ms
+2026-12-03 09:13:32 INFO  orders-api GET /v1/orders/20562 200 in 45ms
+2026-12-03 09:13:36 INFO  orders-api GET /v1/orders/49176 200 in 57ms
+2026-12-03 09:13:37 INFO  orders-api GET /v1/orders/87825 200 in 42ms
+2026-12-03 09:13:39 INFO  orders-api GET /v1/orders/21820 200 in 41ms
+2026-12-03 09:13:43 INFO  orders-api GET /v1/orders/94966 200 in 42ms
+2026-12-03 09:13:46 INFO  orders-api GET /v1/orders/15520 200 in 41ms
+2026-12-03 09:13:47 INFO  orders-api GET /v1/orders/33174 200 in 31ms
+2026-12-03 09:13:47 INFO  orders-api GET /v1/orders/58250 200 in 65ms
+2026-12-03 09:13:48 INFO  orders-api GET /v1/orders/45937 200 in 35ms
+2026-12-03 09:13:49 INFO  orders-api GET /v1/orders/40062 200 in 51ms
+2026-12-03 09:13:54 INFO  orders-api GET /v1/orders/56365 200 in 39ms
+2026-12-03 09:13:57 INFO  orders-api GET /v1/orders/84773 200 in 39ms
+2026-12-03 09:13:58 INFO  orders-api GET /v1/orders/81060 200 in 68ms
+2026-12-03 09:13:59 INFO  orders-api GET /v1/orders/43460 200 in 59ms
+2026-12-03 09:14:00 INFO  orders-api GET /v1/orders/63866 200 in 70ms
+2026-12-03 09:14:01 INFO  orders-api GET /v1/orders/37795 200 in 44ms
+2026-12-03 09:14:01 INFO  orders-api GET /v1/orders/76345 200 in 38ms
+2026-12-03 09:14:02 INFO  orders-api GET /v1/orders/11400 200 in 22ms
+2026-12-03 09:14:02 INFO  orders-api GET /v1/orders/27301 200 in 13ms
+2026-12-03 09:14:07 INFO  orders-api GET /v1/orders/43254 200 in 65ms
+2026-12-03 09:14:07 INFO  orders-api GET /v1/orders/93945 200 in 29ms
+2026-12-03 09:14:09 INFO  orders-api GET /v1/orders/21793 200 in 67ms
+2026-12-03 09:14:10 INFO  orders-api GET /v1/orders/82612 200 in 39ms
+2026-12-03 09:14:10 INFO  orders-api GET /v1/orders/93869 200 in 37ms
+2026-12-03 09:14:15 INFO  orders-api GET /v1/orders/12401 200 in 69ms
+2026-12-03 09:14:17 INFO  orders-api GET /v1/orders/93504 200 in 48ms
+2026-12-03 09:14:17 INFO  orders-api GET /v1/orders/70017 200 in 32ms
+2026-12-03 09:14:19 INFO  orders-api GET /v1/orders/21511 200 in 35ms
+2026-12-03 09:14:20 INFO  orders-api GET /v1/orders/16768 200 in 61ms
+2026-12-03 09:14:22 INFO  orders-api GET /v1/orders/16442 200 in 58ms
+2026-12-03 09:14:24 INFO  orders-api GET /v1/orders/65621 200 in 35ms
+2026-12-03 09:14:24 INFO  orders-api GET /v1/orders/30362 200 in 25ms
+2026-12-03 09:14:26 INFO  orders-api GET /v1/orders/47608 200 in 58ms
+2026-12-03 09:14:26 INFO  orders-api GET /v1/orders/47948 200 in 57ms
+2026-12-03 09:14:28 INFO  orders-api GET /v1/orders/41721 200 in 64ms
+2026-12-03 09:14:28 INFO  orders-api GET /v1/orders/53861 200 in 36ms
+2026-12-03 09:14:29 INFO  orders-api GET /v1/orders/56937 200 in 23ms
+2026-12-03 09:14:33 INFO  orders-api GET /v1/orders/2040 200 in 66ms
+2026-12-03 09:14:36 INFO  orders-api GET /v1/orders/75150 200 in 69ms
+2026-12-03 09:14:36 INFO  orders-api GET /v1/orders/97521 200 in 40ms
+2026-12-03 09:14:39 INFO  orders-api GET /v1/orders/8998 200 in 61ms
+2026-12-03 09:14:39 INFO  orders-api GET /v1/orders/26122 200 in 61ms
+2026-12-03 09:14:40 INFO  orders-api GET /v1/orders/97522 200 in 28ms
+2026-12-03 09:14:41 INFO  orders-api GET /v1/orders/86486 200 in 48ms
+2026-12-03 09:14:42 INFO  orders-api GET /v1/orders/37802 200 in 17ms
+2026-12-03 09:14:42 INFO  orders-api GET /v1/orders/37800 200 in 56ms
+2026-12-03 09:14:43 INFO  orders-api GET /v1/orders/98662 200 in 21ms
+2026-12-03 09:14:44 INFO  orders-api GET /v1/orders/87876 200 in 46ms
+2026-12-03 09:14:44 INFO  orders-api GET /v1/orders/51013 200 in 34ms
+2026-12-03 09:14:46 INFO  orders-api GET /v1/orders/75412 200 in 48ms
+2026-12-03 09:14:47 INFO  orders-api GET /v1/orders/34297 200 in 35ms
+2026-12-03 09:14:48 INFO  orders-api GET /v1/orders/7463 200 in 69ms
+2026-12-03 09:14:49 INFO  orders-api GET /v1/orders/84069 200 in 63ms
+2026-12-03 09:14:50 INFO  orders-api GET /v1/orders/5402 200 in 25ms
+2026-12-03 09:14:50 INFO  orders-api GET /v1/orders/27736 200 in 20ms
+2026-12-03 09:14:54 INFO  orders-api GET /v1/orders/73554 200 in 8ms
+2026-12-03 09:14:55 INFO  orders-api GET /v1/orders/44731 200 in 63ms
+2026-12-03 09:14:55 INFO  orders-api GET /v1/orders/99009 200 in 23ms
+2026-12-03 09:14:56 INFO  orders-api GET /v1/orders/70072 200 in 33ms
+2026-12-03 09:14:56 INFO  orders-api GET /v1/orders/98893 200 in 39ms
+2026-12-03 09:14:57 INFO  orders-api GET /v1/orders/46340 200 in 28ms
+2026-12-03 09:14:57 INFO  orders-api GET /v1/orders/55634 200 in 64ms
+2026-12-03 09:14:58 INFO  orders-api GET /v1/orders/33118 200 in 45ms
+2026-12-03 09:14:58 INFO  orders-api GET /v1/orders/52504 200 in 10ms
+2026-12-03 09:15:00 INFO  orders-api GET /v1/orders/58333 200 in 39ms
+2026-12-03 09:15:03 INFO  orders-api GET /v1/orders/99007 200 in 60ms
+2026-12-03 09:15:10 INFO  orders-api GET /v1/orders/83967 200 in 52ms
+2026-12-03 09:15:10 INFO  orders-api GET /v1/orders/18830 200 in 11ms
+2026-12-03 09:15:12 INFO  orders-api GET /v1/orders/99223 200 in 21ms
+2026-12-03 09:15:13 INFO  orders-api GET /v1/orders/92326 200 in 62ms
+2026-12-03 09:15:15 INFO  orders-api GET /v1/orders/82795 200 in 44ms
+2026-12-03 09:15:15 INFO  orders-api GET /v1/orders/79551 200 in 52ms
+2026-12-03 09:15:16 INFO  orders-api GET /v1/orders/70561 200 in 60ms
+2026-12-03 09:15:22 INFO  orders-api GET /v1/orders/54578 200 in 36ms
+2026-12-03 09:15:24 INFO  orders-api GET /v1/orders/90496 200 in 17ms
+2026-12-03 09:15:26 INFO  orders-api GET /v1/orders/48766 200 in 55ms
+2026-12-03 09:15:27 INFO  orders-api GET /v1/orders/12205 200 in 64ms
+2026-12-03 09:15:30 INFO  orders-api GET /v1/orders/47847 200 in 70ms
+2026-12-03 09:15:31 INFO  orders-api GET /v1/orders/86066 200 in 61ms
+2026-12-03 09:15:32 INFO  orders-api GET /v1/orders/74017 200 in 23ms
+2026-12-03 09:15:35 INFO  orders-api GET /v1/orders/89287 200 in 39ms
+2026-12-03 09:15:36 INFO  orders-api GET /v1/orders/42946 200 in 43ms
+2026-12-03 09:15:37 INFO  orders-api GET /v1/orders/21803 200 in 32ms
+2026-12-03 09:15:37 INFO  orders-api GET /v1/orders/35055 200 in 21ms
+2026-12-03 09:15:41 INFO  orders-api GET /v1/orders/49598 200 in 33ms
+2026-12-03 09:15:42 INFO  orders-api GET /v1/orders/68108 200 in 25ms
+2026-12-03 09:15:43 INFO  orders-api GET /v1/orders/52829 200 in 8ms
+2026-12-03 09:15:44 INFO  orders-api GET /v1/orders/80889 200 in 57ms
+2026-12-03 09:15:46 INFO  orders-api GET /v1/orders/63979 200 in 61ms
+2026-12-03 09:15:47 INFO  orders-api GET /v1/orders/88333 200 in 58ms
+2026-12-03 09:15:50 INFO  orders-api GET /v1/orders/92352 200 in 44ms
+2026-12-03 09:15:55 INFO  orders-api GET /v1/orders/80580 200 in 40ms
+2026-12-03 09:15:55 INFO  orders-api GET /v1/orders/64343 200 in 31ms
+2026-12-03 09:15:56 INFO  orders-api GET /v1/orders/21077 200 in 44ms
+2026-12-03 09:15:57 INFO  orders-api GET /v1/orders/37351 200 in 27ms
+2026-12-03 09:15:58 INFO  orders-api GET /v1/orders/41215 200 in 46ms
+2026-12-03 09:16:00 INFO  orders-api GET /v1/orders/45440 200 in 21ms
+2026-12-03 09:16:02 INFO  orders-api GET /v1/orders/57288 200 in 66ms
+2026-12-03 09:16:02 INFO  orders-api GET /v1/orders/71975 200 in 19ms
+2026-12-03 09:16:04 INFO  orders-api GET /v1/orders/89206 200 in 56ms
+2026-12-03 09:16:04 INFO  orders-api GET /v1/orders/85422 200 in 29ms
+2026-12-03 09:16:06 INFO  orders-api GET /v1/orders/63373 200 in 25ms
+2026-12-03 09:16:07 INFO  orders-api GET /v1/orders/57934 200 in 30ms
+2026-12-03 09:16:07 INFO  orders-api GET /v1/orders/42843 200 in 45ms
+2026-12-03 09:16:11 INFO  orders-api GET /v1/orders/64099 200 in 9ms
+2026-12-03 09:16:11 INFO  orders-api GET /v1/orders/40713 200 in 54ms
+2026-12-03 09:16:13 INFO  orders-api GET /v1/orders/86018 200 in 58ms
+2026-12-03 09:16:15 INFO  orders-api GET /v1/orders/84708 200 in 61ms
+2026-12-03 09:16:15 INFO  orders-api GET /v1/orders/57611 200 in 42ms
+2026-12-03 09:16:16 INFO  orders-api GET /v1/orders/65569 200 in 14ms
+2026-12-03 09:16:17 INFO  orders-api GET /v1/orders/54808 200 in 59ms
+2026-12-03 09:16:18 INFO  orders-api GET /v1/orders/19463 200 in 54ms
+2026-12-03 09:16:18 INFO  orders-api GET /v1/orders/77318 200 in 25ms
+2026-12-03 09:16:21 INFO  orders-api GET /v1/orders/8047 200 in 39ms
+2026-12-03 09:16:21 INFO  orders-api GET /v1/orders/91955 200 in 23ms
+2026-12-03 09:16:22 INFO  orders-api GET /v1/orders/15752 200 in 30ms
+2026-12-03 09:16:22 INFO  orders-api GET /v1/orders/78822 200 in 37ms
+2026-12-03 09:16:23 INFO  orders-api GET /v1/orders/7678 200 in 50ms
+2026-12-03 09:16:24 INFO  orders-api GET /v1/orders/17130 200 in 68ms
+2026-12-03 09:16:25 INFO  orders-api GET /v1/orders/34064 200 in 37ms
+2026-12-03 09:16:25 INFO  orders-api GET /v1/orders/30978 200 in 57ms
+2026-12-03 09:16:26 INFO  orders-api GET /v1/orders/35449 200 in 23ms
+2026-12-03 09:16:28 INFO  orders-api GET /v1/orders/87410 200 in 24ms
+2026-12-03 09:16:29 INFO  orders-api GET /v1/orders/64406 200 in 16ms
+2026-12-03 09:16:30 INFO  orders-api GET /v1/orders/48878 200 in 37ms
+2026-12-03 09:16:35 INFO  orders-api GET /v1/orders/45140 200 in 33ms
+2026-12-03 09:16:35 INFO  orders-api GET /v1/orders/30261 200 in 29ms
+2026-12-03 09:16:36 INFO  orders-api GET /v1/orders/96843 200 in 48ms
+2026-12-03 09:16:37 INFO  orders-api GET /v1/orders/13482 200 in 33ms
+2026-12-03 09:16:38 INFO  orders-api GET /v1/orders/86026 200 in 31ms
+2026-12-03 09:16:39 INFO  orders-api GET /v1/orders/82208 200 in 50ms
+2026-12-03 09:16:39 INFO  orders-api GET /v1/orders/32167 200 in 63ms
+2026-12-03 09:16:40 INFO  orders-api GET /v1/orders/49066 200 in 69ms
+2026-12-03 09:16:41 INFO  orders-api GET /v1/orders/73441 200 in 9ms
+2026-12-03 09:16:43 INFO  orders-api GET /v1/orders/89362 200 in 55ms
+2026-12-03 09:16:45 INFO  orders-api GET /v1/orders/46090 200 in 39ms
+2026-12-03 09:16:47 INFO  orders-api GET /v1/orders/40506 200 in 61ms
+2026-12-03 09:16:48 INFO  orders-api GET /v1/orders/66743 200 in 14ms
+2026-12-03 09:16:49 INFO  orders-api GET /v1/orders/53750 200 in 10ms
+2026-12-03 09:16:50 INFO  orders-api GET /v1/orders/70586 200 in 57ms
+2026-12-03 09:16:53 INFO  orders-api GET /v1/orders/83322 200 in 48ms
+2026-12-03 09:16:54 INFO  orders-api GET /v1/orders/26351 200 in 34ms
+2026-12-03 09:16:54 INFO  orders-api GET /v1/orders/28971 200 in 55ms
+2026-12-03 09:16:56 INFO  orders-api GET /v1/orders/84634 200 in 27ms
+2026-12-03 09:16:57 INFO  orders-api GET /v1/orders/40398 200 in 9ms
+2026-12-03 09:16:58 INFO  orders-api GET /v1/orders/33980 200 in 33ms
+2026-12-03 09:17:01 INFO  orders-api GET /v1/orders/59273 200 in 48ms
+2026-12-03 09:17:03 INFO  orders-api GET /v1/orders/34355 200 in 54ms
+2026-12-03 09:17:08 INFO  orders-api GET /v1/orders/88744 200 in 45ms
+2026-12-03 09:17:09 INFO  orders-api GET /v1/orders/91902 200 in 23ms
+2026-12-03 09:17:15 INFO  orders-api GET /v1/orders/17316 200 in 43ms
+2026-12-03 09:17:15 INFO  orders-api GET /v1/orders/42856 200 in 44ms
+2026-12-03 09:17:16 INFO  orders-api GET /v1/orders/6470 200 in 41ms
+2026-12-03 09:17:18 INFO  orders-api GET /v1/orders/66446 200 in 68ms
+2026-12-03 09:17:18 INFO  orders-api GET /v1/orders/94570 200 in 57ms
+2026-12-03 09:17:19 INFO  orders-api GET /v1/orders/17077 200 in 37ms
+2026-12-03 09:17:20 INFO  orders-api GET /v1/orders/80755 200 in 60ms
+2026-12-03 09:17:20 INFO  orders-api GET /v1/orders/3529 200 in 12ms
+2026-12-03 09:17:21 INFO  orders-api GET /v1/orders/81710 200 in 51ms
+2026-12-03 09:17:22 INFO  orders-api GET /v1/orders/6152 200 in 56ms
+2026-12-03 09:17:22 INFO  orders-api GET /v1/orders/99265 200 in 10ms
+2026-12-03 09:17:27 INFO  orders-api GET /v1/orders/61294 200 in 44ms
+2026-12-03 09:17:29 INFO  orders-api GET /v1/orders/36351 200 in 44ms
+2026-12-03 09:17:29 INFO  orders-api GET /v1/orders/72171 200 in 35ms
+2026-12-03 09:17:31 INFO  orders-api GET /v1/orders/24343 200 in 68ms
+2026-12-03 09:17:32 INFO  orders-api GET /v1/orders/42132 200 in 51ms
+2026-12-03 09:17:33 INFO  orders-api GET /v1/orders/93226 200 in 17ms
+2026-12-03 09:17:33 INFO  orders-api GET /v1/orders/48862 200 in 45ms
+2026-12-03 09:17:36 INFO  orders-api GET /v1/orders/31978 200 in 50ms
+2026-12-03 09:17:37 INFO  orders-api GET /v1/orders/77726 200 in 35ms
+2026-12-03 09:17:38 INFO  orders-api GET /v1/orders/89716 200 in 23ms
+2026-12-03 09:17:39 INFO  orders-api GET /v1/orders/26944 200 in 58ms
+2026-12-03 09:17:39 INFO  orders-api GET /v1/orders/32477 200 in 31ms
+2026-12-03 09:17:43 INFO  orders-api GET /v1/orders/47667 200 in 53ms
+2026-12-03 09:17:44 INFO  orders-api GET /v1/orders/54414 200 in 10ms
+2026-12-03 09:17:45 INFO  orders-api GET /v1/orders/60566 200 in 16ms
+2026-12-03 09:17:45 INFO  orders-api GET /v1/orders/71560 200 in 21ms
+2026-12-03 09:17:46 INFO  orders-api GET /v1/orders/12190 200 in 69ms
+2026-12-03 09:17:46 INFO  orders-api GET /v1/orders/46273 200 in 60ms
+2026-12-03 09:17:47 INFO  orders-api GET /v1/orders/26408 200 in 47ms
+2026-12-03 09:17:47 INFO  orders-api GET /v1/orders/36665 200 in 20ms
+2026-12-03 09:17:48 INFO  orders-api GET /v1/orders/62354 200 in 66ms
+2026-12-03 09:17:51 INFO  orders-api GET /v1/orders/22622 200 in 39ms
+2026-12-03 09:17:52 INFO  orders-api GET /v1/orders/81541 200 in 22ms
+2026-12-03 09:17:53 INFO  orders-api GET /v1/orders/89129 200 in 67ms
+2026-12-03 09:17:54 INFO  orders-api GET /v1/orders/63886 200 in 53ms
+2026-12-03 09:17:56 INFO  orders-api GET /v1/orders/75419 200 in 34ms
+2026-12-03 09:17:57 INFO  orders-api GET /v1/orders/9199 200 in 68ms
+2026-12-03 09:17:58 INFO  orders-api GET /v1/orders/69178 200 in 69ms
+2026-12-03 09:17:59 INFO  orders-api GET /v1/orders/93221 200 in 57ms
+2026-12-03 09:18:02 INFO  orders-api GET /v1/orders/88498 200 in 8ms
+2026-12-03 09:18:03 INFO  orders-api GET /v1/orders/60805 200 in 51ms
+2026-12-03 09:18:05 INFO  orders-api GET /v1/orders/48737 200 in 57ms
+2026-12-03 09:18:07 INFO  orders-api GET /v1/orders/48809 200 in 43ms
+2026-12-03 09:18:09 INFO  orders-api GET /v1/orders/52096 200 in 60ms
+2026-12-03 09:18:10 INFO  orders-api GET /v1/orders/23820 200 in 70ms
+2026-12-03 09:18:13 INFO  orders-api GET /v1/orders/24786 200 in 68ms
+2026-12-03 09:18:20 INFO  orders-api GET /v1/orders/55405 200 in 23ms
+2026-12-03 09:18:23 INFO  orders-api GET /v1/orders/62718 200 in 59ms
+2026-12-03 09:18:25 INFO  orders-api GET /v1/orders/35657 200 in 53ms
+2026-12-03 09:18:27 INFO  orders-api GET /v1/orders/9953 200 in 17ms
+2026-12-03 09:18:30 INFO  orders-api GET /v1/orders/69562 200 in 32ms
+2026-12-03 09:18:31 INFO  orders-api GET /v1/orders/77450 200 in 14ms
+2026-12-03 09:18:32 INFO  orders-api GET /v1/orders/17548 200 in 51ms
+2026-12-03 09:18:32 INFO  orders-api GET /v1/orders/26706 200 in 58ms
+2026-12-03 09:18:34 INFO  orders-api GET /v1/orders/10903 200 in 24ms
+2026-12-03 09:18:36 INFO  orders-api GET /v1/orders/22809 200 in 28ms
+2026-12-03 09:18:39 INFO  orders-api GET /v1/orders/50494 200 in 13ms
+2026-12-03 09:18:43 INFO  orders-api GET /v1/orders/77753 200 in 39ms
+2026-12-03 09:18:45 INFO  orders-api GET /v1/orders/72637 200 in 44ms
+2026-12-03 09:18:48 INFO  orders-api GET /v1/orders/20234 200 in 61ms
+2026-12-03 09:18:48 INFO  orders-api GET /v1/orders/82093 200 in 63ms
+2026-12-03 09:18:49 INFO  orders-api GET /v1/orders/42742 200 in 36ms
+2026-12-03 09:18:54 INFO  orders-api GET /v1/orders/83467 200 in 48ms
+2026-12-03 09:18:54 INFO  orders-api GET /v1/orders/49798 200 in 52ms
+2026-12-03 09:18:55 INFO  orders-api GET /v1/orders/50123 200 in 51ms
+2026-12-03 09:18:57 INFO  orders-api GET /v1/orders/37721 200 in 26ms
+2026-12-03 09:19:01 INFO  orders-api GET /v1/orders/15336 200 in 41ms
+2026-12-03 09:19:02 INFO  orders-api GET /v1/orders/91116 200 in 42ms
+2026-12-03 09:19:03 INFO  orders-api GET /v1/orders/92263 200 in 29ms
+2026-12-03 09:19:04 INFO  orders-api GET /v1/orders/51075 200 in 66ms
+2026-12-03 09:19:05 INFO  orders-api GET /v1/orders/68005 200 in 69ms
+2026-12-03 09:19:05 INFO  orders-api GET /v1/orders/45319 200 in 17ms
+2026-12-03 09:19:06 INFO  orders-api GET /v1/orders/73432 200 in 60ms
+2026-12-03 09:19:07 INFO  orders-api GET /v1/orders/71762 200 in 14ms
+2026-12-03 09:19:09 INFO  orders-api GET /v1/orders/29362 200 in 36ms
+2026-12-03 09:19:12 INFO  orders-api GET /v1/orders/95670 200 in 35ms
+2026-12-03 09:19:13 INFO  orders-api GET /v1/orders/14070 200 in 42ms
+2026-12-03 09:19:15 INFO  orders-api GET /v1/orders/37629 200 in 63ms
+2026-12-03 09:19:16 INFO  orders-api GET /v1/orders/11521 200 in 24ms
+2026-12-03 09:19:17 INFO  orders-api GET /v1/orders/18639 200 in 18ms
+2026-12-03 09:19:17 INFO  orders-api GET /v1/orders/10764 200 in 24ms
+2026-12-03 09:19:19 INFO  orders-api GET /v1/orders/32959 200 in 20ms
+2026-12-03 09:19:19 INFO  orders-api GET /v1/orders/35991 200 in 70ms
+2026-12-03 09:19:20 INFO  orders-api GET /v1/orders/13772 200 in 15ms
+2026-12-03 09:19:20 INFO  orders-api GET /v1/orders/23149 200 in 42ms
+2026-12-03 09:19:21 INFO  orders-api GET /v1/orders/52008 200 in 8ms
+2026-12-03 09:19:21 INFO  orders-api GET /v1/orders/67605 200 in 38ms
+2026-12-03 09:19:25 INFO  orders-api GET /v1/orders/52759 200 in 66ms
+2026-12-03 09:19:25 INFO  orders-api GET /v1/orders/64295 200 in 10ms
+2026-12-03 09:19:27 INFO  orders-api GET /v1/orders/2385 200 in 34ms
+2026-12-03 09:19:29 INFO  orders-api GET /v1/orders/64329 200 in 35ms
+2026-12-03 09:19:29 INFO  orders-api GET /v1/orders/72232 200 in 23ms
+2026-12-03 09:19:32 INFO  orders-api GET /v1/orders/50442 200 in 17ms
+2026-12-03 09:19:34 INFO  orders-api GET /v1/orders/49912 200 in 8ms
+2026-12-03 09:19:35 INFO  orders-api GET /v1/orders/86748 200 in 38ms
+2026-12-03 09:19:36 INFO  orders-api GET /v1/orders/9608 200 in 48ms
+2026-12-03 09:19:37 INFO  orders-api GET /v1/orders/13295 200 in 39ms
+2026-12-03 09:19:38 INFO  orders-api GET /v1/orders/37954 200 in 42ms
+2026-12-03 09:19:39 INFO  orders-api GET /v1/orders/68652 200 in 33ms
+2026-12-03 09:19:40 INFO  orders-api GET /v1/orders/87084 200 in 27ms
+2026-12-03 09:19:40 INFO  orders-api GET /v1/orders/52109 200 in 60ms
+2026-12-03 09:19:42 INFO  orders-api GET /v1/orders/6861 200 in 22ms
+2026-12-03 09:19:45 INFO  orders-api GET /v1/orders/88986 200 in 18ms
+2026-12-03 09:19:46 INFO  orders-api GET /v1/orders/39977 200 in 49ms
+2026-12-03 09:19:46 INFO  orders-api GET /v1/orders/53508 200 in 24ms
+2026-12-03 09:19:48 INFO  orders-api GET /v1/orders/62245 200 in 27ms
+2026-12-03 09:19:48 INFO  orders-api GET /v1/orders/81330 200 in 13ms
+2026-12-03 09:19:49 INFO  orders-api GET /v1/orders/43323 200 in 53ms
+2026-12-03 09:19:53 INFO  orders-api GET /v1/orders/99662 200 in 22ms
+2026-12-03 09:19:54 INFO  orders-api GET /v1/orders/3678 200 in 32ms
+2026-12-03 09:19:56 INFO  orders-api GET /v1/orders/33790 200 in 58ms
+2026-12-03 09:19:59 INFO  orders-api GET /v1/orders/5350 200 in 69ms
+2026-12-03 09:20:00 INFO  orders-api GET /v1/orders/94015 200 in 56ms
+2026-12-03 09:20:01 INFO  orders-api GET /v1/orders/3027 200 in 22ms
+2026-12-03 09:20:01 INFO  orders-api GET /v1/orders/45078 200 in 60ms
+2026-12-03 09:20:03 INFO  orders-api GET /v1/orders/16006 200 in 53ms
+2026-12-03 09:20:08 INFO  orders-api GET /v1/orders/60064 200 in 51ms
+2026-12-03 09:20:08 INFO  orders-api GET /v1/orders/73392 200 in 12ms
+2026-12-03 09:20:10 INFO  orders-api GET /v1/orders/49989 200 in 43ms
+2026-12-03 09:20:12 INFO  orders-api GET /v1/orders/25619 200 in 33ms
+2026-12-03 09:20:19 INFO  orders-api GET /v1/orders/19638 200 in 45ms
+2026-12-03 09:20:20 INFO  orders-api GET /v1/orders/2412 200 in 37ms
+2026-12-03 09:20:21 INFO  orders-api GET /v1/orders/16448 200 in 69ms
+2026-12-03 09:20:21 INFO  orders-api GET /v1/orders/33322 200 in 12ms
+2026-12-03 09:20:22 INFO  orders-api GET /v1/orders/84573 200 in 65ms
+2026-12-03 09:20:23 INFO  orders-api GET /v1/orders/19159 200 in 57ms
+2026-12-03 09:20:26 INFO  orders-api GET /v1/orders/23527 200 in 33ms
+2026-12-03 09:20:29 INFO  orders-api GET /v1/orders/19428 200 in 19ms
+2026-12-03 09:20:29 INFO  orders-api GET /v1/orders/75892 200 in 55ms
+2026-12-03 09:20:33 INFO  orders-api GET /v1/orders/4287 200 in 43ms
+2026-12-03 09:20:35 INFO  orders-api GET /v1/orders/60702 200 in 31ms
+2026-12-03 09:20:37 INFO  orders-api GET /v1/orders/68423 200 in 8ms
+2026-12-03 09:20:38 INFO  orders-api GET /v1/orders/80099 200 in 22ms
+2026-12-03 09:20:38 INFO  orders-api GET /v1/orders/49241 200 in 42ms
+2026-12-03 09:20:39 INFO  orders-api GET /v1/orders/66992 200 in 60ms
+2026-12-03 09:20:39 INFO  orders-api GET /v1/orders/90449 200 in 61ms
+2026-12-03 09:20:41 INFO  orders-api GET /v1/orders/11837 200 in 8ms
+2026-12-03 09:20:42 INFO  orders-api GET /v1/orders/59803 200 in 23ms
+2026-12-03 09:20:45 INFO  orders-api GET /v1/orders/43765 200 in 62ms
+2026-12-03 09:20:45 INFO  orders-api GET /v1/orders/41828 200 in 29ms
+2026-12-03 09:20:49 INFO  orders-api GET /v1/orders/50464 200 in 44ms
+2026-12-03 09:20:50 INFO  orders-api GET /v1/orders/91474 200 in 53ms
+2026-12-03 09:20:50 INFO  orders-api GET /v1/orders/4407 200 in 64ms
+2026-12-03 09:20:51 INFO  orders-api GET /v1/orders/11680 200 in 27ms
+2026-12-03 09:20:51 INFO  orders-api GET /v1/orders/12590 200 in 17ms
+2026-12-03 09:20:55 INFO  orders-api GET /v1/orders/33052 200 in 20ms
+2026-12-03 09:20:55 INFO  orders-api GET /v1/orders/44308 200 in 31ms
+2026-12-03 09:20:57 INFO  orders-api GET /v1/orders/84202 200 in 45ms
+2026-12-03 09:20:58 INFO  orders-api GET /v1/orders/75221 200 in 45ms
+2026-12-03 09:20:59 INFO  orders-api GET /v1/orders/29907 200 in 29ms
+2026-12-03 09:21:01 INFO  orders-api GET /v1/orders/80023 200 in 37ms
+2026-12-03 09:21:02 INFO  orders-api GET /v1/orders/65611 200 in 13ms
+2026-12-03 09:21:05 INFO  orders-api GET /v1/orders/92653 200 in 9ms
+2026-12-03 09:21:05 INFO  orders-api GET /v1/orders/46272 200 in 34ms
+2026-12-03 09:21:06 INFO  orders-api GET /v1/orders/8468 200 in 65ms
+2026-12-03 09:21:08 INFO  orders-api GET /v1/orders/10661 200 in 16ms
+2026-12-03 09:21:08 INFO  orders-api GET /v1/orders/92573 200 in 32ms
+2026-12-03 09:21:09 INFO  orders-api GET /v1/orders/13218 200 in 69ms
+2026-12-03 09:21:09 INFO  orders-api GET /v1/orders/71892 200 in 59ms
+2026-12-03 09:21:10 INFO  orders-api GET /v1/orders/84177 200 in 48ms
+2026-12-03 09:21:11 INFO  orders-api GET /v1/orders/43042 200 in 21ms
+2026-12-03 09:21:12 INFO  orders-api GET /v1/orders/51486 200 in 43ms
+2026-12-03 09:21:12 INFO  orders-api GET /v1/orders/74053 200 in 37ms
+2026-12-03 09:21:14 INFO  orders-api GET /v1/orders/53915 200 in 37ms
+2026-12-03 09:21:15 INFO  orders-api GET /v1/orders/88455 200 in 35ms
+2026-12-03 09:21:18 INFO  orders-api GET /v1/orders/2230 200 in 32ms
+2026-12-03 09:21:19 INFO  orders-api GET /v1/orders/41653 200 in 28ms
+2026-12-03 09:21:23 INFO  orders-api GET /v1/orders/86990 200 in 61ms
+2026-12-03 09:21:25 INFO  orders-api GET /v1/orders/77955 200 in 59ms
+2026-12-03 09:21:27 INFO  orders-api GET /v1/orders/89646 200 in 48ms
+2026-12-03 09:21:28 INFO  orders-api GET /v1/orders/31563 200 in 61ms
+2026-12-03 09:21:29 INFO  orders-api GET /v1/orders/62920 200 in 56ms
+2026-12-03 09:21:29 INFO  orders-api GET /v1/orders/30838 200 in 22ms
+2026-12-03 09:21:30 INFO  orders-api GET /v1/orders/77040 200 in 58ms
+2026-12-03 09:21:31 INFO  orders-api GET /v1/orders/95707 200 in 54ms
+2026-12-03 09:21:31 INFO  orders-api GET /v1/orders/99950 200 in 70ms
+2026-12-03 09:21:33 INFO  orders-api GET /v1/orders/35606 200 in 63ms
+2026-12-03 09:21:33 INFO  orders-api GET /v1/orders/1042 200 in 27ms
+2026-12-03 09:21:34 INFO  orders-api GET /v1/orders/70904 200 in 62ms
+2026-12-03 09:21:35 INFO  orders-api GET /v1/orders/40776 200 in 52ms
+2026-12-03 09:21:38 INFO  orders-api GET /v1/orders/58512 200 in 54ms
+2026-12-03 09:21:40 INFO  orders-api GET /v1/orders/16344 200 in 42ms
+2026-12-03 09:21:41 INFO  orders-api GET /v1/orders/46146 200 in 32ms
+2026-12-03 09:21:41 INFO  orders-api GET /v1/orders/45683 200 in 62ms
+2026-12-03 09:21:42 INFO  orders-api GET /v1/orders/64392 200 in 11ms
+2026-12-03 09:21:43 INFO  orders-api GET /v1/orders/77503 200 in 65ms
+2026-12-03 09:21:47 INFO  orders-api GET /v1/orders/76985 200 in 53ms
+2026-12-03 09:21:50 INFO  orders-api GET /v1/orders/63563 200 in 34ms
+2026-12-03 09:21:53 INFO  orders-api GET /v1/orders/14786 200 in 14ms
+2026-12-03 09:21:53 INFO  orders-api GET /v1/orders/76514 200 in 38ms
+2026-12-03 09:21:54 INFO  orders-api GET /v1/orders/59926 200 in 31ms
+2026-12-03 09:21:55 INFO  orders-api GET /v1/orders/98410 200 in 30ms
+2026-12-03 09:21:56 INFO  orders-api GET /v1/orders/61468 200 in 17ms
+2026-12-03 09:21:57 INFO  orders-api GET /v1/orders/60757 200 in 17ms
+2026-12-03 09:21:57 INFO  orders-api GET /v1/orders/90538 200 in 44ms
+2026-12-03 09:21:58 INFO  orders-api GET /v1/orders/67441 200 in 29ms
+2026-12-03 09:21:58 INFO  orders-api GET /v1/orders/90168 200 in 9ms
+2026-12-03 09:22:00 INFO  orders-api GET /v1/orders/77017 200 in 8ms
+2026-12-03 09:22:02 INFO  orders-api GET /v1/orders/34793 200 in 69ms
+2026-12-03 09:22:03 INFO  orders-api GET /v1/orders/70261 200 in 62ms
+2026-12-03 09:22:04 INFO  orders-api GET /v1/orders/55638 200 in 8ms
+2026-12-03 09:22:07 INFO  orders-api GET /v1/orders/50670 200 in 54ms
+2026-12-03 09:22:08 INFO  orders-api GET /v1/orders/79310 200 in 19ms
+2026-12-03 09:22:12 INFO  orders-api GET /v1/orders/86190 200 in 53ms
+2026-12-03 09:22:15 INFO  orders-api GET /v1/orders/9870 200 in 21ms
+2026-12-03 09:22:16 INFO  orders-api GET /v1/orders/54708 200 in 58ms
+2026-12-03 09:22:17 INFO  orders-api GET /v1/orders/5426 200 in 47ms
+2026-12-03 09:22:19 INFO  orders-api GET /v1/orders/59046 200 in 64ms
+2026-12-03 09:22:20 INFO  orders-api GET /v1/orders/60797 200 in 36ms
+2026-12-03 09:22:22 INFO  orders-api GET /v1/orders/62392 200 in 10ms
+2026-12-03 09:22:24 INFO  orders-api GET /v1/orders/27885 200 in 44ms
+2026-12-03 09:22:25 INFO  orders-api GET /v1/orders/54250 200 in 17ms
+2026-12-03 09:22:26 INFO  orders-api GET /v1/orders/66143 200 in 37ms
+2026-12-03 09:22:27 INFO  orders-api GET /v1/orders/98704 200 in 59ms
+2026-12-03 09:22:29 INFO  orders-api GET /v1/orders/59201 200 in 12ms
+2026-12-03 09:22:31 INFO  orders-api GET /v1/orders/12193 200 in 11ms
+2026-12-03 09:22:35 INFO  orders-api GET /v1/orders/32242 200 in 30ms
+2026-12-03 09:22:36 INFO  orders-api GET /v1/orders/73600 200 in 46ms
+2026-12-03 09:22:37 INFO  orders-api GET /v1/orders/25567 200 in 50ms
+2026-12-03 09:22:39 INFO  orders-api GET /v1/orders/54328 200 in 42ms
+2026-12-03 09:22:44 INFO  orders-api GET /v1/orders/86610 200 in 66ms
+2026-12-03 09:22:45 INFO  orders-api GET /v1/orders/27439 200 in 18ms
+2026-12-03 09:22:45 INFO  orders-api GET /v1/orders/90707 200 in 68ms
+2026-12-03 09:22:47 INFO  orders-api GET /v1/orders/7800 200 in 58ms
+2026-12-03 09:22:48 INFO  orders-api GET /v1/orders/81842 200 in 45ms
+2026-12-03 09:22:52 INFO  orders-api GET /v1/orders/34060 200 in 25ms
+2026-12-03 09:22:52 INFO  orders-api GET /v1/orders/53577 200 in 60ms
+2026-12-03 09:22:54 INFO  orders-api GET /v1/orders/4608 200 in 61ms
+2026-12-03 09:22:57 INFO  orders-api GET /v1/orders/50525 200 in 44ms
+2026-12-03 09:23:03 INFO  orders-api GET /v1/orders/34893 200 in 53ms
+2026-12-03 09:23:04 INFO  orders-api GET /v1/orders/1302 200 in 33ms
+2026-12-03 09:23:05 INFO  orders-api GET /v1/orders/86769 200 in 16ms
+2026-12-03 09:23:06 INFO  orders-api GET /v1/orders/58363 200 in 42ms
+2026-12-03 09:23:09 INFO  orders-api GET /v1/orders/43351 200 in 57ms
+2026-12-03 09:23:10 INFO  orders-api GET /v1/orders/41045 200 in 13ms
+2026-12-03 09:23:10 INFO  orders-api GET /v1/orders/46040 200 in 23ms
+2026-12-03 09:23:11 INFO  orders-api GET /v1/orders/7364 200 in 10ms
+2026-12-03 09:23:13 INFO  orders-api GET /v1/orders/35721 200 in 24ms
+2026-12-03 09:23:14 INFO  orders-api GET /v1/orders/73834 200 in 29ms
+2026-12-03 09:23:15 INFO  orders-api GET /v1/orders/63767 200 in 57ms
+2026-12-03 09:23:19 INFO  orders-api GET /v1/orders/33166 200 in 14ms
+2026-12-03 09:23:20 INFO  orders-api GET /v1/orders/76845 200 in 48ms
+2026-12-03 09:23:22 INFO  orders-api GET /v1/orders/69194 200 in 58ms
+2026-12-03 09:23:22 INFO  orders-api GET /v1/orders/22852 200 in 31ms
+2026-12-03 09:23:23 INFO  orders-api GET /v1/orders/41765 200 in 65ms
+2026-12-03 09:23:24 INFO  orders-api GET /v1/orders/1846 200 in 28ms
+2026-12-03 09:23:24 INFO  orders-api GET /v1/orders/59204 200 in 34ms
+2026-12-03 09:23:26 INFO  orders-api GET /v1/orders/40673 200 in 70ms
+2026-12-03 09:23:27 INFO  orders-api GET /v1/orders/44649 200 in 59ms
+2026-12-03 09:23:27 INFO  orders-api GET /v1/orders/74024 200 in 63ms
+2026-12-03 09:23:33 INFO  orders-api GET /v1/orders/56610 200 in 43ms
+2026-12-03 09:23:34 INFO  orders-api GET /v1/orders/59540 200 in 42ms
+2026-12-03 09:23:34 INFO  orders-api GET /v1/orders/89963 200 in 19ms
+2026-12-03 09:23:35 INFO  orders-api GET /v1/orders/95647 200 in 45ms
+2026-12-03 09:23:40 INFO  orders-api GET /v1/orders/23122 200 in 15ms
+2026-12-03 09:23:40 INFO  orders-api GET /v1/orders/10851 200 in 66ms
+2026-12-03 09:23:41 INFO  orders-api GET /v1/orders/13193 200 in 47ms
+2026-12-03 09:23:46 INFO  orders-api GET /v1/orders/43733 200 in 43ms
+2026-12-03 09:23:47 INFO  orders-api GET /v1/orders/55356 200 in 67ms
+2026-12-03 09:23:47 INFO  orders-api GET /v1/orders/78577 200 in 57ms
+2026-12-03 09:23:49 INFO  orders-api GET /v1/orders/18264 200 in 42ms
+2026-12-03 09:23:51 INFO  orders-api GET /v1/orders/75168 200 in 41ms
+2026-12-03 09:23:53 INFO  orders-api GET /v1/orders/21903 200 in 66ms
+2026-12-03 09:23:57 INFO  orders-api GET /v1/orders/66151 200 in 20ms
+2026-12-03 09:23:59 INFO  orders-api GET /v1/orders/92706 200 in 12ms
+2026-12-03 09:24:00 INFO  orders-api GET /v1/orders/21644 200 in 59ms
+2026-12-03 09:24:00 INFO  orders-api GET /v1/orders/48486 200 in 59ms
+2026-12-03 09:24:01 INFO  orders-api GET /v1/orders/76533 200 in 60ms
+2026-12-03 09:24:02 INFO  orders-api GET /v1/orders/88363 200 in 44ms
+2026-12-03 09:24:02 INFO  orders-api GET /v1/orders/40376 200 in 15ms
+2026-12-03 09:24:03 INFO  orders-api GET /v1/orders/31730 200 in 20ms
+2026-12-03 09:24:05 INFO  orders-api GET /v1/orders/72028 200 in 43ms
+2026-12-03 09:24:07 INFO  orders-api GET /v1/orders/62735 200 in 8ms
+2026-12-03 09:24:07 INFO  orders-api GET /v1/orders/11299 200 in 52ms
+2026-12-03 09:24:08 INFO  orders-api GET /v1/orders/70084 200 in 39ms
+2026-12-03 09:24:08 INFO  orders-api GET /v1/orders/90754 200 in 13ms
+2026-12-03 09:24:09 INFO  orders-api GET /v1/orders/3779 200 in 17ms
+2026-12-03 09:24:10 INFO  orders-api GET /v1/orders/96764 200 in 53ms
+2026-12-03 09:24:12 INFO  orders-api GET /v1/orders/1475 200 in 13ms
+2026-12-03 09:24:14 INFO  orders-api GET /v1/orders/65107 200 in 31ms
+2026-12-03 09:24:14 INFO  orders-api GET /v1/orders/36597 200 in 12ms
+2026-12-03 09:24:15 INFO  orders-api GET /v1/orders/70445 200 in 39ms
+2026-12-03 09:24:17 INFO  orders-api GET /v1/orders/87317 200 in 63ms
+2026-12-03 09:24:18 INFO  orders-api GET /v1/orders/8281 200 in 63ms
+2026-12-03 09:24:22 INFO  orders-api GET /v1/orders/54187 200 in 34ms
+2026-12-03 09:24:22 INFO  orders-api GET /v1/orders/62140 200 in 28ms
+2026-12-03 09:24:24 INFO  orders-api GET /v1/orders/3347 200 in 57ms
+2026-12-03 09:24:24 INFO  orders-api GET /v1/orders/23428 200 in 33ms
+2026-12-03 09:24:26 INFO  orders-api GET /v1/orders/75862 200 in 36ms
+2026-12-03 09:24:26 INFO  orders-api GET /v1/orders/23388 200 in 60ms
+2026-12-03 09:24:27 INFO  orders-api GET /v1/orders/95543 200 in 33ms
+2026-12-03 09:24:27 INFO  orders-api GET /v1/orders/71065 200 in 66ms
+2026-12-03 09:24:30 INFO  orders-api GET /v1/orders/39319 200 in 55ms
+2026-12-03 09:24:31 INFO  orders-api GET /v1/orders/25725 200 in 20ms
+2026-12-03 09:24:31 INFO  orders-api GET /v1/orders/49819 200 in 40ms
+2026-12-03 09:24:36 INFO  orders-api GET /v1/orders/19580 200 in 65ms
+2026-12-03 09:24:36 INFO  orders-api GET /v1/orders/73796 200 in 21ms
+2026-12-03 09:24:37 INFO  orders-api GET /v1/orders/93696 200 in 49ms
+2026-12-03 09:24:38 INFO  orders-api GET /v1/orders/7419 200 in 58ms
+2026-12-03 09:24:38 INFO  orders-api GET /v1/orders/35028 200 in 29ms
+2026-12-03 09:24:39 INFO  orders-api GET /v1/orders/78911 200 in 17ms
+2026-12-03 09:24:39 INFO  orders-api GET /v1/orders/53603 200 in 39ms
+2026-12-03 09:24:40 INFO  orders-api GET /v1/orders/98193 200 in 50ms
+2026-12-03 09:24:41 INFO  orders-api GET /v1/orders/66557 200 in 53ms
+2026-12-03 09:24:42 INFO  orders-api GET /v1/orders/84134 200 in 37ms
+2026-12-03 09:24:42 INFO  orders-api GET /v1/orders/48838 200 in 10ms
+2026-12-03 09:24:44 INFO  orders-api GET /v1/orders/75120 200 in 35ms
+2026-12-03 09:24:45 INFO  orders-api GET /v1/orders/64358 200 in 50ms
+2026-12-03 09:24:46 INFO  orders-api GET /v1/orders/81927 200 in 16ms
+2026-12-03 09:24:46 INFO  orders-api GET /v1/orders/75902 200 in 16ms
+2026-12-03 09:24:47 INFO  orders-api GET /v1/orders/74708 200 in 17ms
+2026-12-03 09:24:48 INFO  orders-api GET /v1/orders/95485 200 in 30ms
+2026-12-03 09:24:48 INFO  orders-api GET /v1/orders/30732 200 in 53ms
+2026-12-03 09:24:49 INFO  orders-api GET /v1/orders/75069 200 in 36ms
+2026-12-03 09:24:52 INFO  orders-api GET /v1/orders/36212 200 in 44ms
+2026-12-03 09:24:53 INFO  orders-api GET /v1/orders/26913 200 in 56ms
+2026-12-03 09:24:54 INFO  orders-api GET /v1/orders/45625 200 in 40ms
+2026-12-03 09:24:55 INFO  orders-api GET /v1/orders/14518 200 in 29ms
+2026-12-03 09:24:56 INFO  orders-api GET /v1/orders/83789 200 in 66ms
+2026-12-03 09:24:57 INFO  orders-api GET /v1/orders/43298 200 in 59ms
+2026-12-03 09:24:57 INFO  orders-api GET /v1/orders/57276 200 in 61ms
+2026-12-03 09:24:58 INFO  orders-api GET /v1/orders/80214 200 in 49ms
+2026-12-03 09:24:58 INFO  orders-api GET /v1/orders/38017 200 in 46ms
+2026-12-03 09:24:59 INFO  orders-api GET /v1/orders/3542 200 in 65ms
+2026-12-03 09:25:01 INFO  orders-api GET /v1/orders/44810 200 in 61ms
+2026-12-03 09:25:05 INFO  orders-api GET /v1/orders/40676 200 in 52ms
+2026-12-03 09:25:08 INFO  orders-api GET /v1/orders/41602 200 in 66ms
+2026-12-03 09:25:09 INFO  orders-api GET /v1/orders/74569 200 in 59ms
+2026-12-03 09:25:10 INFO  orders-api GET /v1/orders/32224 200 in 45ms
+2026-12-03 09:25:11 INFO  orders-api GET /v1/orders/51525 200 in 16ms
+2026-12-03 09:25:11 INFO  orders-api GET /v1/orders/11450 200 in 41ms
+2026-12-03 09:25:15 INFO  orders-api GET /v1/orders/32160 200 in 52ms
+2026-12-03 09:25:16 INFO  orders-api GET /v1/orders/40371 200 in 49ms
+2026-12-03 09:25:17 INFO  orders-api GET /v1/orders/62581 200 in 54ms
+2026-12-03 09:25:18 INFO  orders-api GET /v1/orders/85641 200 in 35ms
+2026-12-03 09:25:20 INFO  orders-api GET /v1/orders/61435 200 in 38ms
+2026-12-03 09:25:20 INFO  orders-api GET /v1/orders/99500 200 in 24ms
+2026-12-03 09:25:21 INFO  orders-api GET /v1/orders/84277 200 in 27ms
+2026-12-03 09:25:21 INFO  orders-api GET /v1/orders/45906 200 in 63ms
+2026-12-03 09:25:22 INFO  orders-api GET /v1/orders/61612 200 in 41ms
+2026-12-03 09:25:23 INFO  orders-api GET /v1/orders/80115 200 in 70ms
+2026-12-03 09:25:26 INFO  orders-api GET /v1/orders/48435 200 in 38ms
+2026-12-03 09:25:26 INFO  orders-api GET /v1/orders/54228 200 in 56ms
+2026-12-03 09:25:28 INFO  orders-api GET /v1/orders/41289 200 in 22ms
+2026-12-03 09:25:32 INFO  orders-api GET /v1/orders/89650 200 in 49ms
+2026-12-03 09:25:32 INFO  orders-api GET /v1/orders/21537 200 in 47ms
+2026-12-03 09:25:36 INFO  orders-api GET /v1/orders/7144 200 in 56ms
+2026-12-03 09:25:38 INFO  orders-api GET /v1/orders/36417 200 in 67ms
+2026-12-03 09:25:39 INFO  orders-api GET /v1/orders/3459 200 in 49ms
+2026-12-03 09:25:40 INFO  orders-api GET /v1/orders/39405 200 in 38ms
+2026-12-03 09:25:41 INFO  orders-api GET /v1/orders/55887 200 in 69ms
+2026-12-03 09:25:42 INFO  orders-api GET /v1/orders/5007 200 in 54ms
+2026-12-03 09:25:42 INFO  orders-api GET /v1/orders/38628 200 in 8ms
+2026-12-03 09:25:44 INFO  orders-api GET /v1/orders/55912 200 in 52ms
+2026-12-03 09:25:44 INFO  orders-api GET /v1/orders/30891 200 in 38ms
+2026-12-03 09:25:45 INFO  orders-api GET /v1/orders/38746 200 in 64ms
+2026-12-03 09:25:45 INFO  orders-api GET /v1/orders/51062 200 in 52ms
+2026-12-03 09:25:48 INFO  orders-api GET /v1/orders/91947 200 in 61ms
+2026-12-03 09:25:48 INFO  orders-api GET /v1/orders/48968 200 in 24ms
+2026-12-03 09:25:50 INFO  orders-api GET /v1/orders/5332 200 in 22ms
+2026-12-03 09:25:50 INFO  orders-api GET /v1/orders/79590 200 in 22ms
+2026-12-03 09:25:51 INFO  orders-api GET /v1/orders/12079 200 in 53ms
+2026-12-03 09:25:56 INFO  orders-api GET /v1/orders/83513 200 in 70ms
+2026-12-03 09:25:56 INFO  orders-api GET /v1/orders/14140 200 in 51ms
+2026-12-03 09:25:57 INFO  orders-api GET /v1/orders/62179 200 in 23ms
+2026-12-03 09:25:57 INFO  orders-api GET /v1/orders/94158 200 in 15ms
+2026-12-03 09:25:59 INFO  orders-api GET /v1/orders/25162 200 in 60ms
+2026-12-03 09:26:00 INFO  orders-api GET /v1/orders/41729 200 in 66ms
+2026-12-03 09:26:00 INFO  orders-api GET /v1/orders/65401 200 in 69ms
+2026-12-03 09:26:03 INFO  orders-api GET /v1/orders/56194 200 in 44ms
+2026-12-03 09:26:09 INFO  orders-api GET /v1/orders/2670 200 in 64ms
+2026-12-03 09:26:09 INFO  orders-api GET /v1/orders/9621 200 in 41ms
+2026-12-03 09:26:10 INFO  orders-api GET /v1/orders/81003 200 in 59ms
+2026-12-03 09:26:10 INFO  orders-api GET /v1/orders/44248 200 in 47ms
+2026-12-03 09:26:11 INFO  orders-api GET /v1/orders/97595 200 in 25ms
+2026-12-03 09:26:12 INFO  orders-api GET /v1/orders/41130 200 in 18ms
+2026-12-03 09:26:13 INFO  orders-api GET /v1/orders/71609 200 in 48ms
+2026-12-03 09:26:13 INFO  orders-api GET /v1/orders/85853 200 in 56ms
+2026-12-03 09:26:14 INFO  orders-api GET /v1/orders/55690 200 in 51ms
+2026-12-03 09:26:15 INFO  orders-api GET /v1/orders/91903 200 in 38ms
+2026-12-03 09:26:17 INFO  orders-api GET /v1/orders/11802 200 in 70ms
+2026-12-03 09:26:17 INFO  orders-api GET /v1/orders/79004 200 in 9ms
+2026-12-03 09:26:20 INFO  orders-api GET /v1/orders/22779 200 in 35ms
+2026-12-03 09:26:22 INFO  orders-api GET /v1/orders/22433 200 in 55ms
+2026-12-03 09:26:23 INFO  orders-api GET /v1/orders/96498 200 in 57ms
+2026-12-03 09:26:23 INFO  orders-api GET /v1/orders/43525 200 in 8ms
+2026-12-03 09:26:24 INFO  orders-api GET /v1/orders/27580 200 in 17ms
+2026-12-03 09:26:25 INFO  orders-api GET /v1/orders/3083 200 in 44ms
+2026-12-03 09:26:25 INFO  orders-api GET /v1/orders/84382 200 in 11ms
+2026-12-03 09:26:26 INFO  orders-api GET /v1/orders/60412 200 in 34ms
+2026-12-03 09:26:27 INFO  orders-api GET /v1/orders/85531 200 in 27ms
+2026-12-03 09:26:27 INFO  orders-api GET /v1/orders/60193 200 in 40ms
+2026-12-03 09:26:28 INFO  orders-api GET /v1/orders/97671 200 in 53ms
+2026-12-03 09:26:29 INFO  orders-api GET /v1/orders/35053 200 in 50ms
+2026-12-03 09:26:33 INFO  orders-api GET /v1/orders/94637 200 in 66ms
+2026-12-03 09:26:34 INFO  orders-api GET /v1/orders/85056 200 in 23ms
+2026-12-03 09:26:34 INFO  orders-api GET /v1/orders/82165 200 in 39ms
+2026-12-03 09:26:35 INFO  orders-api GET /v1/orders/95911 200 in 53ms
+2026-12-03 09:26:38 INFO  orders-api GET /v1/orders/97299 200 in 35ms
+2026-12-03 09:26:38 INFO  orders-api GET /v1/orders/48668 200 in 59ms
+2026-12-03 09:26:41 INFO  orders-api GET /v1/orders/75829 200 in 22ms
+2026-12-03 09:26:43 INFO  orders-api GET /v1/orders/41078 200 in 69ms
+2026-12-03 09:26:43 INFO  orders-api GET /v1/orders/76309 200 in 33ms
+2026-12-03 09:26:45 INFO  orders-api GET /v1/orders/37330 200 in 28ms
+2026-12-03 09:26:48 INFO  orders-api GET /v1/orders/97906 200 in 57ms
+2026-12-03 09:26:49 INFO  orders-api GET /v1/orders/25015 200 in 58ms
+2026-12-03 09:26:56 INFO  orders-api GET /v1/orders/46450 200 in 19ms
+2026-12-03 09:26:57 INFO  orders-api GET /v1/orders/74129 200 in 52ms
+2026-12-03 09:26:58 INFO  orders-api GET /v1/orders/60857 200 in 20ms
+2026-12-03 09:26:58 INFO  orders-api GET /v1/orders/67970 200 in 14ms
+2026-12-03 09:27:02 INFO  orders-api GET /v1/orders/33279 200 in 9ms
+2026-12-03 09:27:06 INFO  orders-api GET /v1/orders/31466 200 in 25ms
+2026-12-03 09:27:07 INFO  orders-api GET /v1/orders/83453 200 in 65ms
+2026-12-03 09:27:09 INFO  orders-api GET /v1/orders/28288 200 in 11ms
+2026-12-03 09:27:10 INFO  orders-api GET /v1/orders/31146 200 in 35ms
+2026-12-03 09:27:10 INFO  orders-api GET /v1/orders/24424 200 in 17ms
+2026-12-03 09:27:11 INFO  orders-api GET /v1/orders/63344 200 in 67ms
+2026-12-03 09:27:11 INFO  orders-api GET /v1/orders/84039 200 in 44ms
+2026-12-03 09:27:12 INFO  orders-api GET /v1/orders/26018 200 in 53ms
+2026-12-03 09:27:15 INFO  orders-api GET /v1/orders/21615 200 in 11ms
+2026-12-03 09:27:16 INFO  orders-api GET /v1/orders/46461 200 in 10ms
+2026-12-03 09:27:16 INFO  orders-api GET /v1/orders/10518 200 in 33ms
+2026-12-03 09:27:17 INFO  orders-api GET /v1/orders/33576 200 in 60ms
+2026-12-03 09:27:17 INFO  orders-api GET /v1/orders/13561 200 in 60ms
+2026-12-03 09:27:18 INFO  orders-api GET /v1/orders/93890 200 in 13ms
+2026-12-03 09:27:18 INFO  orders-api GET /v1/orders/47726 200 in 28ms
+2026-12-03 09:27:19 INFO  orders-api GET /v1/orders/66359 200 in 11ms
+2026-12-03 09:27:22 INFO  orders-api GET /v1/orders/35966 200 in 48ms
+2026-12-03 09:27:31 INFO  orders-api GET /v1/orders/7858 200 in 25ms
+2026-12-03 09:27:32 INFO  orders-api GET /v1/orders/85886 200 in 60ms
+2026-12-03 09:27:33 INFO  orders-api GET /v1/orders/40210 200 in 68ms
+2026-12-03 09:27:34 INFO  orders-api GET /v1/orders/41048 200 in 12ms
+2026-12-03 09:27:34 INFO  orders-api GET /v1/orders/82349 200 in 18ms
+2026-12-03 09:27:35 INFO  orders-api GET /v1/orders/49793 200 in 62ms
+2026-12-03 09:27:36 INFO  orders-api GET /v1/orders/43040 200 in 22ms
+2026-12-03 09:27:37 INFO  orders-api GET /v1/orders/5665 200 in 68ms
+2026-12-03 09:27:38 INFO  orders-api GET /v1/orders/68747 200 in 12ms
+2026-12-03 09:27:39 INFO  orders-api GET /v1/orders/33698 200 in 60ms
+2026-12-03 09:27:45 INFO  orders-api GET /v1/orders/46253 200 in 65ms
+2026-12-03 09:27:45 INFO  orders-api GET /v1/orders/94781 200 in 55ms
+2026-12-03 09:27:46 INFO  orders-api GET /v1/orders/91254 200 in 27ms
+2026-12-03 09:27:47 INFO  orders-api GET /v1/orders/34282 200 in 67ms
+2026-12-03 09:27:49 INFO  orders-api GET /v1/orders/9962 200 in 47ms
+2026-12-03 09:27:51 INFO  orders-api GET /v1/orders/62662 200 in 15ms
+2026-12-03 09:27:52 INFO  orders-api GET /v1/orders/66170 200 in 62ms
+2026-12-03 09:27:54 INFO  orders-api GET /v1/orders/47916 200 in 39ms
+2026-12-03 09:27:58 INFO  orders-api GET /v1/orders/52423 200 in 35ms
+2026-12-03 09:28:01 INFO  orders-api GET /v1/orders/23764 200 in 69ms
+2026-12-03 09:28:02 INFO  orders-api GET /v1/orders/86143 200 in 16ms
+2026-12-03 09:28:08 INFO  orders-api GET /v1/orders/54684 200 in 23ms
+2026-12-03 09:28:08 INFO  orders-api GET /v1/orders/57437 200 in 15ms
+2026-12-03 09:28:10 INFO  orders-api GET /v1/orders/18580 200 in 62ms
+2026-12-03 09:28:13 INFO  orders-api GET /v1/orders/88995 200 in 50ms
+2026-12-03 09:28:16 INFO  orders-api GET /v1/orders/87131 200 in 31ms
+2026-12-03 09:28:20 INFO  orders-api GET /v1/orders/94863 200 in 35ms
+2026-12-03 09:28:20 INFO  orders-api GET /v1/orders/18225 200 in 8ms
+2026-12-03 09:28:23 INFO  orders-api GET /v1/orders/1101 200 in 37ms
+2026-12-03 09:28:24 INFO  orders-api GET /v1/orders/10588 200 in 28ms
+2026-12-03 09:28:24 INFO  orders-api GET /v1/orders/21164 200 in 11ms
+2026-12-03 09:28:25 INFO  orders-api GET /v1/orders/74711 200 in 50ms
+2026-12-03 09:28:26 INFO  orders-api GET /v1/orders/47989 200 in 50ms
+2026-12-03 09:28:27 INFO  orders-api GET /v1/orders/79072 200 in 36ms
+2026-12-03 09:28:28 INFO  orders-api GET /v1/orders/11137 200 in 27ms
+2026-12-03 09:28:29 INFO  orders-api GET /v1/orders/29281 200 in 52ms
+2026-12-03 09:28:34 INFO  orders-api GET /v1/orders/4142 200 in 66ms
+2026-12-03 09:28:38 INFO  orders-api GET /v1/orders/6509 200 in 55ms
+2026-12-03 09:28:40 INFO  orders-api GET /v1/orders/5973 200 in 14ms
+2026-12-03 09:28:41 INFO  orders-api GET /v1/orders/38293 200 in 56ms
+2026-12-03 09:28:43 INFO  orders-api GET /v1/orders/97040 200 in 14ms
+2026-12-03 09:28:45 INFO  orders-api GET /v1/orders/97033 200 in 21ms
+2026-12-03 09:28:47 INFO  orders-api GET /v1/orders/64647 200 in 61ms
+2026-12-03 09:28:48 INFO  orders-api GET /v1/orders/66645 200 in 43ms
+2026-12-03 09:28:48 INFO  orders-api GET /v1/orders/78843 200 in 21ms
+2026-12-03 09:28:49 INFO  orders-api GET /v1/orders/52214 200 in 50ms
+2026-12-03 09:28:49 INFO  orders-api GET /v1/orders/32860 200 in 43ms
+2026-12-03 09:28:51 INFO  orders-api GET /v1/orders/54429 200 in 69ms
+2026-12-03 09:28:52 INFO  orders-api GET /v1/orders/93762 200 in 42ms
+2026-12-03 09:28:54 INFO  orders-api GET /v1/orders/12612 200 in 41ms
+2026-12-03 09:28:56 INFO  orders-api GET /v1/orders/47297 200 in 67ms
+2026-12-03 09:28:57 INFO  orders-api GET /v1/orders/79103 200 in 10ms
+2026-12-03 09:29:04 INFO  orders-api GET /v1/orders/83275 200 in 10ms
+2026-12-03 09:29:06 INFO  orders-api GET /v1/orders/51044 200 in 29ms
+2026-12-03 09:29:14 INFO  orders-api GET /v1/orders/73981 200 in 42ms
+2026-12-03 09:29:16 INFO  orders-api GET /v1/orders/50832 200 in 38ms
+2026-12-03 09:29:16 INFO  orders-api GET /v1/orders/5492 200 in 8ms
+2026-12-03 09:29:17 INFO  orders-api GET /v1/orders/21458 200 in 53ms
+2026-12-03 09:29:18 INFO  orders-api GET /v1/orders/1232 200 in 54ms
+2026-12-03 09:29:20 INFO  orders-api GET /v1/orders/73610 200 in 15ms
+2026-12-03 09:29:21 INFO  orders-api GET /v1/orders/39061 200 in 36ms
+2026-12-03 09:29:22 INFO  orders-api GET /v1/orders/26317 200 in 37ms
+2026-12-03 09:29:22 INFO  orders-api GET /v1/orders/56046 200 in 26ms
+2026-12-03 09:29:23 INFO  orders-api GET /v1/orders/68602 200 in 22ms
+2026-12-03 09:29:25 INFO  orders-api GET /v1/orders/94312 200 in 57ms
+2026-12-03 09:29:25 INFO  orders-api GET /v1/orders/70922 200 in 22ms
+2026-12-03 09:29:26 INFO  orders-api GET /v1/orders/53473 200 in 46ms
+2026-12-03 09:29:27 INFO  orders-api GET /v1/orders/69213 200 in 56ms
+2026-12-03 09:29:28 INFO  orders-api GET /v1/orders/83419 200 in 44ms
+2026-12-03 09:29:29 INFO  orders-api GET /v1/orders/85088 200 in 24ms
+2026-12-03 09:29:29 INFO  orders-api GET /v1/orders/38231 200 in 46ms
+2026-12-03 09:29:31 INFO  orders-api GET /v1/orders/54956 200 in 37ms
+2026-12-03 09:29:34 INFO  orders-api GET /v1/orders/35106 200 in 32ms
+2026-12-03 09:29:35 INFO  orders-api GET /v1/orders/74963 200 in 10ms
+2026-12-03 09:29:39 INFO  orders-api GET /v1/orders/50665 200 in 41ms
+2026-12-03 09:29:40 INFO  orders-api GET /v1/orders/55769 200 in 36ms
+2026-12-03 09:29:41 INFO  orders-api GET /v1/orders/74555 200 in 29ms
+2026-12-03 09:29:43 INFO  orders-api GET /v1/orders/14235 200 in 13ms
+2026-12-03 09:29:44 INFO  orders-api GET /v1/orders/47441 200 in 35ms
+2026-12-03 09:29:44 INFO  orders-api GET /v1/orders/88665 200 in 46ms
+2026-12-03 09:29:47 INFO  orders-api GET /v1/orders/53713 200 in 21ms
+2026-12-03 09:29:56 INFO  orders-api GET /v1/orders/33629 200 in 67ms
+2026-12-03 09:29:58 INFO  orders-api GET /v1/orders/67031 200 in 11ms
+2026-12-03 09:30:00 INFO  orders-api Deployment v1.9.0 rollout started (3 replicas)
+2026-12-03 09:30:06 ERROR orders-api Application failed to start
+Traceback (most recent call last):
+  File "/app/main.py", line 21, in <module>
+    settings = load_settings()
+  File "/app/config.py", line 14, in load_settings
+    secret = os.environ["PAYMENT_GATEWAY_SECRET"]
+KeyError: 'PAYMENT_GATEWAY_SECRET'
+2026-12-03 09:30:09 WARN  kubelet Back-off restarting failed container orders-api pod=orders-api-9ab2
+2026-12-03 09:30:10 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:30:10 ERROR ingress 503 Service Unavailable for GET /v1/orders/92420 no healthy upstream
+2026-12-03 09:30:16 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:30:16 ERROR ingress 503 Service Unavailable for GET /v1/orders/74045 no healthy upstream
+2026-12-03 09:30:20 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:30:20 ERROR ingress 503 Service Unavailable for GET /v1/orders/49626 no healthy upstream
+2026-12-03 09:30:26 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:30:26 ERROR ingress 503 Service Unavailable for GET /v1/orders/52530 no healthy upstream
+2026-12-03 09:30:27 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:30:27 ERROR ingress 503 Service Unavailable for GET /v1/orders/28345 no healthy upstream
+2026-12-03 09:30:34 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:30:34 ERROR ingress 503 Service Unavailable for GET /v1/orders/71138 no healthy upstream
+2026-12-03 09:30:39 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:30:39 ERROR ingress 503 Service Unavailable for GET /v1/orders/59701 no healthy upstream
+2026-12-03 09:30:39 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:30:39 ERROR ingress 503 Service Unavailable for GET /v1/orders/39793 no healthy upstream
+2026-12-03 09:30:43 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:30:43 ERROR ingress 503 Service Unavailable for GET /v1/orders/83364 no healthy upstream
+2026-12-03 09:30:44 ERROR orders-api Application failed to start
+Traceback (most recent call last):
+  File "/app/main.py", line 21, in <module>
+    settings = load_settings()
+  File "/app/config.py", line 14, in load_settings
+    secret = os.environ["PAYMENT_GATEWAY_SECRET"]
+KeyError: 'PAYMENT_GATEWAY_SECRET'
+2026-12-03 09:30:47 WARN  kubelet Back-off restarting failed container orders-api pod=orders-api-6c4d
+2026-12-03 09:30:48 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:30:48 ERROR ingress 503 Service Unavailable for GET /v1/orders/48267 no healthy upstream
+2026-12-03 09:30:50 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:30:50 ERROR ingress 503 Service Unavailable for GET /v1/orders/31248 no healthy upstream
+2026-12-03 09:30:54 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:30:54 ERROR ingress 503 Service Unavailable for GET /v1/orders/32108 no healthy upstream
+2026-12-03 09:30:55 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:30:55 ERROR ingress 503 Service Unavailable for GET /v1/orders/18343 no healthy upstream
+2026-12-03 09:30:58 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:30:58 ERROR ingress 503 Service Unavailable for GET /v1/orders/13983 no healthy upstream
+2026-12-03 09:31:03 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:31:03 ERROR ingress 503 Service Unavailable for GET /v1/orders/52789 no healthy upstream
+2026-12-03 09:31:05 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:31:05 ERROR ingress 503 Service Unavailable for GET /v1/orders/98958 no healthy upstream
+2026-12-03 09:31:08 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:31:08 ERROR ingress 503 Service Unavailable for GET /v1/orders/20780 no healthy upstream
+2026-12-03 09:31:10 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:31:10 ERROR ingress 503 Service Unavailable for GET /v1/orders/17533 no healthy upstream
+2026-12-03 09:31:14 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:31:14 ERROR ingress 503 Service Unavailable for GET /v1/orders/85993 no healthy upstream
+2026-12-03 09:31:14 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:31:14 ERROR ingress 503 Service Unavailable for GET /v1/orders/4126 no healthy upstream
+2026-12-03 09:31:18 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:31:18 ERROR ingress 503 Service Unavailable for GET /v1/orders/23758 no healthy upstream
+2026-12-03 09:31:20 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:31:20 ERROR ingress 503 Service Unavailable for GET /v1/orders/8024 no healthy upstream
+2026-12-03 09:31:21 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:31:21 ERROR ingress 503 Service Unavailable for GET /v1/orders/88400 no healthy upstream
+2026-12-03 09:31:21 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:31:21 ERROR ingress 503 Service Unavailable for GET /v1/orders/15560 no healthy upstream
+2026-12-03 09:31:22 ERROR orders-api Application failed to start
+Traceback (most recent call last):
+  File "/app/main.py", line 21, in <module>
+    settings = load_settings()
+  File "/app/config.py", line 14, in load_settings
+    secret = os.environ["PAYMENT_GATEWAY_SECRET"]
+KeyError: 'PAYMENT_GATEWAY_SECRET'
+2026-12-03 09:31:25 WARN  kubelet Back-off restarting failed container orders-api pod=orders-api-9ab2
+2026-12-03 09:31:26 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:31:26 ERROR ingress 503 Service Unavailable for GET /v1/orders/99283 no healthy upstream
+2026-12-03 09:31:26 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:31:26 ERROR ingress 503 Service Unavailable for GET /v1/orders/43821 no healthy upstream
+2026-12-03 09:31:28 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:31:28 ERROR ingress 503 Service Unavailable for GET /v1/orders/55431 no healthy upstream
+2026-12-03 09:31:29 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:31:29 ERROR ingress 503 Service Unavailable for GET /v1/orders/77732 no healthy upstream
+2026-12-03 09:31:31 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:31:31 ERROR ingress 503 Service Unavailable for GET /v1/orders/74642 no healthy upstream
+2026-12-03 09:31:32 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:31:32 ERROR ingress 503 Service Unavailable for GET /v1/orders/34079 no healthy upstream
+2026-12-03 09:31:46 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:31:46 ERROR ingress 503 Service Unavailable for GET /v1/orders/98908 no healthy upstream
+2026-12-03 09:31:50 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:31:50 ERROR ingress 503 Service Unavailable for GET /v1/orders/68406 no healthy upstream
+2026-12-03 09:31:51 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:31:51 ERROR ingress 503 Service Unavailable for GET /v1/orders/12497 no healthy upstream
+2026-12-03 09:31:58 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:31:58 ERROR ingress 503 Service Unavailable for GET /v1/orders/1158 no healthy upstream
+2026-12-03 09:31:59 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:31:59 ERROR ingress 503 Service Unavailable for GET /v1/orders/97975 no healthy upstream
+2026-12-03 09:32:00 ERROR orders-api Application failed to start
+Traceback (most recent call last):
+  File "/app/main.py", line 21, in <module>
+    settings = load_settings()
+  File "/app/config.py", line 14, in load_settings
+    secret = os.environ["PAYMENT_GATEWAY_SECRET"]
+KeyError: 'PAYMENT_GATEWAY_SECRET'
+2026-12-03 09:32:02 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:32:02 ERROR ingress 503 Service Unavailable for GET /v1/orders/19341 no healthy upstream
+2026-12-03 09:32:03 WARN  kubelet Back-off restarting failed container orders-api pod=orders-api-9ab2
+2026-12-03 09:32:06 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:32:06 ERROR ingress 503 Service Unavailable for GET /v1/orders/26325 no healthy upstream
+2026-12-03 09:32:09 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:32:09 ERROR ingress 503 Service Unavailable for GET /v1/orders/40708 no healthy upstream
+2026-12-03 09:32:14 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:32:14 ERROR ingress 503 Service Unavailable for GET /v1/orders/50213 no healthy upstream
+2026-12-03 09:32:21 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:32:21 ERROR ingress 503 Service Unavailable for GET /v1/orders/82853 no healthy upstream
+2026-12-03 09:32:21 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:32:21 ERROR ingress 503 Service Unavailable for GET /v1/orders/90181 no healthy upstream
+2026-12-03 09:32:26 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:32:26 ERROR ingress 503 Service Unavailable for GET /v1/orders/93915 no healthy upstream
+2026-12-03 09:32:33 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:32:33 ERROR ingress 503 Service Unavailable for GET /v1/orders/54068 no healthy upstream
+2026-12-03 09:32:35 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:32:35 ERROR ingress 503 Service Unavailable for GET /v1/orders/26774 no healthy upstream
+2026-12-03 09:32:38 ERROR orders-api Application failed to start
+Traceback (most recent call last):
+  File "/app/main.py", line 21, in <module>
+    settings = load_settings()
+  File "/app/config.py", line 14, in load_settings
+    secret = os.environ["PAYMENT_GATEWAY_SECRET"]
+KeyError: 'PAYMENT_GATEWAY_SECRET'
+2026-12-03 09:32:40 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:32:40 ERROR ingress 503 Service Unavailable for GET /v1/orders/29580 no healthy upstream
+2026-12-03 09:32:40 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:32:40 ERROR ingress 503 Service Unavailable for GET /v1/orders/35563 no healthy upstream
+2026-12-03 09:32:41 WARN  kubelet Back-off restarting failed container orders-api pod=orders-api-f31e
+2026-12-03 09:32:45 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:32:45 ERROR ingress 503 Service Unavailable for GET /v1/orders/70366 no healthy upstream
+2026-12-03 09:32:45 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:32:45 ERROR ingress 503 Service Unavailable for GET /v1/orders/89639 no healthy upstream
+2026-12-03 09:32:54 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:32:54 ERROR ingress 503 Service Unavailable for GET /v1/orders/62106 no healthy upstream
+2026-12-03 09:33:06 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:33:06 ERROR ingress 503 Service Unavailable for GET /v1/orders/33114 no healthy upstream
+2026-12-03 09:33:10 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:33:10 ERROR ingress 503 Service Unavailable for GET /v1/orders/55092 no healthy upstream
+2026-12-03 09:33:16 ERROR orders-api Application failed to start
+Traceback (most recent call last):
+  File "/app/main.py", line 21, in <module>
+    settings = load_settings()
+  File "/app/config.py", line 14, in load_settings
+    secret = os.environ["PAYMENT_GATEWAY_SECRET"]
+KeyError: 'PAYMENT_GATEWAY_SECRET'
+2026-12-03 09:33:18 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:33:18 ERROR ingress 503 Service Unavailable for GET /v1/orders/48553 no healthy upstream
+2026-12-03 09:33:19 WARN  kubelet Back-off restarting failed container orders-api pod=orders-api-6c4d
+2026-12-03 09:33:32 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:33:32 ERROR ingress 503 Service Unavailable for GET /v1/orders/95979 no healthy upstream
+2026-12-03 09:33:34 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:33:34 ERROR ingress 503 Service Unavailable for GET /v1/orders/80417 no healthy upstream
+2026-12-03 09:33:34 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:33:34 ERROR ingress 503 Service Unavailable for GET /v1/orders/10413 no healthy upstream
+2026-12-03 09:33:40 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:33:40 ERROR ingress 503 Service Unavailable for GET /v1/orders/70508 no healthy upstream
+2026-12-03 09:33:44 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:33:44 ERROR ingress 503 Service Unavailable for GET /v1/orders/19311 no healthy upstream
+2026-12-03 09:33:44 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:33:44 ERROR ingress 503 Service Unavailable for GET /v1/orders/28960 no healthy upstream
+2026-12-03 09:33:50 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:33:50 ERROR ingress 503 Service Unavailable for GET /v1/orders/69979 no healthy upstream
+2026-12-03 09:33:54 ERROR orders-api Application failed to start
+Traceback (most recent call last):
+  File "/app/main.py", line 21, in <module>
+    settings = load_settings()
+  File "/app/config.py", line 14, in load_settings
+    secret = os.environ["PAYMENT_GATEWAY_SECRET"]
+KeyError: 'PAYMENT_GATEWAY_SECRET'
+2026-12-03 09:33:55 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:33:55 ERROR ingress 503 Service Unavailable for GET /v1/orders/53118 no healthy upstream
+2026-12-03 09:33:57 WARN  kubelet Back-off restarting failed container orders-api pod=orders-api-6c4d
+2026-12-03 09:34:02 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:34:02 ERROR ingress 503 Service Unavailable for GET /v1/orders/16933 no healthy upstream
+2026-12-03 09:34:04 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:34:04 ERROR ingress 503 Service Unavailable for GET /v1/orders/9274 no healthy upstream
+2026-12-03 09:34:08 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:34:08 ERROR ingress 503 Service Unavailable for GET /v1/orders/83231 no healthy upstream
+2026-12-03 09:34:23 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:34:23 ERROR ingress 503 Service Unavailable for GET /v1/orders/30274 no healthy upstream
+2026-12-03 09:34:30 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:34:30 ERROR ingress 503 Service Unavailable for GET /v1/orders/21387 no healthy upstream
+2026-12-03 09:34:31 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:34:31 ERROR ingress 503 Service Unavailable for GET /v1/orders/35314 no healthy upstream
+2026-12-03 09:34:32 ERROR orders-api Application failed to start
+Traceback (most recent call last):
+  File "/app/main.py", line 21, in <module>
+    settings = load_settings()
+  File "/app/config.py", line 14, in load_settings
+    secret = os.environ["PAYMENT_GATEWAY_SECRET"]
+KeyError: 'PAYMENT_GATEWAY_SECRET'
+2026-12-03 09:34:35 WARN  kubelet Back-off restarting failed container orders-api pod=orders-api-f31e
+2026-12-03 09:34:37 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:34:37 ERROR ingress 503 Service Unavailable for GET /v1/orders/91476 no healthy upstream
+2026-12-03 09:34:41 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:34:41 ERROR ingress 503 Service Unavailable for GET /v1/orders/80632 no healthy upstream
+2026-12-03 09:34:42 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:34:42 ERROR ingress 503 Service Unavailable for GET /v1/orders/67419 no healthy upstream
+2026-12-03 09:34:43 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:34:43 ERROR ingress 503 Service Unavailable for GET /v1/orders/83008 no healthy upstream
+2026-12-03 09:34:46 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:34:46 ERROR ingress 503 Service Unavailable for GET /v1/orders/9666 no healthy upstream
+2026-12-03 09:34:49 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:34:49 ERROR ingress 503 Service Unavailable for GET /v1/orders/61613 no healthy upstream
+2026-12-03 09:34:51 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:34:51 ERROR ingress 503 Service Unavailable for GET /v1/orders/2959 no healthy upstream
+2026-12-03 09:34:58 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:34:58 ERROR ingress 503 Service Unavailable for GET /v1/orders/20312 no healthy upstream
+2026-12-03 09:34:59 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:34:59 ERROR ingress 503 Service Unavailable for GET /v1/orders/76681 no healthy upstream
+2026-12-03 09:35:03 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:35:03 ERROR ingress 503 Service Unavailable for GET /v1/orders/94456 no healthy upstream
+2026-12-03 09:35:07 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:35:07 ERROR ingress 503 Service Unavailable for GET /v1/orders/30899 no healthy upstream
+2026-12-03 09:35:10 ERROR orders-api Application failed to start
+Traceback (most recent call last):
+  File "/app/main.py", line 21, in <module>
+    settings = load_settings()
+  File "/app/config.py", line 14, in load_settings
+    secret = os.environ["PAYMENT_GATEWAY_SECRET"]
+KeyError: 'PAYMENT_GATEWAY_SECRET'
+2026-12-03 09:35:11 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:35:11 ERROR ingress 503 Service Unavailable for GET /v1/orders/45995 no healthy upstream
+2026-12-03 09:35:12 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:35:12 ERROR ingress 503 Service Unavailable for GET /v1/orders/70947 no healthy upstream
+2026-12-03 09:35:12 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:35:12 ERROR ingress 503 Service Unavailable for GET /v1/orders/84239 no healthy upstream
+2026-12-03 09:35:13 WARN  kubelet Back-off restarting failed container orders-api pod=orders-api-6c4d
+2026-12-03 09:35:19 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:35:19 ERROR ingress 503 Service Unavailable for GET /v1/orders/60534 no healthy upstream
+2026-12-03 09:35:29 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:35:29 ERROR ingress 503 Service Unavailable for GET /v1/orders/23912 no healthy upstream
+2026-12-03 09:35:31 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:35:31 ERROR ingress 503 Service Unavailable for GET /v1/orders/79971 no healthy upstream
+2026-12-03 09:35:32 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:35:32 ERROR ingress 503 Service Unavailable for GET /v1/orders/77437 no healthy upstream
+2026-12-03 09:35:33 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:35:33 ERROR ingress 503 Service Unavailable for GET /v1/orders/82869 no healthy upstream
+2026-12-03 09:35:36 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:35:36 ERROR ingress 503 Service Unavailable for GET /v1/orders/22681 no healthy upstream
+2026-12-03 09:35:47 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:35:47 ERROR ingress 503 Service Unavailable for GET /v1/orders/42028 no healthy upstream
+2026-12-03 09:35:48 ERROR orders-api Application failed to start
+Traceback (most recent call last):
+  File "/app/main.py", line 21, in <module>
+    settings = load_settings()
+  File "/app/config.py", line 14, in load_settings
+    secret = os.environ["PAYMENT_GATEWAY_SECRET"]
+KeyError: 'PAYMENT_GATEWAY_SECRET'
+2026-12-03 09:35:48 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:35:48 ERROR ingress 503 Service Unavailable for GET /v1/orders/81596 no healthy upstream
+2026-12-03 09:35:50 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:35:50 ERROR ingress 503 Service Unavailable for GET /v1/orders/34719 no healthy upstream
+2026-12-03 09:35:51 WARN  kubelet Back-off restarting failed container orders-api pod=orders-api-9ab2
+2026-12-03 09:35:51 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:35:51 ERROR ingress 503 Service Unavailable for GET /v1/orders/90626 no healthy upstream
+2026-12-03 09:35:54 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:35:54 ERROR ingress 503 Service Unavailable for GET /v1/orders/33546 no healthy upstream
+2026-12-03 09:36:01 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:36:01 ERROR ingress 503 Service Unavailable for GET /v1/orders/98909 no healthy upstream
+2026-12-03 09:36:05 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:36:05 ERROR ingress 503 Service Unavailable for GET /v1/orders/93205 no healthy upstream
+2026-12-03 09:36:10 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:36:10 ERROR ingress 503 Service Unavailable for GET /v1/orders/58017 no healthy upstream
+2026-12-03 09:36:13 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:36:13 ERROR ingress 503 Service Unavailable for GET /v1/orders/16223 no healthy upstream
+2026-12-03 09:36:13 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:36:13 ERROR ingress 503 Service Unavailable for GET /v1/orders/30171 no healthy upstream
+2026-12-03 09:36:14 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:36:14 ERROR ingress 503 Service Unavailable for GET /v1/orders/56847 no healthy upstream
+2026-12-03 09:36:16 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:36:16 ERROR ingress 503 Service Unavailable for GET /v1/orders/80298 no healthy upstream
+2026-12-03 09:36:20 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:36:20 ERROR ingress 503 Service Unavailable for GET /v1/orders/4214 no healthy upstream
+2026-12-03 09:36:22 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:36:22 ERROR ingress 503 Service Unavailable for GET /v1/orders/66494 no healthy upstream
+2026-12-03 09:36:25 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:36:25 ERROR ingress 503 Service Unavailable for GET /v1/orders/44770 no healthy upstream
+2026-12-03 09:36:26 ERROR orders-api Application failed to start
+Traceback (most recent call last):
+  File "/app/main.py", line 21, in <module>
+    settings = load_settings()
+  File "/app/config.py", line 14, in load_settings
+    secret = os.environ["PAYMENT_GATEWAY_SECRET"]
+KeyError: 'PAYMENT_GATEWAY_SECRET'
+2026-12-03 09:36:26 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:36:26 ERROR ingress 503 Service Unavailable for GET /v1/orders/46576 no healthy upstream
+2026-12-03 09:36:29 WARN  kubelet Back-off restarting failed container orders-api pod=orders-api-6c4d
+2026-12-03 09:36:30 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:36:30 ERROR ingress 503 Service Unavailable for GET /v1/orders/87497 no healthy upstream
+2026-12-03 09:36:36 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:36:36 ERROR ingress 503 Service Unavailable for GET /v1/orders/8312 no healthy upstream
+2026-12-03 09:36:42 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:36:42 ERROR ingress 503 Service Unavailable for GET /v1/orders/51941 no healthy upstream
+2026-12-03 09:36:47 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:36:47 ERROR ingress 503 Service Unavailable for GET /v1/orders/22875 no healthy upstream
+2026-12-03 09:36:53 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:36:53 ERROR ingress 503 Service Unavailable for GET /v1/orders/70552 no healthy upstream
+2026-12-03 09:36:55 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:36:55 ERROR ingress 503 Service Unavailable for GET /v1/orders/80921 no healthy upstream
+2026-12-03 09:36:56 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:36:56 ERROR ingress 503 Service Unavailable for GET /v1/orders/47704 no healthy upstream
+2026-12-03 09:36:59 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:36:59 ERROR ingress 503 Service Unavailable for GET /v1/orders/91190 no healthy upstream
+2026-12-03 09:37:00 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:37:00 ERROR ingress 503 Service Unavailable for GET /v1/orders/94485 no healthy upstream
+2026-12-03 09:37:04 ERROR orders-api Application failed to start
+Traceback (most recent call last):
+  File "/app/main.py", line 21, in <module>
+    settings = load_settings()
+  File "/app/config.py", line 14, in load_settings
+    secret = os.environ["PAYMENT_GATEWAY_SECRET"]
+KeyError: 'PAYMENT_GATEWAY_SECRET'
+2026-12-03 09:37:05 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:37:05 ERROR ingress 503 Service Unavailable for GET /v1/orders/52140 no healthy upstream
+2026-12-03 09:37:07 WARN  kubelet Back-off restarting failed container orders-api pod=orders-api-9ab2
+2026-12-03 09:37:17 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:37:17 ERROR ingress 503 Service Unavailable for GET /v1/orders/62336 no healthy upstream
+2026-12-03 09:37:18 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:37:18 ERROR ingress 503 Service Unavailable for GET /v1/orders/55061 no healthy upstream
+2026-12-03 09:37:19 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:37:19 ERROR ingress 503 Service Unavailable for GET /v1/orders/95958 no healthy upstream
+2026-12-03 09:37:32 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:37:32 ERROR ingress 503 Service Unavailable for GET /v1/orders/52808 no healthy upstream
+2026-12-03 09:37:38 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:37:38 ERROR ingress 503 Service Unavailable for GET /v1/orders/29359 no healthy upstream
+2026-12-03 09:37:38 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:37:38 ERROR ingress 503 Service Unavailable for GET /v1/orders/43467 no healthy upstream
+2026-12-03 09:37:41 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:37:41 ERROR ingress 503 Service Unavailable for GET /v1/orders/10497 no healthy upstream
+2026-12-03 09:37:42 ERROR orders-api Application failed to start
+Traceback (most recent call last):
+  File "/app/main.py", line 21, in <module>
+    settings = load_settings()
+  File "/app/config.py", line 14, in load_settings
+    secret = os.environ["PAYMENT_GATEWAY_SECRET"]
+KeyError: 'PAYMENT_GATEWAY_SECRET'
+2026-12-03 09:37:44 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:37:44 ERROR ingress 503 Service Unavailable for GET /v1/orders/1879 no healthy upstream
+2026-12-03 09:37:45 WARN  kubelet Back-off restarting failed container orders-api pod=orders-api-6c4d
+2026-12-03 09:37:45 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:37:45 ERROR ingress 503 Service Unavailable for GET /v1/orders/42874 no healthy upstream
+2026-12-03 09:37:47 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:37:47 ERROR ingress 503 Service Unavailable for GET /v1/orders/82163 no healthy upstream
+2026-12-03 09:37:50 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:37:50 ERROR ingress 503 Service Unavailable for GET /v1/orders/65186 no healthy upstream
+2026-12-03 09:37:53 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:37:53 ERROR ingress 503 Service Unavailable for GET /v1/orders/30802 no healthy upstream
+2026-12-03 09:37:58 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:37:58 ERROR ingress 503 Service Unavailable for GET /v1/orders/75874 no healthy upstream
+2026-12-03 09:37:59 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:37:59 ERROR ingress 503 Service Unavailable for GET /v1/orders/48055 no healthy upstream
+2026-12-03 09:38:14 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:38:14 ERROR ingress 503 Service Unavailable for GET /v1/orders/76873 no healthy upstream
+2026-12-03 09:38:15 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:38:15 ERROR ingress 503 Service Unavailable for GET /v1/orders/46384 no healthy upstream
+2026-12-03 09:38:16 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:38:16 ERROR ingress 503 Service Unavailable for GET /v1/orders/85344 no healthy upstream
+2026-12-03 09:38:20 ERROR orders-api Application failed to start
+Traceback (most recent call last):
+  File "/app/main.py", line 21, in <module>
+    settings = load_settings()
+  File "/app/config.py", line 14, in load_settings
+    secret = os.environ["PAYMENT_GATEWAY_SECRET"]
+KeyError: 'PAYMENT_GATEWAY_SECRET'
+2026-12-03 09:38:23 WARN  kubelet Back-off restarting failed container orders-api pod=orders-api-9ab2
+2026-12-03 09:38:23 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:38:23 ERROR ingress 503 Service Unavailable for GET /v1/orders/34404 no healthy upstream
+2026-12-03 09:38:28 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:38:28 ERROR ingress 503 Service Unavailable for GET /v1/orders/36315 no healthy upstream
+2026-12-03 09:38:32 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:38:32 ERROR ingress 503 Service Unavailable for GET /v1/orders/10632 no healthy upstream
+2026-12-03 09:38:33 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:38:33 ERROR ingress 503 Service Unavailable for GET /v1/orders/89527 no healthy upstream
+2026-12-03 09:38:34 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:38:34 ERROR ingress 503 Service Unavailable for GET /v1/orders/52316 no healthy upstream
+2026-12-03 09:38:47 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:38:47 ERROR ingress 503 Service Unavailable for GET /v1/orders/60775 no healthy upstream
+2026-12-03 09:38:47 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:38:47 ERROR ingress 503 Service Unavailable for GET /v1/orders/94124 no healthy upstream
+2026-12-03 09:38:50 WARN  kubelet Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-12-03 09:38:50 ERROR ingress 503 Service Unavailable for GET /v1/orders/20453 no healthy upstream

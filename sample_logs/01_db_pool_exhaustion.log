@@ -1,0 +1,797 @@
+2026-12-03 10:00:00 INFO  inventory-svc POST /v1/charge 200 in 32ms req_id=3eb13b90-4668-5257-bdd6-40fb06671ad1
+2026-12-03 10:00:02 INFO  inventory-svc POST /v1/charge 200 in 87ms req_id=0822e8f3-6c03-1199-972a-846916419f82
+2026-12-03 10:00:02 INFO  payments-api pool stats active=11/50 idle=17
+2026-12-03 10:00:03 INFO  payments-api POST /v1/charge 200 in 89ms req_id=b38a088c-a65e-d389-b74d-0fb132e70629
+2026-12-03 10:00:03 INFO  inventory-svc POST /v1/charge 200 in 53ms req_id=c241330b-01a9-e71f-de8a-774bcf36d58b
+2026-12-03 10:00:05 INFO  checkout-svc POST /v1/charge 200 in 53ms req_id=c37459ee-f50b-ea63-371e-cd7b27cd8130
+2026-12-03 10:00:06 INFO  payments-api POST /v1/charge 200 in 63ms req_id=43b7a3a6-9a8d-ca03-580d-7b71d8f56413
+2026-12-03 10:00:08 INFO  inventory-svc POST /v1/charge 200 in 33ms req_id=142c3fe8-60e7-a113-ec1b-8ca1f91e1d4c
+2026-12-03 10:00:11 INFO  inventory-svc POST /v1/charge 200 in 64ms req_id=11ce5dd2-b45e-d1f0-3139-d32c93cd59bf
+2026-12-03 10:00:11 INFO  checkout-svc POST /v1/charge 200 in 28ms req_id=19db3ad0-ddd1-dfb2-3b98-2ef8daf61a26
+2026-12-03 10:00:12 INFO  checkout-svc POST /v1/charge 200 in 38ms req_id=ab9099a4-35a2-40ae-5af3-05535ec42e08
+2026-12-03 10:00:16 INFO  inventory-svc POST /v1/charge 200 in 27ms req_id=88bd6407-2bcf-be01-a28d-efe39bf00273
+2026-12-03 10:00:17 INFO  checkout-svc POST /v1/charge 200 in 52ms req_id=b02b61c4-a3d7-0628-ece6-6fa2fd5166e6
+2026-12-03 10:00:19 INFO  payments-api POST /v1/charge 200 in 47ms req_id=50c187fc-ce17-7b4e-0837-b8a3d261a7ab
+2026-12-03 10:00:19 INFO  inventory-svc POST /v1/charge 200 in 58ms req_id=654821d0-7fcd-9eb1-a7ca-d415366eb16f
+2026-12-03 10:00:21 INFO  payments-api POST /v1/charge 200 in 51ms req_id=8fb5d27b-beb7-9919-3f22-faf823bed01d
+2026-12-03 10:00:23 INFO  checkout-svc POST /v1/charge 200 in 92ms req_id=ff50bde4-3825-67b8-5cab-cc97663f1c97
+2026-12-03 10:00:24 INFO  payments-api POST /v1/charge 200 in 24ms req_id=a0a04dc4-2720-9bdf-1c11-f735dc713d96
+2026-12-03 10:00:26 INFO  inventory-svc POST /v1/charge 200 in 26ms req_id=ff01cf99-988c-24c9-61b1-cd2262801c45
+2026-12-03 10:00:27 INFO  inventory-svc POST /v1/charge 200 in 19ms req_id=ae849217-1d53-434b-b881-39b9ae270da7
+2026-12-03 10:00:29 INFO  inventory-svc POST /v1/charge 200 in 61ms req_id=287d06ca-6f4c-c69a-4b22-d3081c8eaee9
+2026-12-03 10:00:34 INFO  inventory-svc POST /v1/charge 200 in 51ms req_id=2dbc2134-c30f-f46e-8026-695ff8cda88b
+2026-12-03 10:00:34 INFO  inventory-svc POST /v1/charge 200 in 56ms req_id=9be578c7-81f6-31d4-a392-31a7d777a477
+2026-12-03 10:00:35 INFO  payments-api POST /v1/charge 200 in 87ms req_id=87c5421e-ec24-a3c5-c754-108ff4188f3f
+2026-12-03 10:00:36 INFO  checkout-svc POST /v1/charge 200 in 20ms req_id=e0f3eab0-5cec-4eb5-edd9-68311ca35cfb
+2026-12-03 10:00:39 INFO  payments-api POST /v1/charge 200 in 25ms req_id=f26b4776-913e-4de2-e0c5-3cb83da9c2a9
+2026-12-03 10:00:41 INFO  payments-api POST /v1/charge 200 in 86ms req_id=a8e56e0c-20de-435d-2031-d750c40db9b4
+2026-12-03 10:00:43 INFO  checkout-svc POST /v1/charge 200 in 85ms req_id=f6e07cc0-6c52-c49f-9b49-bd26df57c59a
+2026-12-03 10:00:44 INFO  inventory-svc POST /v1/charge 200 in 43ms req_id=fec21bbe-6624-5bfa-4fcc-a39ab683d2e6
+2026-12-03 10:00:44 INFO  inventory-svc POST /v1/charge 200 in 75ms req_id=1064005c-3985-c3cf-3f76-be1d1efa2197
+2026-12-03 10:00:46 INFO  payments-api POST /v1/charge 200 in 93ms req_id=b535106e-122c-9a56-01d7-425638602ab6
+2026-12-03 10:00:46 INFO  payments-api POST /v1/charge 200 in 60ms req_id=474a493b-3ced-df2d-839f-bc501223b513
+2026-12-03 10:00:47 INFO  payments-api POST /v1/charge 200 in 91ms req_id=c8dcd19f-3e35-1128-7900-f7f993829b43
+2026-12-03 10:00:48 INFO  payments-api POST /v1/charge 200 in 30ms req_id=6c6fa611-5ab3-3edf-6e59-5ed3a8b317fa
+2026-12-03 10:00:51 INFO  payments-api POST /v1/charge 200 in 30ms req_id=56dc8907-ba6c-34ab-6712-303a0f844fef
+2026-12-03 10:00:51 INFO  payments-api POST /v1/charge 200 in 42ms req_id=6c006f61-23e2-fcb4-72d8-567d894a05e4
+2026-12-03 10:00:52 INFO  payments-api POST /v1/charge 200 in 74ms req_id=8ce21ea3-db20-a56e-dc81-5fe7ceda8bbb
+2026-12-03 10:00:54 INFO  inventory-svc POST /v1/charge 200 in 19ms req_id=c0e9ab30-ed26-62e9-17e0-11b7f8102383
+2026-12-03 10:00:55 INFO  checkout-svc POST /v1/charge 200 in 79ms req_id=e7067ef4-66aa-9385-dd59-ba7136b82481
+2026-12-03 10:00:55 INFO  checkout-svc POST /v1/charge 200 in 51ms req_id=747b6dba-c8fe-3ccd-c8b8-d9c6ed3049cf
+2026-12-03 10:00:57 INFO  inventory-svc POST /v1/charge 200 in 89ms req_id=27a0c3d7-7c96-7f79-b7e9-9acaa97065e1
+2026-12-03 10:00:58 INFO  payments-api POST /v1/charge 200 in 92ms req_id=bf7b539b-0f9a-ea4b-8acd-4e10bc594585
+2026-12-03 10:00:58 INFO  checkout-svc POST /v1/charge 200 in 82ms req_id=284d82e5-87f7-e1fb-da4b-d9caeb5cf467
+2026-12-03 10:00:59 INFO  payments-api POST /v1/charge 200 in 26ms req_id=dca02eec-acda-bacc-1165-e21098543881
+2026-12-03 10:01:00 INFO  inventory-svc POST /v1/charge 200 in 49ms req_id=9e8fc965-0a2c-827e-9832-685694340a03
+2026-12-03 10:01:02 INFO  inventory-svc POST /v1/charge 200 in 84ms req_id=344a54b8-42c1-8a62-ef48-e8d550fd9d3f
+2026-12-03 10:01:02 INFO  checkout-svc POST /v1/charge 200 in 68ms req_id=4ccc9bc2-a53f-8a28-abf3-e3fc21813d25
+2026-12-03 10:01:06 INFO  payments-api POST /v1/charge 200 in 19ms req_id=902059e4-ff9a-b5c2-9f04-4aed75523327
+2026-12-03 10:01:07 INFO  payments-api POST /v1/charge 200 in 82ms req_id=5958a499-eeea-163e-21e8-ac6843e42caf
+2026-12-03 10:01:10 INFO  checkout-svc POST /v1/charge 200 in 54ms req_id=8b10550c-d570-4f32-702c-dd20286218b8
+2026-12-03 10:01:12 INFO  inventory-svc POST /v1/charge 200 in 85ms req_id=8dfa6a56-d12d-bc9a-aaf9-15310200b1f0
+2026-12-03 10:01:14 INFO  payments-api POST /v1/charge 200 in 51ms req_id=be0f051b-1b66-b5a9-e3c4-36571d8cbbac
+2026-12-03 10:01:14 INFO  inventory-svc POST /v1/charge 200 in 44ms req_id=afffcfd2-341e-f40b-57c7-00aab7b56ea7
+2026-12-03 10:01:15 INFO  checkout-svc POST /v1/charge 200 in 50ms req_id=0d01280f-d89a-40c0-e87d-1c78e7c421c7
+2026-12-03 10:01:16 INFO  checkout-svc POST /v1/charge 200 in 23ms req_id=217d65a0-c568-11cd-5563-f61600e85ece
+2026-12-03 10:01:16 INFO  inventory-svc POST /v1/charge 200 in 74ms req_id=8f9797b0-6d7c-e3c9-b4a6-9f3c8d3aed99
+2026-12-03 10:01:16 INFO  payments-api pool stats active=9/50 idle=14
+2026-12-03 10:01:17 INFO  checkout-svc POST /v1/charge 200 in 92ms req_id=20a04502-6e06-8097-25e9-79778d7248e2
+2026-12-03 10:01:18 INFO  payments-api POST /v1/charge 200 in 63ms req_id=aabc25fa-3fe1-2e47-ae9b-ec3635c7936c
+2026-12-03 10:01:20 INFO  checkout-svc POST /v1/charge 200 in 37ms req_id=dd56cc94-3c9a-d14c-ee0c-aeb5ecfedb99
+2026-12-03 10:01:23 INFO  payments-api POST /v1/charge 200 in 70ms req_id=ecab3301-bc8f-7d29-2dea-94930658663a
+2026-12-03 10:01:27 INFO  inventory-svc POST /v1/charge 200 in 49ms req_id=b386f7a4-c991-603f-28c1-3091444d610b
+2026-12-03 10:01:31 INFO  checkout-svc POST /v1/charge 200 in 46ms req_id=75d66ed4-eb1f-a9f2-d10b-d1d033173470
+2026-12-03 10:01:33 INFO  payments-api POST /v1/charge 200 in 46ms req_id=6601ddd0-3170-f437-a8f7-ef5a060edf5b
+2026-12-03 10:01:37 INFO  checkout-svc POST /v1/charge 200 in 62ms req_id=adf4e62d-6651-529e-8268-690ba43825b5
+2026-12-03 10:01:38 INFO  payments-api POST /v1/charge 200 in 32ms req_id=2db69edb-42de-ffcc-f86c-2ca2e08596db
+2026-12-03 10:01:44 INFO  payments-api POST /v1/charge 200 in 31ms req_id=ba81edd9-587e-f344-6f3f-920c98b8e4cc
+2026-12-03 10:01:45 INFO  inventory-svc POST /v1/charge 200 in 32ms req_id=30a900ad-939b-462d-e645-f129629c2ae3
+2026-12-03 10:01:47 INFO  payments-api POST /v1/charge 200 in 84ms req_id=afd5dea5-89d7-fd6c-ce77-7f00ecf27e76
+2026-12-03 10:01:49 INFO  inventory-svc POST /v1/charge 200 in 43ms req_id=f2e9702d-11e9-cdaa-6e69-81a35d3d9e56
+2026-12-03 10:01:50 INFO  checkout-svc POST /v1/charge 200 in 33ms req_id=81d2c7de-4ce1-eb90-e669-7833b841d0a0
+2026-12-03 10:01:51 INFO  checkout-svc POST /v1/charge 200 in 55ms req_id=6ba25efe-311c-6eb6-2095-eef68dedf9fb
+2026-12-03 10:01:52 INFO  inventory-svc POST /v1/charge 200 in 40ms req_id=67f48ad5-4d0b-0d1a-91b0-e1d99d9262af
+2026-12-03 10:01:52 INFO  checkout-svc POST /v1/charge 200 in 44ms req_id=9b4e2c24-9479-e1e6-c927-7d9b6e0d2648
+2026-12-03 10:01:53 INFO  checkout-svc POST /v1/charge 200 in 45ms req_id=e6b3c944-cb32-3e35-7922-bac282dc4c8e
+2026-12-03 10:01:55 INFO  inventory-svc POST /v1/charge 200 in 28ms req_id=a2086977-a9f2-5336-83f4-a9a948a639d0
+2026-12-03 10:01:56 INFO  payments-api POST /v1/charge 200 in 57ms req_id=25b8fd4b-32fa-2de8-ce7a-e7f639820cff
+2026-12-03 10:01:56 INFO  payments-api pool stats active=11/50 idle=25
+2026-12-03 10:01:57 INFO  payments-api POST /v1/charge 200 in 76ms req_id=935f2b0a-a138-4ddc-e2d9-de5d6a18ce4c
+2026-12-03 10:01:59 INFO  checkout-svc POST /v1/charge 200 in 69ms req_id=b00805cc-a7f3-6ae9-25c7-3c443e75c3b4
+2026-12-03 10:01:59 INFO  payments-api pool stats active=20/50 idle=13
+2026-12-03 10:02:02 INFO  payments-api POST /v1/charge 200 in 40ms req_id=8498e113-b227-462c-f53d-4330cdda24ba
+2026-12-03 10:02:03 INFO  payments-api POST /v1/charge 200 in 76ms req_id=aae65fc1-76f2-dbfe-cd29-a36f222282e1
+2026-12-03 10:02:04 INFO  checkout-svc POST /v1/charge 200 in 74ms req_id=e45b712e-b822-5688-d0a4-44329cd6c852
+2026-12-03 10:02:07 INFO  inventory-svc POST /v1/charge 200 in 75ms req_id=dc8aee30-be60-33f7-28be-9288e5af6e39
+2026-12-03 10:02:08 INFO  payments-api POST /v1/charge 200 in 53ms req_id=7c0e8cd8-8573-e793-c715-b2b9c40c5d91
+2026-12-03 10:02:08 INFO  payments-api POST /v1/charge 200 in 54ms req_id=51d87c64-55fa-1ab8-458f-1f193c07c574
+2026-12-03 10:02:09 INFO  payments-api POST /v1/charge 200 in 47ms req_id=b4d7e28e-271e-3ee2-b1a6-b1f1620e99d3
+2026-12-03 10:02:09 INFO  checkout-svc POST /v1/charge 200 in 87ms req_id=34f3193c-0ff0-a55c-6a70-2e2f7746d0ba
+2026-12-03 10:02:10 INFO  inventory-svc POST /v1/charge 200 in 20ms req_id=9360715f-c3fe-0183-e172-b725db52ca58
+2026-12-03 10:02:11 INFO  checkout-svc POST /v1/charge 200 in 56ms req_id=e4429ebb-da7b-9095-63d6-2a39c0e3befd
+2026-12-03 10:02:12 INFO  inventory-svc POST /v1/charge 200 in 87ms req_id=3875394c-e5d6-f6e6-9a6e-c2f5ccc42903
+2026-12-03 10:02:12 INFO  checkout-svc POST /v1/charge 200 in 21ms req_id=addc3e13-ab3b-4d37-560c-95ee638c254c
+2026-12-03 10:02:14 INFO  checkout-svc POST /v1/charge 200 in 34ms req_id=06e745f9-88bc-539c-9f4c-3b79fb10987f
+2026-12-03 10:02:16 INFO  inventory-svc POST /v1/charge 200 in 21ms req_id=22bd3388-6db9-9102-a48b-3dbe157d94a1
+2026-12-03 10:02:16 INFO  checkout-svc POST /v1/charge 200 in 66ms req_id=53ac2ab9-7467-2cd9-362f-5e5c53cd6268
+2026-12-03 10:02:19 INFO  checkout-svc POST /v1/charge 200 in 71ms req_id=78660765-14f7-ce8d-d5bc-b8d04094dded
+2026-12-03 10:02:19 INFO  payments-api pool stats active=16/50 idle=11
+2026-12-03 10:02:34 INFO  checkout-svc POST /v1/charge 200 in 46ms req_id=f510ab53-c7fe-e39f-1190-f938a66fd7f7
+2026-12-03 10:02:37 INFO  payments-api POST /v1/charge 200 in 43ms req_id=2702878b-9f0f-da8d-0537-9ff6d6d7b3b8
+2026-12-03 10:02:38 INFO  payments-api POST /v1/charge 200 in 90ms req_id=b31022f0-770c-7798-37cc-863bf2a03459
+2026-12-03 10:02:38 INFO  inventory-svc POST /v1/charge 200 in 95ms req_id=1d5206ab-b7e6-427c-bf78-0e3ff6b751f7
+2026-12-03 10:02:39 INFO  checkout-svc POST /v1/charge 200 in 31ms req_id=4fdc6e1b-edcb-8cb6-0692-dc639424aed5
+2026-12-03 10:02:43 INFO  checkout-svc POST /v1/charge 200 in 68ms req_id=13748146-32c5-bd89-b70b-3420f1043785
+2026-12-03 10:02:45 INFO  payments-api POST /v1/charge 200 in 31ms req_id=d9acd158-4d34-85c5-c5c1-4eb4b27b3d90
+2026-12-03 10:02:48 INFO  inventory-svc POST /v1/charge 200 in 23ms req_id=a9597663-6daa-2e68-8861-fe1858e25888
+2026-12-03 10:02:49 INFO  checkout-svc POST /v1/charge 200 in 19ms req_id=7d7ddbed-d284-476c-6b88-f83dd97dc9cd
+2026-12-03 10:02:54 INFO  inventory-svc POST /v1/charge 200 in 76ms req_id=2d174fc9-6f7c-15ea-272a-6d8eb5122df8
+2026-12-03 10:03:00 INFO  checkout-svc POST /v1/charge 200 in 86ms req_id=6f81cf4f-7701-f7bb-7bc6-7e1fc64ee6e3
+2026-12-03 10:03:01 INFO  checkout-svc POST /v1/charge 200 in 49ms req_id=4767d76c-162f-8a24-ef43-613cd4aac9a3
+2026-12-03 10:03:02 INFO  checkout-svc POST /v1/charge 200 in 90ms req_id=561e16d1-6105-716b-ab0e-664e9c3eb2d5
+2026-12-03 10:03:02 INFO  payments-api pool stats active=21/50 idle=20
+2026-12-03 10:03:02 INFO  payments-api POST /v1/charge 200 in 63ms req_id=4797b2c9-5720-7246-4223-623bcc3ebdde
+2026-12-03 10:03:04 INFO  checkout-svc POST /v1/charge 200 in 89ms req_id=30e912f2-f2b4-3abf-8441-aefd0299436a
+2026-12-03 10:03:06 INFO  checkout-svc POST /v1/charge 200 in 89ms req_id=79e13cea-b0cb-c61f-3d85-de89c2171429
+2026-12-03 10:03:07 INFO  payments-api POST /v1/charge 200 in 29ms req_id=b118f68d-6786-d506-38ba-8abc4b5305e5
+2026-12-03 10:03:09 INFO  checkout-svc POST /v1/charge 200 in 78ms req_id=6cedd15d-5800-7c02-87ea-7ff58db06746
+2026-12-03 10:03:10 INFO  checkout-svc POST /v1/charge 200 in 76ms req_id=3b048a8b-405b-fdc9-4e7e-d827455ac762
+2026-12-03 10:03:11 INFO  payments-api POST /v1/charge 200 in 86ms req_id=2f65fafa-b0ae-8f08-c31e-dbbcf36cb62b
+2026-12-03 10:03:13 INFO  checkout-svc POST /v1/charge 200 in 93ms req_id=98c7472a-864e-9a13-c29c-fc0cfa02eaec
+2026-12-03 10:03:13 INFO  payments-api POST /v1/charge 200 in 55ms req_id=4d6168bd-2def-e193-5c62-b3a23a3c563e
+2026-12-03 10:03:13 INFO  payments-api pool stats active=16/50 idle=14
+2026-12-03 10:03:14 INFO  payments-api POST /v1/charge 200 in 88ms req_id=2053da42-f1af-db65-b289-f2244ac9778d
+2026-12-03 10:03:16 INFO  payments-api POST /v1/charge 200 in 19ms req_id=7a8d03aa-782a-65e0-48ca-765192f5df7b
+2026-12-03 10:03:17 INFO  payments-api POST /v1/charge 200 in 50ms req_id=1d34d08e-7a4c-75d4-dc99-e04cf0e98b3b
+2026-12-03 10:03:18 INFO  payments-api POST /v1/charge 200 in 91ms req_id=26d794d3-0db9-5301-afbb-411aa1235a8c
+2026-12-03 10:03:19 INFO  checkout-svc POST /v1/charge 200 in 28ms req_id=8edddfcd-1e52-d770-3f89-7142fe716b14
+2026-12-03 10:03:20 INFO  inventory-svc POST /v1/charge 200 in 46ms req_id=7354ea6f-6160-7459-85c7-504bc693da11
+2026-12-03 10:03:21 INFO  inventory-svc POST /v1/charge 200 in 72ms req_id=0f6b40d0-9efb-a58b-9191-b3634e2d6645
+2026-12-03 10:03:23 INFO  payments-api POST /v1/charge 200 in 45ms req_id=2834e4c0-14c8-b3b4-a911-d19243bfd931
+2026-12-03 10:03:24 INFO  payments-api POST /v1/charge 200 in 18ms req_id=980402a2-b07a-a066-7354-35ea68949b8d
+2026-12-03 10:03:25 INFO  checkout-svc POST /v1/charge 200 in 54ms req_id=1238d630-743b-65a2-dc0f-2fcfb3f6fe0d
+2026-12-03 10:03:29 INFO  inventory-svc POST /v1/charge 200 in 93ms req_id=32a447b2-ef04-e57d-cdcc-c33aa9434aa0
+2026-12-03 10:03:30 INFO  inventory-svc POST /v1/charge 200 in 37ms req_id=246998e8-d39e-198b-4400-7d5ae88da719
+2026-12-03 10:03:31 INFO  checkout-svc POST /v1/charge 200 in 94ms req_id=ebd34616-91b7-8d8e-d301-6989bfbbb17f
+2026-12-03 10:03:31 INFO  inventory-svc POST /v1/charge 200 in 56ms req_id=45b1ed25-f153-3ae8-670a-cc5cb321bf21
+2026-12-03 10:03:32 INFO  payments-api POST /v1/charge 200 in 94ms req_id=bc0a6a5d-6e99-6e3e-e3b1-37fc0a3450fc
+2026-12-03 10:03:33 INFO  payments-api POST /v1/charge 200 in 47ms req_id=dc4ad56b-d601-6237-ac9e-d156f63fce41
+2026-12-03 10:03:38 INFO  inventory-svc POST /v1/charge 200 in 52ms req_id=c19ad58c-c35b-1c8c-0a4c-9f7f9384ec2b
+2026-12-03 10:03:39 INFO  checkout-svc POST /v1/charge 200 in 53ms req_id=6f962882-95d8-2980-ff37-d19c2e76128b
+2026-12-03 10:03:40 INFO  payments-api POST /v1/charge 200 in 78ms req_id=5230dfbd-5553-b2fe-6889-803e5913f9d3
+2026-12-03 10:03:43 INFO  checkout-svc POST /v1/charge 200 in 70ms req_id=a99f1318-49c8-a43f-7ed7-0ed7b194990b
+2026-12-03 10:03:46 INFO  inventory-svc POST /v1/charge 200 in 22ms req_id=409d3602-5084-3242-168b-1625746f7891
+2026-12-03 10:03:51 INFO  checkout-svc POST /v1/charge 200 in 83ms req_id=a85c6e4a-004b-6fab-fcf5-6188d32e6dcd
+2026-12-03 10:03:52 INFO  payments-api POST /v1/charge 200 in 42ms req_id=c1a6423b-9f64-eeed-5c9d-927d84b871bb
+2026-12-03 10:03:53 INFO  payments-api POST /v1/charge 200 in 44ms req_id=ed7bf656-218a-1536-8c99-a894445dcc38
+2026-12-03 10:03:57 INFO  checkout-svc POST /v1/charge 200 in 33ms req_id=9bdf0377-a149-23c2-f920-264c0763fcd0
+2026-12-03 10:03:59 INFO  checkout-svc POST /v1/charge 200 in 88ms req_id=17dc8eff-6872-13f9-8d60-593603802b70
+2026-12-03 10:04:02 INFO  payments-api POST /v1/charge 200 in 77ms req_id=d50755d9-a5d0-4d53-1e12-42e3f27292b6
+2026-12-03 10:04:06 INFO  checkout-svc POST /v1/charge 200 in 83ms req_id=d5b077e0-6a5d-932b-45ff-2c83b495db4e
+2026-12-03 10:04:07 INFO  checkout-svc POST /v1/charge 200 in 88ms req_id=ebff8d15-30cb-d755-6232-b17a25074181
+2026-12-03 10:04:09 INFO  payments-api POST /v1/charge 200 in 26ms req_id=dabac50d-ca3d-d859-c5ce-099c46b82659
+2026-12-03 10:04:13 INFO  inventory-svc POST /v1/charge 200 in 52ms req_id=b9de7a3a-4868-22b9-00a8-1de9d20f87d0
+2026-12-03 10:04:15 INFO  inventory-svc POST /v1/charge 200 in 80ms req_id=89e06ab3-7250-ee18-260a-5962dd81b7f5
+2026-12-03 10:04:16 INFO  inventory-svc POST /v1/charge 200 in 66ms req_id=de9e3757-5260-001e-eecf-67d2749176f4
+2026-12-03 10:04:17 INFO  inventory-svc POST /v1/charge 200 in 67ms req_id=69288e92-c68a-152f-db23-aa8c3bcabf85
+2026-12-03 10:04:20 INFO  inventory-svc POST /v1/charge 200 in 66ms req_id=cada4f80-a9e7-82d4-fd08-b32c62d60e93
+2026-12-03 10:04:26 INFO  checkout-svc POST /v1/charge 200 in 22ms req_id=9716108e-f721-69bb-8096-27182051acef
+2026-12-03 10:04:26 INFO  checkout-svc POST /v1/charge 200 in 30ms req_id=03edd1f8-74f9-3d17-e912-b4bf86a4bae4
+2026-12-03 10:04:27 INFO  inventory-svc POST /v1/charge 200 in 37ms req_id=f81dbaa1-c812-0a8e-7830-89301327f1bc
+2026-12-03 10:04:29 INFO  checkout-svc POST /v1/charge 200 in 28ms req_id=aca2b148-da33-0aa1-541c-dfcdda0d4a5f
+2026-12-03 10:04:30 INFO  checkout-svc POST /v1/charge 200 in 80ms req_id=9e11d2cd-0930-aef6-8a80-068ddf547e50
+2026-12-03 10:04:31 INFO  checkout-svc POST /v1/charge 200 in 47ms req_id=fa745761-6f18-c108-1723-199dbf2c14a0
+2026-12-03 10:04:33 INFO  payments-api POST /v1/charge 200 in 74ms req_id=e746ccb9-4ca9-cf07-b1aa-0f6a2a96e1e2
+2026-12-03 10:04:33 INFO  payments-api pool stats active=13/50 idle=11
+2026-12-03 10:04:33 INFO  checkout-svc POST /v1/charge 200 in 73ms req_id=697c3923-87fa-841a-3e83-b91f25440fe0
+2026-12-03 10:04:36 INFO  payments-api POST /v1/charge 200 in 40ms req_id=61ee6c5b-deef-580f-9c07-a75114374509
+2026-12-03 10:04:36 INFO  inventory-svc POST /v1/charge 200 in 36ms req_id=4104a8b5-a34d-b7c5-760d-ebbb3b70b3a1
+2026-12-03 10:04:38 INFO  checkout-svc POST /v1/charge 200 in 54ms req_id=12e89d10-2871-1733-8bed-db12ad77e82f
+2026-12-03 10:04:39 INFO  inventory-svc POST /v1/charge 200 in 56ms req_id=b0b862ef-6c9f-82b9-f647-8986a3917c99
+2026-12-03 10:04:42 INFO  payments-api POST /v1/charge 200 in 67ms req_id=3cb98350-1b4d-a0fe-7bb3-8605da743152
+2026-12-03 10:04:43 INFO  checkout-svc POST /v1/charge 200 in 55ms req_id=a881bfd3-d47d-577b-fa5a-91ca059dd55d
+2026-12-03 10:04:43 INFO  inventory-svc POST /v1/charge 200 in 24ms req_id=7f2984f5-bec3-9a37-9b3d-74bde91e314e
+2026-12-03 10:04:47 INFO  payments-api POST /v1/charge 200 in 95ms req_id=a2f963a3-3810-ae66-5a31-b4cccd4b69a9
+2026-12-03 10:04:47 INFO  inventory-svc POST /v1/charge 200 in 35ms req_id=a0a11839-e745-7704-18df-bc3ca0d4de3d
+2026-12-03 10:04:48 INFO  checkout-svc POST /v1/charge 200 in 22ms req_id=21a4344f-bb7b-ee03-5d67-8bb1945ef2e4
+2026-12-03 10:04:48 INFO  inventory-svc POST /v1/charge 200 in 71ms req_id=c958e75e-21d5-3971-3367-49b52cf6bf75
+2026-12-03 10:04:54 INFO  inventory-svc POST /v1/charge 200 in 82ms req_id=2a1f955a-d499-da99-45c4-5a3ee9da484a
+2026-12-03 10:04:57 INFO  checkout-svc POST /v1/charge 200 in 55ms req_id=cde22f1c-56b6-0afc-ded2-55d0bf1e8366
+2026-12-03 10:05:02 INFO  payments-api POST /v1/charge 200 in 46ms req_id=aca5e2fd-b966-442a-ad23-8d36dc322c97
+2026-12-03 10:05:08 INFO  inventory-svc POST /v1/charge 200 in 64ms req_id=03902c5d-6502-d6a2-ca6a-2224171e16cc
+2026-12-03 10:05:08 INFO  checkout-svc POST /v1/charge 200 in 51ms req_id=a377f6f1-d289-f0ab-618a-e30595a5bafa
+2026-12-03 10:05:09 INFO  payments-api POST /v1/charge 200 in 78ms req_id=f1738856-e25d-36eb-9e9a-9f83066803ee
+2026-12-03 10:05:13 INFO  payments-api POST /v1/charge 200 in 26ms req_id=e8cda0cc-76da-3ca0-d2e8-2f38a2a9d4d8
+2026-12-03 10:05:14 INFO  payments-api POST /v1/charge 200 in 35ms req_id=4dead645-0986-bbeb-f23e-323d0b9bd934
+2026-12-03 10:05:15 INFO  payments-api POST /v1/charge 200 in 86ms req_id=5efa9c5b-7421-ff46-637e-4b0122bae10e
+2026-12-03 10:05:17 INFO  inventory-svc POST /v1/charge 200 in 71ms req_id=278ed00d-ba02-66ef-be05-5787965befdf
+2026-12-03 10:05:19 INFO  checkout-svc POST /v1/charge 200 in 70ms req_id=08601833-479d-0cda-f396-ea37f065c817
+2026-12-03 10:05:19 INFO  checkout-svc POST /v1/charge 200 in 48ms req_id=fb1e143b-196f-4dfa-5cd8-fe1adafec8a9
+2026-12-03 10:05:20 INFO  inventory-svc POST /v1/charge 200 in 63ms req_id=30974b2b-46a0-2a9b-65ec-7acd0f8035f5
+2026-12-03 10:05:25 INFO  checkout-svc POST /v1/charge 200 in 29ms req_id=a3b5cece-a446-be72-364c-911aa9ab364a
+2026-12-03 10:05:26 INFO  checkout-svc POST /v1/charge 200 in 49ms req_id=90882eaf-c977-6598-203c-8c25fd235def
+2026-12-03 10:05:28 INFO  inventory-svc POST /v1/charge 200 in 44ms req_id=dea45c19-d024-3d72-3748-967f961d33ba
+2026-12-03 10:05:31 INFO  inventory-svc POST /v1/charge 200 in 18ms req_id=250a4578-fbe9-4499-dbc0-80fd46fb7bf3
+2026-12-03 10:05:32 INFO  payments-api POST /v1/charge 200 in 32ms req_id=21bddb41-0699-8731-ddcf-8766a93b12cd
+2026-12-03 10:05:32 INFO  payments-api pool stats active=20/50 idle=17
+2026-12-03 10:05:34 INFO  payments-api POST /v1/charge 200 in 40ms req_id=bde13c1b-2073-3f6d-0d6a-05b343ef2016
+2026-12-03 10:05:34 INFO  payments-api POST /v1/charge 200 in 78ms req_id=83639007-5cae-9610-c72c-1fe372c22a16
+2026-12-03 10:05:35 INFO  payments-api POST /v1/charge 200 in 23ms req_id=ddf275eb-e8a3-f341-c881-9065ba2c98ce
+2026-12-03 10:05:36 INFO  inventory-svc POST /v1/charge 200 in 21ms req_id=d8e88ebb-7a9e-8eef-ffa3-61be0f9240e1
+2026-12-03 10:05:37 INFO  checkout-svc POST /v1/charge 200 in 74ms req_id=5275eb94-14ae-af5c-e636-58c912d0498d
+2026-12-03 10:05:38 INFO  checkout-svc POST /v1/charge 200 in 92ms req_id=6182f347-533f-5a72-b64f-a54a8c611654
+2026-12-03 10:05:39 INFO  checkout-svc POST /v1/charge 200 in 82ms req_id=cb08587d-1963-c26d-6e21-8b099afd4015
+2026-12-03 10:05:42 INFO  inventory-svc POST /v1/charge 200 in 88ms req_id=6e191042-370b-c063-dd90-e79eb888f6ed
+2026-12-03 10:05:43 INFO  checkout-svc POST /v1/charge 200 in 76ms req_id=18578baf-bac7-e2b9-6a7e-4c3666132e69
+2026-12-03 10:05:43 INFO  checkout-svc POST /v1/charge 200 in 65ms req_id=ec48bf55-afd3-80c4-2713-582cf41ea3ac
+2026-12-03 10:05:44 INFO  payments-api POST /v1/charge 200 in 29ms req_id=bd21bc11-be9d-61ee-18b8-72456e8f75a1
+2026-12-03 10:05:44 INFO  payments-api POST /v1/charge 200 in 93ms req_id=5463adc7-8fca-7b6a-8fc4-2092f4e559e5
+2026-12-03 10:05:45 INFO  inventory-svc POST /v1/charge 200 in 72ms req_id=0d2b91ef-b897-6ec5-ea74-bb18de3b496f
+2026-12-03 10:05:47 INFO  checkout-svc POST /v1/charge 200 in 31ms req_id=279c658a-3676-0ce5-81e5-c9f693f277cc
+2026-12-03 10:05:47 INFO  payments-api POST /v1/charge 200 in 62ms req_id=1d691fba-5e18-7b24-8e67-6a01d86a6460
+2026-12-03 10:05:48 INFO  checkout-svc POST /v1/charge 200 in 89ms req_id=9f294a8b-d184-6c39-c476-7556f97be2dd
+2026-12-03 10:05:50 INFO  payments-api POST /v1/charge 200 in 95ms req_id=b18753e6-d457-8ad9-a867-a096edd877c8
+2026-12-03 10:05:51 INFO  inventory-svc POST /v1/charge 200 in 57ms req_id=01902620-59dc-abd0-56fe-bfb9ebe9e207
+2026-12-03 10:05:51 INFO  inventory-svc POST /v1/charge 200 in 69ms req_id=a2178f84-bdb0-25ff-2451-e5a411d059b2
+2026-12-03 10:05:52 INFO  inventory-svc POST /v1/charge 200 in 45ms req_id=5744f596-7422-2167-6b7a-2460604e46cb
+2026-12-03 10:05:52 INFO  checkout-svc POST /v1/charge 200 in 90ms req_id=0d77c5a0-e222-b6a6-15bf-be9798a21f1c
+2026-12-03 10:05:54 INFO  payments-api POST /v1/charge 200 in 28ms req_id=6c8c3b6a-a974-d079-716f-da0a45a88829
+2026-12-03 10:05:55 INFO  checkout-svc POST /v1/charge 200 in 45ms req_id=585d3f86-1d23-24e6-8329-20b7c143f426
+2026-12-03 10:05:56 INFO  inventory-svc POST /v1/charge 200 in 93ms req_id=4ef492c1-aac9-3316-86e5-27537c93f6cc
+2026-12-03 10:05:57 INFO  inventory-svc POST /v1/charge 200 in 25ms req_id=f200c261-4d29-d1ab-3455-12f701f7c7ec
+2026-12-03 10:05:57 INFO  checkout-svc POST /v1/charge 200 in 55ms req_id=7f54a511-01fa-964e-1eb7-4b5653ffd3a2
+2026-12-03 10:05:58 INFO  checkout-svc POST /v1/charge 200 in 86ms req_id=8f0881ee-8011-316b-3ae8-8926b423ccde
+2026-12-03 10:06:00 INFO  payments-api POST /v1/charge 200 in 68ms req_id=6fac1673-0ad4-5230-bdf6-6ba5dc9c96de
+2026-12-03 10:06:00 INFO  payments-api pool stats active=22/50 idle=12
+2026-12-03 10:06:04 INFO  inventory-svc POST /v1/charge 200 in 72ms req_id=a3e05309-b5a1-b949-6788-420992ca525a
+2026-12-03 10:06:04 INFO  payments-api POST /v1/charge 200 in 59ms req_id=9e3d750d-f296-d9f0-cd23-72c22bffe17b
+2026-12-03 10:06:06 INFO  checkout-svc POST /v1/charge 200 in 29ms req_id=3e49fd09-1b19-d8b8-d830-20816fcc57dd
+2026-12-03 10:06:07 INFO  payments-api POST /v1/charge 200 in 68ms req_id=56ea57b3-beed-10b6-4f6e-274bdedab027
+2026-12-03 10:06:09 INFO  payments-api POST /v1/charge 200 in 83ms req_id=828c37e7-87d5-b7be-1d30-d990a21b0307
+2026-12-03 10:06:12 INFO  checkout-svc POST /v1/charge 200 in 36ms req_id=4187222b-257d-5e52-1a51-65ca3c7c1d85
+2026-12-03 10:06:13 INFO  inventory-svc POST /v1/charge 200 in 27ms req_id=a0c14035-c5d9-5f51-f387-e1bd2d5972c6
+2026-12-03 10:06:15 INFO  inventory-svc POST /v1/charge 200 in 75ms req_id=9082889b-e1cd-e87f-ec95-5f87ae5ec365
+2026-12-03 10:06:22 INFO  checkout-svc POST /v1/charge 200 in 58ms req_id=780b3657-117b-355b-7094-4bdb26a524e3
+2026-12-03 10:06:23 INFO  checkout-svc POST /v1/charge 200 in 93ms req_id=12fe28bf-81e0-d489-5a18-e2a30e614bcd
+2026-12-03 10:06:24 INFO  payments-api POST /v1/charge 200 in 65ms req_id=a508dc95-13a4-a492-497d-e16dd4ea120a
+2026-12-03 10:06:27 INFO  inventory-svc POST /v1/charge 200 in 94ms req_id=949077c2-7674-456f-626d-719d81cf3252
+2026-12-03 10:06:29 INFO  payments-api POST /v1/charge 200 in 75ms req_id=a6ded1d8-9258-17b7-cf50-1889e8b77f7b
+2026-12-03 10:06:31 INFO  inventory-svc POST /v1/charge 200 in 37ms req_id=1a7f195b-7355-7b9d-0fd6-f47ef52d4af2
+2026-12-03 10:06:34 INFO  inventory-svc POST /v1/charge 200 in 28ms req_id=0a0537f0-2c2c-d22b-a568-95c6812a1f9b
+2026-12-03 10:06:35 INFO  checkout-svc POST /v1/charge 200 in 85ms req_id=5d286aa4-28a3-9779-9c1c-351785d2d0a6
+2026-12-03 10:06:35 INFO  checkout-svc POST /v1/charge 200 in 61ms req_id=ca0ac6ac-0d67-d38e-990f-0c5badcc3daf
+2026-12-03 10:06:36 INFO  checkout-svc POST /v1/charge 200 in 30ms req_id=48bddb3e-62f5-df2b-adaa-44ca8ed6ad5e
+2026-12-03 10:06:39 INFO  inventory-svc POST /v1/charge 200 in 37ms req_id=a9e27ba9-952e-6abb-14dd-5061555736f8
+2026-12-03 10:06:40 INFO  inventory-svc POST /v1/charge 200 in 68ms req_id=f020e992-b576-255e-9854-9f222102f9c9
+2026-12-03 10:06:41 INFO  inventory-svc POST /v1/charge 200 in 60ms req_id=b3ecb951-ab8c-bf97-20b7-1785d02ce0c1
+2026-12-03 10:06:43 INFO  inventory-svc POST /v1/charge 200 in 85ms req_id=6c645c15-aba3-01cb-a561-e1e917ec889c
+2026-12-03 10:06:43 INFO  checkout-svc POST /v1/charge 200 in 41ms req_id=f29a6339-577b-c55a-36d5-5494f37fd50d
+2026-12-03 10:06:44 INFO  payments-api POST /v1/charge 200 in 37ms req_id=c9c23e69-d82c-7565-4bb9-07ec13c11754
+2026-12-03 10:06:46 INFO  inventory-svc POST /v1/charge 200 in 85ms req_id=e05b46c5-5636-3094-a974-31db09a9d1c1
+2026-12-03 10:06:47 INFO  checkout-svc POST /v1/charge 200 in 37ms req_id=b15e54f6-d4d3-0795-2e4b-ebc429890880
+2026-12-03 10:06:49 INFO  payments-api POST /v1/charge 200 in 74ms req_id=ad261ec5-5d42-b9e9-692e-07b60b2f6d5c
+2026-12-03 10:06:55 INFO  inventory-svc POST /v1/charge 200 in 54ms req_id=72ecf16e-c8a7-23e9-bfa0-16c2c09cb506
+2026-12-03 10:06:56 INFO  checkout-svc POST /v1/charge 200 in 42ms req_id=92070158-f277-1f63-ada5-84175e2ad32d
+2026-12-03 10:06:57 INFO  checkout-svc POST /v1/charge 200 in 66ms req_id=f75d599f-6b2d-5b09-8707-9ad480be7e35
+2026-12-03 10:06:57 INFO  inventory-svc POST /v1/charge 200 in 35ms req_id=a4244f23-0d5b-a7cd-4000-35f0df7d0dd7
+2026-12-03 10:06:58 INFO  payments-api POST /v1/charge 200 in 84ms req_id=1578d709-48f9-e3d0-1fea-e1e0d9e604b3
+2026-12-03 10:06:58 INFO  inventory-svc POST /v1/charge 200 in 36ms req_id=f24823ab-177a-8a5f-6ffe-33b3d4bf7a4b
+2026-12-03 10:07:01 INFO  checkout-svc POST /v1/charge 200 in 21ms req_id=808389c8-657e-01c9-0da2-3e5c6a36af18
+2026-12-03 10:07:02 INFO  payments-api POST /v1/charge 200 in 65ms req_id=ee4a9b5d-5195-54e3-0737-4c86397b5f51
+2026-12-03 10:07:04 INFO  checkout-svc POST /v1/charge 200 in 36ms req_id=eada79a3-4970-ed9a-09ce-3cfb2339ba19
+2026-12-03 10:07:06 INFO  payments-api POST /v1/charge 200 in 78ms req_id=e7e646c7-0158-2463-9d87-76a072d78bdd
+2026-12-03 10:07:06 INFO  payments-api POST /v1/charge 200 in 88ms req_id=871c0884-9bdf-90f2-ba2c-0f19f0b2a5d1
+2026-12-03 10:07:09 INFO  payments-api POST /v1/charge 200 in 56ms req_id=6b79afcc-3d0a-5f0c-0c39-4ec71f317405
+2026-12-03 10:07:10 INFO  payments-api POST /v1/charge 200 in 32ms req_id=98c3e3ca-7ff4-cec6-e7b7-b4c6d6312a80
+2026-12-03 10:07:12 INFO  inventory-svc POST /v1/charge 200 in 48ms req_id=6de299a1-4a90-cd0c-24c1-73b9b7f28572
+2026-12-03 10:07:12 INFO  payments-api pool stats active=13/50 idle=17
+2026-12-03 10:07:13 INFO  payments-api POST /v1/charge 200 in 28ms req_id=11536e99-5c50-8720-f982-f4e08603156a
+2026-12-03 10:07:14 INFO  inventory-svc POST /v1/charge 200 in 88ms req_id=785ac5d0-df92-a621-63f4-c69d0534a101
+2026-12-03 10:07:15 INFO  checkout-svc POST /v1/charge 200 in 50ms req_id=c9dc72b8-5b6a-8102-0428-7378bf5023f4
+2026-12-03 10:07:16 INFO  inventory-svc POST /v1/charge 200 in 31ms req_id=c1b5b5ca-bc35-36df-94f7-9dbac5811d2d
+2026-12-03 10:07:16 INFO  inventory-svc POST /v1/charge 200 in 61ms req_id=d49405f0-2cd2-a404-a48e-40f1d0421dfa
+2026-12-03 10:07:17 INFO  inventory-svc POST /v1/charge 200 in 79ms req_id=2285b2ef-cfbe-4fe9-2ea9-c542a1b970d0
+2026-12-03 10:07:20 INFO  checkout-svc POST /v1/charge 200 in 22ms req_id=ca862225-0b36-e356-339b-77a84b1f0d7b
+2026-12-03 10:07:20 INFO  checkout-svc POST /v1/charge 200 in 83ms req_id=8b040f49-d0be-73ee-fd37-253965f202f9
+2026-12-03 10:07:21 INFO  inventory-svc POST /v1/charge 200 in 42ms req_id=c7e53bbb-dcb5-1c53-5b62-a8df493e904d
+2026-12-03 10:07:22 INFO  checkout-svc POST /v1/charge 200 in 33ms req_id=e3b56360-6fdc-0bad-5e36-8127cca1b45c
+2026-12-03 10:07:23 INFO  checkout-svc POST /v1/charge 200 in 61ms req_id=b12b6680-7f07-2cb9-2fd3-40c0f945f2fd
+2026-12-03 10:07:27 INFO  inventory-svc POST /v1/charge 200 in 52ms req_id=6cac028c-ba22-0065-1526-0718cd180a82
+2026-12-03 10:07:29 INFO  payments-api POST /v1/charge 200 in 87ms req_id=147f6570-1a43-db54-523a-e9934b3446bc
+2026-12-03 10:07:29 INFO  checkout-svc POST /v1/charge 200 in 95ms req_id=b0946d2a-2aa9-3b43-6d15-f16fb7b8c1a5
+2026-12-03 10:07:30 INFO  inventory-svc POST /v1/charge 200 in 63ms req_id=46494296-6f58-42c3-ff86-cc319d66e815
+2026-12-03 10:07:33 INFO  payments-api POST /v1/charge 200 in 27ms req_id=5d01f55f-67fd-64c4-a334-058aabd2b512
+2026-12-03 10:07:35 INFO  payments-api POST /v1/charge 200 in 21ms req_id=ad973b67-9b89-e5cb-d942-644c248d31ec
+2026-12-03 10:07:36 INFO  payments-api POST /v1/charge 200 in 48ms req_id=5cb5e69c-5dc7-b3e6-a529-64ffc74cc890
+2026-12-03 10:07:37 INFO  inventory-svc POST /v1/charge 200 in 37ms req_id=5ef787b8-f2e6-195f-732e-2016add702c9
+2026-12-03 10:07:39 INFO  inventory-svc POST /v1/charge 200 in 35ms req_id=507b9072-65e5-8f34-5df0-6e8c878aaed9
+2026-12-03 10:07:40 INFO  payments-api POST /v1/charge 200 in 21ms req_id=848af440-7fc1-5858-2fa0-d842bc55300b
+2026-12-03 10:07:41 INFO  checkout-svc POST /v1/charge 200 in 51ms req_id=ff11c8ba-36ee-1640-723e-f466b43bd27f
+2026-12-03 10:07:43 INFO  checkout-svc POST /v1/charge 200 in 43ms req_id=12f5131a-da52-d2ee-22bf-18f51f652a87
+2026-12-03 10:07:47 INFO  checkout-svc POST /v1/charge 200 in 29ms req_id=d8741408-f7b2-17c7-ae92-ea71cf7dcb43
+2026-12-03 10:07:48 INFO  inventory-svc POST /v1/charge 200 in 26ms req_id=e42e5037-4a55-2ea0-8acb-be098ccc9cea
+2026-12-03 10:07:49 INFO  inventory-svc POST /v1/charge 200 in 40ms req_id=3967e60a-823d-d107-5c8a-c066cb2fafa3
+2026-12-03 10:07:49 INFO  payments-api POST /v1/charge 200 in 48ms req_id=5c63b6f3-06ba-8cd3-7e78-38c9ca55e38b
+2026-12-03 10:07:50 INFO  inventory-svc POST /v1/charge 200 in 34ms req_id=10d4de39-1612-37c9-e25d-f9a89ca8a5c4
+2026-12-03 10:08:03 INFO  inventory-svc POST /v1/charge 200 in 79ms req_id=68d0a2a8-c4e7-f7dd-6929-de738693fd9d
+2026-12-03 10:08:03 INFO  checkout-svc POST /v1/charge 200 in 27ms req_id=8471b4b0-ae1b-9f69-7740-d83173318749
+2026-12-03 10:08:06 INFO  inventory-svc POST /v1/charge 200 in 93ms req_id=21084dd9-f75d-1e3c-c48d-56502e9522d6
+2026-12-03 10:08:10 INFO  payments-api POST /v1/charge 200 in 33ms req_id=2a26f770-4ddb-1b36-272c-058884a2576c
+2026-12-03 10:08:15 INFO  payments-api POST /v1/charge 200 in 62ms req_id=e519dd7e-84d6-7c4f-f0df-1684f28e4122
+2026-12-03 10:08:15 INFO  payments-api POST /v1/charge 200 in 88ms req_id=4d85e9c7-a001-7720-200b-290346426c45
+2026-12-03 10:08:16 INFO  inventory-svc POST /v1/charge 200 in 39ms req_id=27794685-94a5-3fde-f10d-27c89780c215
+2026-12-03 10:08:17 INFO  inventory-svc POST /v1/charge 200 in 61ms req_id=0a8bb5b4-9049-4583-ec86-a890d7b00bdc
+2026-12-03 10:08:18 INFO  payments-api POST /v1/charge 200 in 91ms req_id=c4576cc3-35f7-89bc-a6b0-745843c07d43
+2026-12-03 10:08:19 INFO  payments-api POST /v1/charge 200 in 81ms req_id=4a27ebf2-8baa-f744-a08d-d21be3954cb1
+2026-12-03 10:08:20 INFO  payments-api POST /v1/charge 200 in 69ms req_id=b048faa1-12ae-5c22-741b-77f54c24a053
+2026-12-03 10:08:21 INFO  checkout-svc POST /v1/charge 200 in 77ms req_id=24c778a5-9b4e-164b-5716-dc2e343ada2a
+2026-12-03 10:08:23 INFO  inventory-svc POST /v1/charge 200 in 62ms req_id=c2baf0e0-2179-e3f0-6612-4ab4f9b21e6e
+2026-12-03 10:08:24 INFO  checkout-svc POST /v1/charge 200 in 48ms req_id=7318b96d-4479-0612-1f5d-988f776abf09
+2026-12-03 10:08:25 INFO  checkout-svc POST /v1/charge 200 in 67ms req_id=3f8ea40a-6b0a-e0e3-9d89-6047dd39d793
+2026-12-03 10:08:28 INFO  checkout-svc POST /v1/charge 200 in 91ms req_id=c35bec2c-3098-f7b2-500e-15c0b89bdf7f
+2026-12-03 10:08:37 INFO  checkout-svc POST /v1/charge 200 in 81ms req_id=05eee1d4-7f53-a88e-4efc-8248e10b1a47
+2026-12-03 10:08:38 INFO  checkout-svc POST /v1/charge 200 in 48ms req_id=0c74dc0f-5a57-5539-9556-0a2d3713b466
+2026-12-03 10:08:39 INFO  inventory-svc POST /v1/charge 200 in 78ms req_id=d8e049de-0217-ea0e-8964-90ab4926ce5f
+2026-12-03 10:08:40 INFO  checkout-svc POST /v1/charge 200 in 64ms req_id=0b95017c-5dae-1201-673b-a8bdc38c1dec
+2026-12-03 10:08:41 INFO  payments-api POST /v1/charge 200 in 64ms req_id=62e7c1a6-12d2-fa06-49e1-cd138da00495
+2026-12-03 10:08:43 INFO  checkout-svc POST /v1/charge 200 in 33ms req_id=64d6dfbf-18c0-1e2b-f99f-070420f0156a
+2026-12-03 10:08:50 INFO  inventory-svc POST /v1/charge 200 in 64ms req_id=9a3b0319-32f5-7510-24ee-b4a6c14565c7
+2026-12-03 10:08:51 INFO  payments-api POST /v1/charge 200 in 22ms req_id=cdd0b4d4-5542-27de-b6ad-f48b2314d0c8
+2026-12-03 10:08:52 INFO  inventory-svc POST /v1/charge 200 in 83ms req_id=9cf20859-ee6e-2e72-53f5-91dc23c8afdb
+2026-12-03 10:08:53 INFO  inventory-svc POST /v1/charge 200 in 56ms req_id=d40ac5e9-81df-6517-561c-921097fe56c5
+2026-12-03 10:08:54 INFO  inventory-svc POST /v1/charge 200 in 56ms req_id=5e4cb287-0442-51db-d0d4-ea6779928faa
+2026-12-03 10:08:55 INFO  checkout-svc POST /v1/charge 200 in 92ms req_id=b9aed8e4-e615-99c8-cbf8-1f864ec3f970
+2026-12-03 10:08:56 INFO  inventory-svc POST /v1/charge 200 in 78ms req_id=c86c6544-a7d4-cf50-f791-f1e543f9cd6b
+2026-12-03 10:08:58 INFO  payments-api POST /v1/charge 200 in 24ms req_id=86341718-2ba6-adb3-7afe-b1149561c813
+2026-12-03 10:08:59 INFO  checkout-svc POST /v1/charge 200 in 36ms req_id=08150147-3e00-980e-ae44-1e21d25864f2
+2026-12-03 10:09:01 INFO  payments-api POST /v1/charge 200 in 20ms req_id=26c432f6-6b35-2f85-504e-268770e7e756
+2026-12-03 10:09:02 INFO  inventory-svc POST /v1/charge 200 in 78ms req_id=ba370623-bc5f-d4dd-d92f-3c1edf70fb2a
+2026-12-03 10:09:02 INFO  payments-api POST /v1/charge 200 in 89ms req_id=7a768555-a987-b218-ff84-faef5336723b
+2026-12-03 10:09:03 INFO  payments-api POST /v1/charge 200 in 76ms req_id=8bd88fcd-57a2-be4e-887b-03e5e980f808
+2026-12-03 10:09:05 INFO  inventory-svc POST /v1/charge 200 in 51ms req_id=f5141058-3138-3975-7bf3-3a349c2dfa97
+2026-12-03 10:09:06 INFO  payments-api POST /v1/charge 200 in 56ms req_id=35102852-b474-6349-49fc-2cd8c56bad4c
+2026-12-03 10:09:07 INFO  checkout-svc POST /v1/charge 200 in 62ms req_id=cb9faf6d-ef3a-6f27-ef06-fccb8f7c1d59
+2026-12-03 10:09:08 INFO  inventory-svc POST /v1/charge 200 in 87ms req_id=65001423-faeb-cd19-e550-8ea26133a34d
+2026-12-03 10:09:13 INFO  payments-api POST /v1/charge 200 in 55ms req_id=b6d1f6bb-f48f-709c-49a2-24410ac4de85
+2026-12-03 10:09:17 INFO  inventory-svc POST /v1/charge 200 in 50ms req_id=33baba88-36c7-d6fa-7aa4-f052bf519362
+2026-12-03 10:09:18 INFO  inventory-svc POST /v1/charge 200 in 52ms req_id=bdab07e7-9d9d-028e-1bf6-45f623245211
+2026-12-03 10:09:18 INFO  inventory-svc POST /v1/charge 200 in 85ms req_id=0d700ea4-3b9b-2d45-a350-55e439c59df9
+2026-12-03 10:09:19 INFO  checkout-svc POST /v1/charge 200 in 30ms req_id=01539221-2331-0a28-c550-eca8ae62990c
+2026-12-03 10:09:25 INFO  payments-api POST /v1/charge 200 in 70ms req_id=e0decc3d-e172-1c83-ef5e-4376a723fb72
+2026-12-03 10:09:26 INFO  checkout-svc POST /v1/charge 200 in 59ms req_id=e86e8e63-0f25-477d-a559-90e74910fade
+2026-12-03 10:09:28 INFO  payments-api POST /v1/charge 200 in 86ms req_id=efc9909e-d9af-6e09-b91e-3d6ebd1a8f4b
+2026-12-03 10:09:28 INFO  payments-api pool stats active=22/50 idle=15
+2026-12-03 10:09:29 INFO  payments-api POST /v1/charge 200 in 22ms req_id=c9b7c9bc-65a1-6fa9-d611-69a1ff46a6bf
+2026-12-03 10:09:33 INFO  checkout-svc POST /v1/charge 200 in 22ms req_id=9a4ffc0c-9165-f2ed-4c63-6e95025f5543
+2026-12-03 10:09:40 INFO  checkout-svc POST /v1/charge 200 in 76ms req_id=8639bd41-8b15-bd94-a42d-0cd7fd359f6a
+2026-12-03 10:09:44 INFO  inventory-svc POST /v1/charge 200 in 77ms req_id=1cd66b09-cf0e-6d2b-315c-167a45d8a6ad
+2026-12-03 10:09:46 INFO  inventory-svc POST /v1/charge 200 in 50ms req_id=bc92fd81-039b-058c-2faa-be0bb7f60cdf
+2026-12-03 10:09:47 INFO  inventory-svc POST /v1/charge 200 in 42ms req_id=a383889a-db2c-6ac8-9c67-83932ced3c0d
+2026-12-03 10:09:50 INFO  inventory-svc POST /v1/charge 200 in 59ms req_id=186b2880-ab54-5a15-669d-01ff1634725b
+2026-12-03 10:09:50 INFO  checkout-svc POST /v1/charge 200 in 49ms req_id=3c4b1eec-6231-ee73-42c2-d2eb01bf9e73
+2026-12-03 10:09:51 INFO  checkout-svc POST /v1/charge 200 in 56ms req_id=02ed73ce-92a8-1713-b90e-d44b951c25d5
+2026-12-03 10:09:52 INFO  payments-api POST /v1/charge 200 in 25ms req_id=4e8adc4b-7724-2041-1e43-fbd2aaf407f7
+2026-12-03 10:09:53 INFO  inventory-svc POST /v1/charge 200 in 57ms req_id=ea87855e-a382-95d3-1e0e-f546b0b6dedf
+2026-12-03 10:09:54 INFO  payments-api POST /v1/charge 200 in 46ms req_id=27372b52-7a6a-2107-2231-9050f5159494
+2026-12-03 10:10:01 INFO  checkout-svc POST /v1/charge 200 in 71ms req_id=78883058-e9ad-0e9b-8c9a-a1e9b3b26337
+2026-12-03 10:10:04 INFO  payments-api POST /v1/charge 200 in 49ms req_id=df85c777-9887-4bfe-c136-9c65ae2ae341
+2026-12-03 10:10:05 INFO  inventory-svc POST /v1/charge 200 in 64ms req_id=1cb9b73a-906d-5c8c-ead0-8c8913fe8a29
+2026-12-03 10:10:06 INFO  inventory-svc POST /v1/charge 200 in 43ms req_id=2a1f1b61-265c-b9d9-8962-8f6e929c93b3
+2026-12-03 10:10:08 INFO  payments-api POST /v1/charge 200 in 44ms req_id=1747f387-7d23-d479-9549-2a82b787ef8d
+2026-12-03 10:10:09 INFO  payments-api POST /v1/charge 200 in 76ms req_id=74f0beae-6a59-43ce-8364-35e321c71aa3
+2026-12-03 10:10:10 INFO  inventory-svc POST /v1/charge 200 in 57ms req_id=41241bb4-655c-e508-0592-bfa5b928e23f
+2026-12-03 10:10:12 INFO  inventory-svc POST /v1/charge 200 in 27ms req_id=b34c6c73-5833-0b30-6c77-6e950b981ccd
+2026-12-03 10:10:20 INFO  payments-api POST /v1/charge 200 in 78ms req_id=2e13418d-68ab-80ea-497e-c6d1081fc6dc
+2026-12-03 10:10:23 INFO  inventory-svc POST /v1/charge 200 in 71ms req_id=61ea2f30-e42e-707a-fe2b-d9875fdcabbf
+2026-12-03 10:10:27 INFO  checkout-svc POST /v1/charge 200 in 66ms req_id=a96b3c42-f6d2-2a7b-aec7-6a82148b4376
+2026-12-03 10:10:27 INFO  checkout-svc POST /v1/charge 200 in 33ms req_id=649f7d88-8989-c5ab-fe2b-34d82db0728d
+2026-12-03 10:10:29 INFO  payments-api POST /v1/charge 200 in 18ms req_id=4c61845e-fa7e-5d94-05d1-fb63c194f97f
+2026-12-03 10:10:31 INFO  checkout-svc POST /v1/charge 200 in 86ms req_id=3f5cf2f3-3acb-43a3-d2c7-bffb6118433b
+2026-12-03 10:10:32 INFO  payments-api POST /v1/charge 200 in 32ms req_id=6b535a19-a902-b73f-cf39-f648083f64c3
+2026-12-03 10:10:36 INFO  payments-api POST /v1/charge 200 in 48ms req_id=980cb95c-19d4-5deb-1139-fa1234c1c3ea
+2026-12-03 10:10:36 INFO  payments-api pool stats active=17/50 idle=11
+2026-12-03 10:10:37 INFO  payments-api POST /v1/charge 200 in 69ms req_id=379ef467-8a2d-b2e6-3bfd-a8a6705fddf5
+2026-12-03 10:10:39 INFO  payments-api POST /v1/charge 200 in 82ms req_id=d0d75e37-3bf2-025f-4a0d-2b73fe54ee4b
+2026-12-03 10:10:40 INFO  inventory-svc POST /v1/charge 200 in 94ms req_id=52171bf3-d181-83d1-ac2b-0cfcc5c51060
+2026-12-03 10:10:44 INFO  inventory-svc POST /v1/charge 200 in 84ms req_id=46707cd6-4ced-a164-69df-14e9389641dd
+2026-12-03 10:10:48 INFO  inventory-svc POST /v1/charge 200 in 40ms req_id=8e4c3ab5-6d5d-0477-adc2-9178a0411612
+2026-12-03 10:10:54 INFO  inventory-svc POST /v1/charge 200 in 66ms req_id=b2414482-5198-94d8-8643-3603c92a7d7c
+2026-12-03 10:10:55 INFO  checkout-svc POST /v1/charge 200 in 41ms req_id=3db0174e-7938-878a-89b5-aab0c12169db
+2026-12-03 10:10:55 INFO  inventory-svc POST /v1/charge 200 in 36ms req_id=0ec0713d-ea2c-7a51-7688-d11fce4758be
+2026-12-03 10:11:01 INFO  inventory-svc POST /v1/charge 200 in 85ms req_id=41476506-3e2b-f9c9-636f-6e5c2253e706
+2026-12-03 10:11:02 INFO  checkout-svc POST /v1/charge 200 in 65ms req_id=d453f867-b97e-6224-891f-691217abb863
+2026-12-03 10:11:03 INFO  inventory-svc POST /v1/charge 200 in 95ms req_id=12a1fe7d-dfa5-9722-0a1f-c9df9a591974
+2026-12-03 10:11:05 INFO  inventory-svc POST /v1/charge 200 in 89ms req_id=de95d695-3579-c143-7ab9-9428378e6510
+2026-12-03 10:11:06 INFO  payments-api POST /v1/charge 200 in 45ms req_id=bdd151b0-f64a-b6ec-30a5-648eefe9b3d0
+2026-12-03 10:11:18 INFO  checkout-svc POST /v1/charge 200 in 49ms req_id=345af934-b42a-2d93-9aba-0f15b2149062
+2026-12-03 10:11:19 INFO  checkout-svc POST /v1/charge 200 in 54ms req_id=a6129a1c-889d-4b76-775c-30b561730c48
+2026-12-03 10:11:19 INFO  inventory-svc POST /v1/charge 200 in 81ms req_id=fb37afae-cd85-63ca-193e-638d774c0afa
+2026-12-03 10:11:21 INFO  checkout-svc POST /v1/charge 200 in 44ms req_id=0bb401e7-69f7-53f1-501b-a8515ee68495
+2026-12-03 10:11:22 INFO  payments-api POST /v1/charge 200 in 20ms req_id=95831d58-ef4c-5119-8da5-d39b42c21797
+2026-12-03 10:11:23 INFO  payments-api POST /v1/charge 200 in 43ms req_id=91ddb9bf-613d-2de9-3ae2-802354720d2d
+2026-12-03 10:11:24 INFO  inventory-svc POST /v1/charge 200 in 61ms req_id=7d1645a0-d253-d966-c36b-9a0a41e02a89
+2026-12-03 10:11:26 INFO  checkout-svc POST /v1/charge 200 in 76ms req_id=5a2837b2-cb83-83f2-bb96-f6022b115c36
+2026-12-03 10:11:28 INFO  checkout-svc POST /v1/charge 200 in 41ms req_id=fd85d7fa-8ac9-7b01-e3ad-64d4eab9eb02
+2026-12-03 10:11:28 INFO  payments-api POST /v1/charge 200 in 27ms req_id=0c6b7074-ab10-2c9b-d168-2e09f1f7d904
+2026-12-03 10:11:29 INFO  inventory-svc POST /v1/charge 200 in 47ms req_id=02571851-26a9-e100-b509-109b116658ce
+2026-12-03 10:11:30 INFO  payments-api POST /v1/charge 200 in 79ms req_id=01b158e9-0406-ff44-7ce4-0679a8c6dbc0
+2026-12-03 10:11:31 INFO  payments-api POST /v1/charge 200 in 85ms req_id=fa3c1628-8926-21df-4655-68b7b8e19f56
+2026-12-03 10:11:32 INFO  inventory-svc POST /v1/charge 200 in 73ms req_id=2de46e91-e8e6-e840-f090-f5a0ce610199
+2026-12-03 10:11:32 INFO  payments-api POST /v1/charge 200 in 48ms req_id=409e7a80-86c5-d1d6-9ea9-f50831227592
+2026-12-03 10:11:33 INFO  checkout-svc POST /v1/charge 200 in 28ms req_id=7580e050-67f1-698c-f594-8a545f804eeb
+2026-12-03 10:11:40 INFO  payments-api POST /v1/charge 200 in 56ms req_id=14a34f7f-d90d-d19b-d3fb-e043af1d5a1a
+2026-12-03 10:11:43 INFO  payments-api POST /v1/charge 200 in 29ms req_id=8d7dd772-608e-2f5c-6117-727067c0518b
+2026-12-03 10:11:45 INFO  inventory-svc POST /v1/charge 200 in 39ms req_id=6f14b3f6-d867-888b-7ff6-b824152aeaec
+2026-12-03 10:11:46 INFO  payments-api POST /v1/charge 200 in 85ms req_id=361f6d90-3ad1-fa33-0ae4-ac11eb4d8f42
+2026-12-03 10:11:48 INFO  inventory-svc POST /v1/charge 200 in 78ms req_id=13087974-ec95-b3ac-0beb-7c3445667c48
+2026-12-03 10:11:48 INFO  inventory-svc POST /v1/charge 200 in 90ms req_id=edc3a1c3-2dea-2d2d-086c-405fa879d8f8
+2026-12-03 10:11:49 INFO  payments-api POST /v1/charge 200 in 93ms req_id=b674410d-d218-c9d6-c093-bfb024e9bcfd
+2026-12-03 10:11:53 INFO  checkout-svc POST /v1/charge 200 in 38ms req_id=d5aba8ae-9112-fbc0-3d8f-95f4905f9096
+2026-12-03 10:11:55 INFO  inventory-svc POST /v1/charge 200 in 60ms req_id=23d3cd4c-bd5f-f093-c16f-9bcc6243bed7
+2026-12-03 10:11:57 INFO  payments-api POST /v1/charge 200 in 82ms req_id=0dbf0caf-588a-3f87-f96d-40f8bed63da0
+2026-12-03 10:11:57 INFO  payments-api POST /v1/charge 200 in 61ms req_id=f4719986-9d26-4599-c4dd-8df59aec56a8
+2026-12-03 10:12:03 INFO  checkout-svc POST /v1/charge 200 in 21ms req_id=fe1a1ba9-c896-9c5b-45f8-c28da255e1bb
+2026-12-03 10:12:03 INFO  inventory-svc POST /v1/charge 200 in 66ms req_id=95fbe976-ae00-7b7e-2f8c-83e56e8d9644
+2026-12-03 10:12:04 INFO  inventory-svc POST /v1/charge 200 in 55ms req_id=12d15585-b68e-47fa-3f17-5534cc4d5819
+2026-12-03 10:12:04 INFO  inventory-svc POST /v1/charge 200 in 37ms req_id=5c56d9bc-5111-d31d-63be-441dbd5a0c9e
+2026-12-03 10:12:05 INFO  checkout-svc POST /v1/charge 200 in 74ms req_id=1a2bd69c-450f-69ee-c2e7-9a985c238d8d
+2026-12-03 10:12:05 INFO  checkout-svc POST /v1/charge 200 in 89ms req_id=1a7167c7-6875-9545-832f-52c48e0370cf
+2026-12-03 10:12:05 INFO  payments-api pool stats active=13/50 idle=27
+2026-12-03 10:12:06 INFO  inventory-svc POST /v1/charge 200 in 59ms req_id=4ab6821c-0328-c136-629e-f3d8dd1ca267
+2026-12-03 10:12:08 INFO  inventory-svc POST /v1/charge 200 in 89ms req_id=3e245fbf-fa69-8cd2-fe23-90f3e7bbaefc
+2026-12-03 10:12:09 INFO  checkout-svc POST /v1/charge 200 in 39ms req_id=44b64ec1-4d16-f049-44d7-df9a238b05b7
+2026-12-03 10:12:09 INFO  checkout-svc POST /v1/charge 200 in 53ms req_id=c85cd714-7bf6-9552-4cbc-90446bcd5ce7
+2026-12-03 10:12:10 INFO  payments-api POST /v1/charge 200 in 81ms req_id=75366b9f-320f-72c0-9dde-01889803b22e
+2026-12-03 10:12:10 INFO  checkout-svc POST /v1/charge 200 in 60ms req_id=cdd7f460-6140-77d3-9ec4-ea48d773f98d
+2026-12-03 10:12:11 INFO  checkout-svc POST /v1/charge 200 in 94ms req_id=9a6c0db9-5217-1c88-4ce9-53a722d90db3
+2026-12-03 10:12:12 INFO  checkout-svc POST /v1/charge 200 in 40ms req_id=51b30182-f7fe-604f-65f3-0779f6ee5cdb
+2026-12-03 10:12:13 INFO  checkout-svc POST /v1/charge 200 in 91ms req_id=60452909-536d-47d7-3e0f-84cec82f78fd
+2026-12-03 10:12:16 INFO  checkout-svc POST /v1/charge 200 in 32ms req_id=979c30cf-3326-1887-9058-81dfee9bf3e1
+2026-12-03 10:12:16 INFO  inventory-svc POST /v1/charge 200 in 21ms req_id=f166cdcf-762c-dfbc-ba2a-a7baf3f81c31
+2026-12-03 10:12:17 INFO  checkout-svc POST /v1/charge 200 in 26ms req_id=cb881c32-cbb0-2a8b-d908-a121d1a7ba20
+2026-12-03 10:12:18 INFO  inventory-svc POST /v1/charge 200 in 56ms req_id=2775ee42-a89e-22f2-40af-bf3f3df51967
+2026-12-03 10:12:21 INFO  payments-api POST /v1/charge 200 in 75ms req_id=950df1a0-7aaf-2001-9912-316afd9e8e20
+2026-12-03 10:12:22 INFO  inventory-svc POST /v1/charge 200 in 71ms req_id=f7eae66e-ca6c-af9b-0969-71018b2c550a
+2026-12-03 10:12:26 INFO  inventory-svc POST /v1/charge 200 in 94ms req_id=1bffa279-15c1-604f-ea16-3354a35fc9c1
+2026-12-03 10:12:27 INFO  checkout-svc POST /v1/charge 200 in 39ms req_id=902f3465-0b57-0720-9cd8-758ba5a1c825
+2026-12-03 10:12:29 INFO  checkout-svc POST /v1/charge 200 in 60ms req_id=1b1f2eb1-6e32-55a8-cbd5-cc86f73936e9
+2026-12-03 10:12:29 INFO  payments-api pool stats active=12/50 idle=17
+2026-12-03 10:12:30 INFO  inventory-svc POST /v1/charge 200 in 89ms req_id=38958939-9342-a09f-b00a-c64c949cd8d4
+2026-12-03 10:12:31 INFO  inventory-svc POST /v1/charge 200 in 93ms req_id=584fc85b-2697-384d-801e-8690b0c07fcc
+2026-12-03 10:12:32 INFO  checkout-svc POST /v1/charge 200 in 71ms req_id=1db6b844-15fa-9483-f633-cc2deba900e1
+2026-12-03 10:12:34 INFO  checkout-svc POST /v1/charge 200 in 57ms req_id=34f541c0-c8c5-eb2a-7490-adeb57d337d3
+2026-12-03 10:12:35 INFO  payments-api POST /v1/charge 200 in 74ms req_id=51a40d2a-73d3-9457-b25f-13dfb8d49848
+2026-12-03 10:12:35 INFO  inventory-svc POST /v1/charge 200 in 32ms req_id=a5e15b55-57d3-f4dd-d963-dc7205c8234b
+2026-12-03 10:12:38 INFO  inventory-svc POST /v1/charge 200 in 49ms req_id=28fea761-8d49-fe3f-2ca8-f78384182d35
+2026-12-03 10:12:39 INFO  checkout-svc POST /v1/charge 200 in 47ms req_id=2f383b43-a137-f8e4-67b1-3040cc39b925
+2026-12-03 10:12:41 INFO  checkout-svc POST /v1/charge 200 in 21ms req_id=3283daa4-e212-ab7c-9d36-1cb6bcc57be0
+2026-12-03 10:12:42 INFO  payments-api POST /v1/charge 200 in 45ms req_id=b4299924-c098-6750-4741-9b4834ae4abd
+2026-12-03 10:12:42 INFO  payments-api POST /v1/charge 200 in 86ms req_id=327375bf-5373-bf4d-5da4-9cb92fdc9992
+2026-12-03 10:12:43 INFO  checkout-svc POST /v1/charge 200 in 85ms req_id=98d3148b-503b-4078-a39c-9ec6f7464c02
+2026-12-03 10:12:43 INFO  payments-api POST /v1/charge 200 in 62ms req_id=9e0b7b01-7536-59ef-d873-dad95a1baf0e
+2026-12-03 10:12:45 INFO  checkout-svc POST /v1/charge 200 in 93ms req_id=502cf0ee-224a-66a6-ac0f-680115b24e1d
+2026-12-03 10:12:46 INFO  payments-api POST /v1/charge 200 in 65ms req_id=63725424-82c5-6b21-2430-12dab1850eb8
+2026-12-03 10:12:46 INFO  checkout-svc POST /v1/charge 200 in 72ms req_id=8991b01a-a2b0-3c4b-7c96-6b552f8d8ded
+2026-12-03 10:12:48 INFO  payments-api POST /v1/charge 200 in 89ms req_id=23ea7956-49f1-137d-7d59-2e192ab7b2ef
+2026-12-03 10:12:51 INFO  inventory-svc POST /v1/charge 200 in 24ms req_id=02740f73-f3ab-ea0d-5be9-fdb3dd92dd7c
+2026-12-03 10:12:51 INFO  checkout-svc POST /v1/charge 200 in 89ms req_id=68bd075b-7eb6-581e-a72f-947d816462cb
+2026-12-03 10:12:52 INFO  checkout-svc POST /v1/charge 200 in 80ms req_id=07e67cb0-90bd-e900-1529-e6f52ad11fe8
+2026-12-03 10:12:53 INFO  payments-api POST /v1/charge 200 in 53ms req_id=2b0fbe44-49e6-4c22-89a0-b7eb398f569b
+2026-12-03 10:12:54 INFO  checkout-svc POST /v1/charge 200 in 88ms req_id=1d3ca5a4-929d-6377-1cfb-655f82c42e48
+2026-12-03 10:12:55 INFO  checkout-svc POST /v1/charge 200 in 87ms req_id=c28fa16b-0aa6-fcb9-c1bc-be59d296a12d
+2026-12-03 10:12:57 INFO  checkout-svc POST /v1/charge 200 in 31ms req_id=c0582da5-a757-075b-d47f-83b1bc69c155
+2026-12-03 10:13:00 INFO  payments-api POST /v1/charge 200 in 75ms req_id=d1151fff-dcb9-1d5f-593c-572b4347dbca
+2026-12-03 10:13:03 INFO  payments-api POST /v1/charge 200 in 48ms req_id=96822e22-bcd4-344f-cf8a-368e35ba9357
+2026-12-03 10:13:06 INFO  inventory-svc POST /v1/charge 200 in 72ms req_id=c8ebe27a-23a4-e70e-9dbc-15c02a7dc57c
+2026-12-03 10:13:07 INFO  payments-api POST /v1/charge 200 in 90ms req_id=98cbaa52-47f5-3019-8843-8de259cf0b0d
+2026-12-03 10:13:07 INFO  inventory-svc POST /v1/charge 200 in 55ms req_id=f3d04ffb-4470-9848-929e-cc924a11be44
+2026-12-03 10:13:14 INFO  inventory-svc POST /v1/charge 200 in 30ms req_id=c9230c64-c006-2b5b-f678-39b222b5f457
+2026-12-03 10:13:15 INFO  checkout-svc POST /v1/charge 200 in 34ms req_id=3fead90a-21f8-072d-ddb7-570eb390b059
+2026-12-03 10:13:15 INFO  payments-api POST /v1/charge 200 in 68ms req_id=a1e518a2-93d2-28d4-2465-5c397d4d2add
+2026-12-03 10:13:16 INFO  checkout-svc POST /v1/charge 200 in 27ms req_id=c4d598f7-e14f-e093-cb6a-d0c7a2356dd4
+2026-12-03 10:13:17 INFO  checkout-svc POST /v1/charge 200 in 65ms req_id=53c93ae7-7cf0-7bb3-f343-d9eb7466ef02
+2026-12-03 10:13:20 INFO  inventory-svc POST /v1/charge 200 in 29ms req_id=a284e8fd-755c-ee2a-f8de-d777bb1e5ae8
+2026-12-03 10:13:21 INFO  payments-api POST /v1/charge 200 in 86ms req_id=6dfd171a-f7d7-465d-37c3-b3c965d0b517
+2026-12-03 10:13:22 INFO  checkout-svc POST /v1/charge 200 in 54ms req_id=216e9fe5-93f3-7596-8c1c-8b0556771f36
+2026-12-03 10:13:23 INFO  checkout-svc POST /v1/charge 200 in 24ms req_id=c8acffcf-a04d-4d14-197d-bae10bc2ea72
+2026-12-03 10:13:24 INFO  payments-api POST /v1/charge 200 in 74ms req_id=f54191ea-fde9-1c42-002c-4c2274de5f70
+2026-12-03 10:13:33 INFO  payments-api POST /v1/charge 200 in 56ms req_id=e0688849-eec7-1a30-dfda-35b228b2bf21
+2026-12-03 10:13:34 INFO  checkout-svc POST /v1/charge 200 in 28ms req_id=a61f0b96-e75f-745a-aa1d-3fc65f31273d
+2026-12-03 10:13:35 INFO  checkout-svc POST /v1/charge 200 in 47ms req_id=b4258e19-1758-d47e-a7cd-e1436de21429
+2026-12-03 10:13:36 INFO  payments-api POST /v1/charge 200 in 34ms req_id=ae13591e-84fa-4c72-39e7-a4f197fb613a
+2026-12-03 10:13:36 INFO  checkout-svc POST /v1/charge 200 in 33ms req_id=b1ac040d-6c1c-c405-dc3f-42e0fcf7b842
+2026-12-03 10:13:37 INFO  checkout-svc POST /v1/charge 200 in 29ms req_id=1a6b6a7d-1a38-aad6-ce53-2ffdbb134f02
+2026-12-03 10:13:40 INFO  payments-api POST /v1/charge 200 in 66ms req_id=dfdf0e05-c0ce-f31b-d038-e153c601818b
+2026-12-03 10:13:45 INFO  payments-api Deployment v2.14.8 rollout completed on pod payments-7f9d
+2026-12-03 10:13:49 INFO  inventory-svc POST /v1/charge 200 in 39ms req_id=368acd40-b8f1-4e3c-59e7-703a70aa5b0d
+2026-12-03 10:13:50 INFO  checkout-svc POST /v1/charge 200 in 74ms req_id=e5871d89-1631-2fc6-379d-58f9dc268108
+2026-12-03 10:13:52 INFO  inventory-svc POST /v1/charge 200 in 67ms req_id=50834fef-6dec-6bbd-f697-77a159fe3d53
+2026-12-03 10:13:52 INFO  inventory-svc POST /v1/charge 200 in 28ms req_id=999a1d86-99db-1302-8dab-66d33f87dfc2
+2026-12-03 10:13:53 WARN  payments-api connection pool usage high (active=31/50)
+2026-12-03 10:13:53 INFO  inventory-svc POST /v1/charge 200 in 21ms req_id=e03635fc-a88d-4108-d8d9-94b8d90f74e9
+2026-12-03 10:13:54 INFO  inventory-svc POST /v1/charge 200 in 42ms req_id=a56b61e0-4ba8-a4ca-6449-cb6fbf72ae52
+2026-12-03 10:13:58 INFO  checkout-svc POST /v1/charge 200 in 94ms req_id=fa4a58ef-e383-7348-873d-c8bd122dd7be
+2026-12-03 10:13:58 INFO  payments-api pool stats active=13/50 idle=20
+2026-12-03 10:13:59 INFO  inventory-svc POST /v1/charge 200 in 71ms req_id=2c3aacdc-aed5-4a46-8bde-005b5d8babd7
+2026-12-03 10:14:01 WARN  payments-api connection pool usage high (active=38/50)
+2026-12-03 10:14:01 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:14:02 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:14:03 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:14:04 INFO  payments-api pool stats active=9/50 idle=10
+2026-12-03 10:14:05 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:14:07 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:14:07 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:14:08 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:14:09 WARN  payments-api connection pool usage high (active=44/50)
+2026-12-03 10:14:09 WARN  payments-api retry 1 of 5 payments-api downstream charge
+2026-12-03 10:14:09 INFO  checkout-svc POST /v1/charge 200 in 82ms req_id=8044beb2-b66e-dbf4-a0ea-0251495743a2
+2026-12-03 10:14:10 INFO  checkout-svc POST /v1/charge 200 in 28ms req_id=9db54283-89a3-c811-895c-4fdea3fa4069
+2026-12-03 10:14:11 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:14:12 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:14:12 INFO  inventory-svc POST /v1/charge 200 in 26ms req_id=bade8d5d-6fff-15cc-b2dc-6c344f67448e
+2026-12-03 10:14:13 WARN  payments-api retry 2 of 5 payments-api downstream charge
+2026-12-03 10:14:13 INFO  checkout-svc POST /v1/charge 200 in 95ms req_id=bddfa03a-aa84-30f8-4f2d-a2330e165b12
+2026-12-03 10:14:14 WARN  payments-api retry 3 of 5 payments-api downstream charge
+2026-12-03 10:14:14 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:14:15 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:14:15 WARN  payments-api retry 4 of 5 payments-api downstream charge
+2026-12-03 10:14:15 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:14:16 INFO  inventory-svc POST /v1/charge 200 in 51ms req_id=bff15840-207e-863f-5f32-d5d82abe1585
+2026-12-03 10:14:17 WARN  payments-api connection pool usage high (active=47/50)
+2026-12-03 10:14:17 INFO  checkout-svc POST /v1/charge 200 in 52ms req_id=b65ad0f1-4350-ab06-1059-ea28861b4f5b
+2026-12-03 10:14:18 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:14:19 INFO  checkout-svc POST /v1/charge 200 in 76ms req_id=7fe670f3-0e31-41ec-5c31-146482c299f0
+2026-12-03 10:14:20 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:14:20 INFO  inventory-svc POST /v1/charge 200 in 32ms req_id=00a85473-8242-5912-bda3-c1623a78b64a
+2026-12-03 10:14:21 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:14:22 WARN  payments-api retry 5 of 5 payments-api downstream charge
+2026-12-03 10:14:23 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:14:25 WARN  payments-api connection pool usage high (active=49/50)
+2026-12-03 10:14:25 WARN  payments-api retry 1 of 5 payments-api downstream charge
+2026-12-03 10:14:25 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:14:25 WARN  payments-api retry 2 of 5 payments-api downstream charge
+2026-12-03 10:14:27 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:14:28 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:14:28 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:14:30 WARN  payments-api retry 3 of 5 payments-api downstream charge
+2026-12-03 10:14:30 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:14:30 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:14:31 WARN  payments-api retry 4 of 5 payments-api downstream charge
+2026-12-03 10:14:33 INFO  inventory-svc POST /v1/charge 200 in 71ms req_id=6a8fcacb-3f8e-2d0d-5261-9dec3979d5f5
+2026-12-03 10:14:34 INFO  inventory-svc POST /v1/charge 200 in 24ms req_id=8409c5ea-cde9-18b3-3922-a7e42de982f8
+2026-12-03 10:14:34 WARN  payments-api retry 5 of 5 payments-api downstream charge
+2026-12-03 10:14:34 WARN  payments-api retry 1 of 5 payments-api downstream charge
+2026-12-03 10:14:35 WARN  payments-api retry 2 of 5 payments-api downstream charge
+2026-12-03 10:14:35 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:14:36 WARN  payments-api retry 3 of 5 payments-api downstream charge
+2026-12-03 10:14:38 WARN  payments-api retry 4 of 5 payments-api downstream charge
+2026-12-03 10:14:39 WARN  payments-api retry 5 of 5 payments-api downstream charge
+2026-12-03 10:14:40 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:14:42 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:14:42 INFO  checkout-svc POST /v1/charge 200 in 59ms req_id=020a4497-74ed-5145-8d97-65c7161d5c87
+2026-12-03 10:14:42 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:14:43 INFO  checkout-svc POST /v1/charge 200 in 49ms req_id=f8cbab4c-9779-0e84-5e47-2e2276c3e642
+2026-12-03 10:14:43 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:14:44 WARN  payments-api retry 1 of 5 payments-api downstream charge
+2026-12-03 10:14:46 WARN  payments-api retry 2 of 5 payments-api downstream charge
+2026-12-03 10:14:47 WARN  payments-api retry 3 of 5 payments-api downstream charge
+2026-12-03 10:14:48 WARN  payments-api retry 4 of 5 payments-api downstream charge
+2026-12-03 10:14:48 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:14:49 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:14:51 INFO  inventory-svc POST /v1/charge 200 in 19ms req_id=c2492e5e-005f-d0e6-55c3-b2dbf374190d
+2026-12-03 10:14:53 WARN  payments-api retry 5 of 5 payments-api downstream charge
+2026-12-03 10:14:54 INFO  inventory-svc POST /v1/charge 200 in 57ms req_id=fbad793f-87a1-ec02-3487-9e411a9c672a
+2026-12-03 10:14:56 INFO  checkout-svc POST /v1/charge 200 in 29ms req_id=e5b4a1ae-3b41-c943-ebd8-a3b10b3d0c36
+2026-12-03 10:14:56 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:14:57 INFO  checkout-svc POST /v1/charge 200 in 76ms req_id=94ad6252-15bc-2a3e-bf76-55d7f97c6c3c
+2026-12-03 10:14:57 WARN  payments-api retry 1 of 5 payments-api downstream charge
+2026-12-03 10:14:57 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:14:57 INFO  checkout-svc POST /v1/charge 200 in 27ms req_id=6f5b09a6-0ff1-c51f-915c-b31b97867b12
+2026-12-03 10:14:58 INFO  checkout-svc POST /v1/charge 200 in 51ms req_id=cd0254db-ed11-15d7-50a4-6c85d9d57b02
+2026-12-03 10:14:59 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:00 WARN  payments-api retry 2 of 5 payments-api downstream charge
+2026-12-03 10:15:00 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:01 INFO  checkout-svc POST /v1/charge 200 in 58ms req_id=131eb723-3bcd-f203-459e-e67473e7f042
+2026-12-03 10:15:01 WARN  payments-api retry 3 of 5 payments-api downstream charge
+2026-12-03 10:15:01 INFO  inventory-svc POST /v1/charge 200 in 31ms req_id=7316ce64-2a14-7a96-1b0c-62eb27c8fc6c
+2026-12-03 10:15:02 WARN  payments-api retry 4 of 5 payments-api downstream charge
+2026-12-03 10:15:02 INFO  inventory-svc POST /v1/charge 200 in 63ms req_id=73b0d676-3527-a5c8-c534-ca08f6f24d1c
+2026-12-03 10:15:02 WARN  payments-api retry 5 of 5 payments-api downstream charge
+2026-12-03 10:15:03 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:04 WARN  payments-api retry 1 of 5 payments-api downstream charge
+2026-12-03 10:15:05 INFO  checkout-svc POST /v1/charge 200 in 95ms req_id=db4862c2-d5ff-2a1f-370b-9a290a530df9
+2026-12-03 10:15:06 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:06 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:07 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:07 INFO  payments-api pool stats active=14/50 idle=24
+2026-12-03 10:15:07 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:08 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:08 INFO  inventory-svc POST /v1/charge 200 in 49ms req_id=cdcc2d6a-1a16-998c-7648-776e183fea70
+2026-12-03 10:15:08 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:09 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:12 ERROR checkout-svc checkout 500 response from payments-api req_id=8fbba749-5fcd-859e-d6e1-8109d7e174e6
+2026-12-03 10:15:12 ERROR payments-api Unhandled exception in charge handler
+Traceback (most recent call last):
+  File "/app/api.py", line 88, in charge
+    conn = engine.connect()
+  File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 168, in _do_get
+    raise exc.TimeoutError("QueuePool limit of size 50 overflow 0 reached, connection timed out, timeout 30.00")
+sqlalchemy.exc.TimeoutError: QueuePool limit of size 50 overflow 0 reached, connection timed out, timeout 30.00
+2026-12-03 10:15:12 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:13 WARN  payments-api retry 2 of 5 payments-api downstream charge
+2026-12-03 10:15:13 ERROR checkout-svc checkout 500 response from payments-api req_id=af35b30b-4c68-eb17-485d-831c9beab529
+2026-12-03 10:15:13 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:13 ERROR checkout-svc checkout 500 response from payments-api req_id=46c79b36-fd05-3963-5616-af7e1057a002
+2026-12-03 10:15:15 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:15 ERROR checkout-svc checkout 500 response from payments-api req_id=a7f77451-42da-8609-46e1-ee40dc8ab6a7
+2026-12-03 10:15:15 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:16 INFO  inventory-svc POST /v1/charge 200 in 28ms req_id=eadc9960-4242-11e2-960b-e0f495132c22
+2026-12-03 10:15:16 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:17 ERROR checkout-svc checkout 500 response from payments-api req_id=30385dd7-4c7d-9313-a6c6-81b0e4729be5
+2026-12-03 10:15:17 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:17 ERROR checkout-svc checkout 500 response from payments-api req_id=0e88c8ec-e651-e3e1-3d84-6fc9c3f62136
+2026-12-03 10:15:17 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:18 WARN  payments-api retry 3 of 5 payments-api downstream charge
+2026-12-03 10:15:18 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:19 ERROR checkout-svc checkout 500 response from payments-api req_id=6772fe9f-999b-c859-cf5e-0f0bcd67b5df
+2026-12-03 10:15:20 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:20 WARN  payments-api retry 4 of 5 payments-api downstream charge
+2026-12-03 10:15:21 ERROR checkout-svc checkout 500 response from payments-api req_id=06843c86-b8a6-0402-23d2-6b8dae46024d
+2026-12-03 10:15:21 INFO  checkout-svc POST /v1/charge 200 in 33ms req_id=0cf697a5-7603-c36c-f139-4e3c0aee2557
+2026-12-03 10:15:22 ERROR checkout-svc checkout 500 response from payments-api req_id=e82b5b36-4269-c28c-4bac-bedfff5a229e
+2026-12-03 10:15:22 INFO  inventory-svc POST /v1/charge 200 in 68ms req_id=aee70ab2-61fa-8e7a-078c-26ce7f0223bc
+2026-12-03 10:15:23 WARN  payments-api retry 5 of 5 payments-api downstream charge
+2026-12-03 10:15:23 ERROR checkout-svc checkout 500 response from payments-api req_id=95410a9d-090a-aa93-bc9a-79986365fc2a
+2026-12-03 10:15:23 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:24 WARN  payments-api retry 1 of 5 payments-api downstream charge
+2026-12-03 10:15:24 INFO  payments-api pool stats active=17/50 idle=29
+2026-12-03 10:15:25 INFO  checkout-svc POST /v1/charge 200 in 81ms req_id=7aa1c567-8cf9-eea9-e1fd-c6d169785221
+2026-12-03 10:15:25 ERROR checkout-svc checkout 500 response from payments-api req_id=57d9cbb0-309e-47ba-d0e6-56e592715f6e
+2026-12-03 10:15:25 WARN  payments-api retry 2 of 5 payments-api downstream charge
+2026-12-03 10:15:26 WARN  payments-api retry 3 of 5 payments-api downstream charge
+2026-12-03 10:15:27 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:27 ERROR checkout-svc checkout 500 response from payments-api req_id=a36884f5-88dd-d880-afb2-8b3d38eccb4d
+2026-12-03 10:15:27 INFO  inventory-svc POST /v1/charge 200 in 49ms req_id=8b2d158a-cd5a-e324-fe7c-80e9a1791e93
+2026-12-03 10:15:28 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:28 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:29 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:29 ERROR checkout-svc checkout 500 response from payments-api req_id=5bc677ca-abff-9286-f0cf-9d73e8121ef0
+2026-12-03 10:15:29 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:30 WARN  payments-api retry 4 of 5 payments-api downstream charge
+2026-12-03 10:15:30 ERROR checkout-svc checkout 500 response from payments-api req_id=a8596f8c-d734-18fe-2b84-3ef3d86d655d
+2026-12-03 10:15:30 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:31 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:31 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:32 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:33 ERROR checkout-svc checkout 500 response from payments-api req_id=7885187d-18fc-83b7-4b35-6e9a2e5eeb6a
+2026-12-03 10:15:33 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:33 WARN  payments-api retry 5 of 5 payments-api downstream charge
+2026-12-03 10:15:33 ERROR checkout-svc checkout 500 response from payments-api req_id=8f1cb2cc-ceef-9fa8-b9a5-d4d0423701f1
+2026-12-03 10:15:34 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:34 WARN  payments-api retry 1 of 5 payments-api downstream charge
+2026-12-03 10:15:34 INFO  inventory-svc POST /v1/charge 200 in 63ms req_id=7c13f47a-c80c-2195-8b65-84ce7acc9970
+2026-12-03 10:15:34 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:35 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:35 ERROR checkout-svc checkout 500 response from payments-api req_id=e64b9b37-ae01-a122-f269-921c2edd9141
+2026-12-03 10:15:35 INFO  checkout-svc POST /v1/charge 200 in 67ms req_id=51a1f5df-06ac-1010-2e08-69c1453b45fe
+2026-12-03 10:15:36 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:36 INFO  checkout-svc POST /v1/charge 200 in 25ms req_id=8788dfed-78c0-4ed8-fdd4-ff21cf03f0c8
+2026-12-03 10:15:36 ERROR checkout-svc checkout 500 response from payments-api req_id=392c04da-5af3-da5a-38e5-9b2716dc5a6e
+2026-12-03 10:15:37 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:38 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:38 INFO  inventory-svc POST /v1/charge 200 in 48ms req_id=ca8e858c-d0f8-1063-889f-e107443b1d0f
+2026-12-03 10:15:38 ERROR checkout-svc checkout 500 response from payments-api req_id=e3082ddc-c9c0-4b7d-6ba4-170b4e9d23e9
+2026-12-03 10:15:38 ERROR checkout-svc checkout 500 response from payments-api req_id=76b90436-4b46-ef33-95e7-f61442b40281
+2026-12-03 10:15:40 WARN  payments-api retry 2 of 5 payments-api downstream charge
+2026-12-03 10:15:40 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:41 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:41 ERROR checkout-svc checkout 500 response from payments-api req_id=a267d32f-ddcb-f4bc-0dbd-c5da787515b9
+2026-12-03 10:15:41 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:42 ERROR checkout-svc checkout 500 response from payments-api req_id=78e36397-123b-31cf-9ee3-39fff1bdb598
+2026-12-03 10:15:42 WARN  payments-api retry 3 of 5 payments-api downstream charge
+2026-12-03 10:15:43 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:45 WARN  payments-api retry 4 of 5 payments-api downstream charge
+2026-12-03 10:15:45 INFO  checkout-svc POST /v1/charge 200 in 63ms req_id=d86065a2-fdd5-b0f8-d6d7-44fdef69a980
+2026-12-03 10:15:45 WARN  payments-api retry 5 of 5 payments-api downstream charge
+2026-12-03 10:15:45 INFO  checkout-svc POST /v1/charge 200 in 63ms req_id=b4157cea-0738-8ba4-9770-a3dbe9fa97e2
+2026-12-03 10:15:45 ERROR checkout-svc checkout 500 response from payments-api req_id=ae423568-de14-553b-1eac-41d9801f4909
+2026-12-03 10:15:46 WARN  payments-api retry 1 of 5 payments-api downstream charge
+2026-12-03 10:15:46 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:46 ERROR checkout-svc checkout 500 response from payments-api req_id=deeff82a-0dd7-0158-69c1-65ae4c610ae8
+2026-12-03 10:15:49 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:49 ERROR checkout-svc checkout 500 response from payments-api req_id=57b936b0-3346-a332-fe0a-824e232a5e82
+2026-12-03 10:15:49 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:49 ERROR checkout-svc checkout 500 response from payments-api req_id=fc950bba-e818-4f34-e491-7f7d91c46efc
+2026-12-03 10:15:50 WARN  payments-api retry 2 of 5 payments-api downstream charge
+2026-12-03 10:15:50 INFO  inventory-svc POST /v1/charge 200 in 36ms req_id=d631c383-3030-14d0-f2c8-47439027e770
+2026-12-03 10:15:50 ERROR checkout-svc checkout 500 response from payments-api req_id=2e2bdc6c-b736-0c4f-dcc5-d97550fe8199
+2026-12-03 10:15:51 WARN  payments-api retry 3 of 5 payments-api downstream charge
+2026-12-03 10:15:51 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:52 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:52 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:52 ERROR checkout-svc checkout 500 response from payments-api req_id=fc9476b1-a18b-5d15-5527-34077cd2192f
+2026-12-03 10:15:53 ERROR checkout-svc checkout 500 response from payments-api req_id=73b9c2ac-0134-e76b-0ed9-fa95a26e865b
+2026-12-03 10:15:53 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:53 INFO  checkout-svc POST /v1/charge 200 in 87ms req_id=09b7fdf7-7d8d-3ddd-2cf1-49cb4f1e1a37
+2026-12-03 10:15:53 ERROR checkout-svc checkout 500 response from payments-api req_id=938703c9-2b29-bf36-c606-ddc4c2dd901d
+2026-12-03 10:15:54 INFO  payments-api pool stats active=15/50 idle=10
+2026-12-03 10:15:54 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:55 INFO  inventory-svc POST /v1/charge 200 in 43ms req_id=b7893986-573b-fc17-2167-c35ece7334f2
+2026-12-03 10:15:55 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:55 ERROR checkout-svc checkout 500 response from payments-api req_id=c79ddb62-c379-44c1-c903-94ea7d54ec82
+2026-12-03 10:15:56 ERROR checkout-svc checkout 500 response from payments-api req_id=6dedcba5-a22c-3d4f-6f07-b60f9d4e8b5d
+2026-12-03 10:15:57 ERROR checkout-svc checkout 500 response from payments-api req_id=0131ff3b-6221-0670-7a36-e788f71fb9a6
+2026-12-03 10:15:57 INFO  checkout-svc POST /v1/charge 200 in 25ms req_id=b466fab6-962c-04dd-25d0-7461059c1574
+2026-12-03 10:15:57 ERROR checkout-svc checkout 500 response from payments-api req_id=f337b261-5f83-92d5-bb0c-7919330ccff5
+2026-12-03 10:15:57 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:58 ERROR checkout-svc checkout 500 response from payments-api req_id=87f1d48c-d54e-7948-c1c0-c5e3527c8f50
+2026-12-03 10:15:58 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:15:58 ERROR checkout-svc checkout 500 response from payments-api req_id=bbcd6c18-a06e-8de5-010e-4265ad3f5dd4
+2026-12-03 10:15:59 ERROR checkout-svc checkout 500 response from payments-api req_id=4fe54745-5827-4e80-e082-1918b18ad67d
+2026-12-03 10:15:59 ERROR checkout-svc checkout 500 response from payments-api req_id=4e5d8f12-96b3-1f4a-80da-a8ca62305d27
+2026-12-03 10:15:59 WARN  payments-api retry 4 of 5 payments-api downstream charge
+2026-12-03 10:16:00 INFO  inventory-svc POST /v1/charge 200 in 64ms req_id=b45c9a54-5fa3-a531-1291-6e60f5e72daf
+2026-12-03 10:16:00 ERROR checkout-svc checkout 500 response from payments-api req_id=f2ce7eeb-4c56-fb8f-0bb4-32b3d2e76deb
+2026-12-03 10:16:00 ERROR checkout-svc checkout 500 response from payments-api req_id=862c92fd-98ab-b2e7-8531-9f0fba533122
+2026-12-03 10:16:01 ERROR checkout-svc checkout 500 response from payments-api req_id=2240063b-fed7-47be-afd0-d2f7e3524444
+2026-12-03 10:16:01 ERROR checkout-svc checkout 500 response from payments-api req_id=c0079336-5bf7-dda1-7d7c-59a5e6c11650
+2026-12-03 10:16:02 ERROR checkout-svc checkout 500 response from payments-api req_id=cfdfc6f9-eb0f-827c-e82a-3879f2b5a7ea
+2026-12-03 10:16:02 INFO  inventory-svc POST /v1/charge 200 in 80ms req_id=b509f08a-2c98-8bca-5139-7c06a630ad9d
+2026-12-03 10:16:02 WARN  payments-api retry 5 of 5 payments-api downstream charge
+2026-12-03 10:16:02 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:16:03 ERROR checkout-svc checkout 500 response from payments-api req_id=fc21109b-ba27-bc64-396d-1ffb3a799efa
+2026-12-03 10:16:03 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:16:03 ERROR checkout-svc checkout 500 response from payments-api req_id=812faa38-96f6-1c09-059c-1ba0bbec721d
+2026-12-03 10:16:03 WARN  payments-api retry 1 of 5 payments-api downstream charge
+2026-12-03 10:16:04 ERROR checkout-svc checkout 500 response from payments-api req_id=cac8d87e-a689-d07f-b60b-4f875dd8effc
+2026-12-03 10:16:04 INFO  inventory-svc POST /v1/charge 200 in 63ms req_id=d08012b8-96c5-6fe7-aa60-4892392612e9
+2026-12-03 10:16:04 ERROR checkout-svc checkout 500 response from payments-api req_id=c5709e30-417b-6634-a3ec-152ce0653245
+2026-12-03 10:16:04 INFO  inventory-svc POST /v1/charge 200 in 55ms req_id=0075d3d5-ba94-aa66-2d7e-4a452099e71f
+2026-12-03 10:16:05 WARN  payments-api retry 2 of 5 payments-api downstream charge
+2026-12-03 10:16:05 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:16:05 ERROR checkout-svc checkout 500 response from payments-api req_id=0c472187-fea3-5d37-980b-68530c7031eb
+2026-12-03 10:16:06 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:16:06 WARN  payments-api retry 3 of 5 payments-api downstream charge
+2026-12-03 10:16:06 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:16:06 WARN  payments-api retry 4 of 5 payments-api downstream charge
+2026-12-03 10:16:07 ERROR checkout-svc checkout 500 response from payments-api req_id=0c5921f8-050d-cbfe-d60b-f603a750350e
+2026-12-03 10:16:07 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:16:08 WARN  payments-api retry 5 of 5 payments-api downstream charge
+2026-12-03 10:16:08 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:16:08 ERROR checkout-svc checkout 500 response from payments-api req_id=1fa3ed1f-6158-4f88-71be-94c36ab1cdb6
+2026-12-03 10:16:08 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:16:09 INFO  checkout-svc POST /v1/charge 200 in 90ms req_id=5176a9d1-9a36-24d6-2e9c-e8ff084a3c4b
+2026-12-03 10:16:09 ERROR checkout-svc checkout 500 response from payments-api req_id=349b5089-2733-5670-b3ad-a2ba797209c0
+2026-12-03 10:16:11 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:16:11 WARN  payments-api retry 1 of 5 payments-api downstream charge
+2026-12-03 10:16:11 ERROR checkout-svc checkout 500 response from payments-api req_id=6bbe3b5a-4d15-f7d8-0261-c87aa15c159a
+2026-12-03 10:16:12 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:16:13 ERROR checkout-svc checkout 500 response from payments-api req_id=9f6facc1-451d-38fe-8532-fc74a9987bdf
+2026-12-03 10:16:14 ERROR checkout-svc checkout 500 response from payments-api req_id=e60c1638-d4a5-a81e-6b38-2a0a231d260b
+2026-12-03 10:16:14 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:16:14 ERROR checkout-svc checkout 500 response from payments-api req_id=485f7888-1e23-da4b-9e21-741fb8011026
+2026-12-03 10:16:15 ERROR checkout-svc checkout 500 response from payments-api req_id=9be78aec-32da-81f0-7f6b-d3c61b341937
+2026-12-03 10:16:15 INFO  checkout-svc POST /v1/charge 200 in 36ms req_id=3ced4d1f-13eb-22c9-bece-d21a54c7743b
+2026-12-03 10:16:15 WARN  payments-api retry 2 of 5 payments-api downstream charge
+2026-12-03 10:16:15 ERROR checkout-svc checkout 500 response from payments-api req_id=f91e5fcd-85ec-e729-d4dd-1b56435391b2
+2026-12-03 10:16:16 INFO  inventory-svc POST /v1/charge 200 in 29ms req_id=a39c3bd5-ab86-bafd-b57e-c883d2586d90
+2026-12-03 10:16:16 ERROR checkout-svc checkout 500 response from payments-api req_id=290e3e89-4b9c-22f4-68e5-c8cdb4146e4a
+2026-12-03 10:16:16 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:16:16 ERROR checkout-svc checkout 500 response from payments-api req_id=b02e21aa-352b-6ec8-e90d-21cb7f111a36
+2026-12-03 10:16:16 WARN  payments-api retry 3 of 5 payments-api downstream charge
+2026-12-03 10:16:17 WARN  payments-api retry 4 of 5 payments-api downstream charge
+2026-12-03 10:16:18 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:16:19 WARN  payments-api retry 5 of 5 payments-api downstream charge
+2026-12-03 10:16:19 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:16:19 INFO  inventory-svc POST /v1/charge 200 in 18ms req_id=bb8aa843-702f-31e5-62cc-c6040c53644b
+2026-12-03 10:16:20 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:16:20 INFO  checkout-svc POST /v1/charge 200 in 81ms req_id=8bc83a02-59ea-4936-60f3-4ebce1bbb8cd
+2026-12-03 10:16:20 ERROR checkout-svc checkout 500 response from payments-api req_id=03438b64-00b3-700f-3c08-899054a27051
+2026-12-03 10:16:20 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:16:21 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:16:22 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:16:22 ERROR checkout-svc checkout 500 response from payments-api req_id=92fbacf6-d5d1-c669-1c45-3357e8294a67
+2026-12-03 10:16:23 INFO  inventory-svc POST /v1/charge 200 in 46ms req_id=cc9803de-12de-9e5a-7387-928a29a3db6d
+2026-12-03 10:16:23 INFO  checkout-svc POST /v1/charge 200 in 51ms req_id=5780be17-12fe-cc2b-1acf-42c5f3a02120
+2026-12-03 10:16:23 ERROR checkout-svc checkout 500 response from payments-api req_id=c78f07cf-170f-a87b-f30e-e4fe262e5559
+2026-12-03 10:16:24 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:16:24 INFO  inventory-svc POST /v1/charge 200 in 27ms req_id=fa60ede1-e5eb-772d-f11c-0ac58c0b393a
+2026-12-03 10:16:24 ERROR checkout-svc checkout 500 response from payments-api req_id=e79f9f3d-19ee-2c3b-b93c-4b0bb93b770c
+2026-12-03 10:16:25 ERROR checkout-svc checkout 500 response from payments-api req_id=fa2fbd74-fd19-35cc-74ed-a60e3b2d520b
+2026-12-03 10:16:25 ERROR checkout-svc checkout 500 response from payments-api req_id=d02c75f9-198d-13a4-0cd2-0e4376dae194
+2026-12-03 10:16:25 INFO  inventory-svc POST /v1/charge 200 in 79ms req_id=f143e545-6e6b-34b9-07ef-2ba8b45a6ab3
+2026-12-03 10:16:26 ERROR checkout-svc checkout 500 response from payments-api req_id=5c370739-4a62-9c5e-da2c-f8520a190939
+2026-12-03 10:16:26 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:16:27 INFO  checkout-svc POST /v1/charge 200 in 38ms req_id=349ef4a9-54c2-9d5c-19ec-08290db5d441
+2026-12-03 10:16:27 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:16:27 ERROR payments-api db timeout after 30s acquiring connection from pool (active=50/50, overflow=0)
+2026-12-03 10:16:28 INFO  inventory-svc POST /v1/charge 200 in 87ms req_id=4c2272f3-4811-e562-a91c-f19243e8644b
+2026-12-03 10:16:28 ERROR checkout-svc checkout 500 response from payments-api req_id=1dabb10a-bd10-f87c-6d0e-0597500d92a7
+2026-12-03 10:16:28 INFO  inventory-svc POST /v1/charge 200 in 88ms req_id=0df407b8-2751-ab86-7dae-c949d700b461
+2026-12-03 10:16:29 ERROR checkout-svc checkout 500 response from payments-api req_id=0279e2ab-0bbf-6334-e3ea-2d7fc219a845
+2026-12-03 10:16:29 INFO  checkout-svc POST /v1/charge 200 in 94ms req_id=06969d48-18d4-2238-331d-e35c7af6cd41
+2026-12-03 10:16:31 ERROR checkout-svc checkout 500 response from payments-api req_id=54231dbe-2ba6-b158-a5ae-cf37a9d1a28e
+2026-12-03 10:16:31 INFO  checkout-svc POST /v1/charge 200 in 78ms req_id=43d75413-a939-ebd1-e516-b0d47d3572cc
+2026-12-03 10:16:32 ERROR checkout-svc checkout 500 response from payments-api req_id=44afecb7-9f2e-befc-f480-b91e700e0efc
+2026-12-03 10:16:34 INFO  checkout-svc POST /v1/charge 200 in 51ms req_id=907276ea-44c0-7a9a-d64a-cb1f39eb038a
+2026-12-03 10:16:36 INFO  inventory-svc POST /v1/charge 200 in 30ms req_id=cee4e512-5802-b640-ab0b-4cc515f0ea19
