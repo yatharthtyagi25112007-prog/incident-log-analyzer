@@ -7,7 +7,7 @@ and next debugging steps**. The UI shows a collapsible, severity colour-coded ti
 > Designed a log-compression pipeline plus LLM analysis that cut input tokens by **99.1%** while correctly
 > identifying the root cause in **5 of 5** test incidents. (See [Results](#results) for exactly how this was measured.)
 
-**Live demo:** `<add your deployed URL here>`
+**Live demo:** `<https://incident-log-analyzer-if8f.onrender.com>`
 
 ## Stack and why
 
